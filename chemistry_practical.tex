@@ -1,0 +1,268 @@
+%! TEX program = xelatex
+\documentclass[11pt,a4paper]{article}
+
+\usepackage{fontspec}
+\setmainfont{Poppins}[
+  UprightFont    = *-Regular,
+  BoldFont       = *-Bold,
+  ItalicFont     = *-Italic,
+  BoldItalicFont = *-BoldItalic,
+  Path           = ./fonts/,
+  Extension      = .ttf
+]
+\usepackage[a4paper, top=2cm, bottom=2cm, left=1.8cm, right=1.8cm]{geometry}
+\usepackage[dvipsnames,svgnames,table]{xcolor}
+
+\definecolor{jambblue}{HTML}{1A237E}
+\definecolor{accentgreen}{HTML}{00695C}
+\definecolor{accentorange}{HTML}{E65100}
+\definecolor{accentpurple}{HTML}{4A148C}
+\definecolor{accentred}{HTML}{B71C1C}
+\definecolor{sectionbg1}{HTML}{E8EAF6}
+\definecolor{sectionbg2}{HTML}{E0F2F1}
+\definecolor{sectionbg3}{HTML}{FFF3E0}
+\definecolor{sectionbg4}{HTML}{F3E5F5}
+\definecolor{sectionbg5}{HTML}{FCE4EC}
+\definecolor{hackbg}{HTML}{F1F8E9}
+\definecolor{hackborder}{HTML}{558B2F}
+\definecolor{trapbg}{HTML}{FFF3E0}
+\definecolor{trapborder}{HTML}{E65100}
+
+\usepackage{tcolorbox}
+\tcbuselibrary{skins, breakable, most}
+\usepackage{tikz}
+\usepackage{amsmath, amsfonts, amssymb}
+\usepackage{enumitem}
+\usepackage{parskip}
+\usepackage{microtype}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+
+% Section header box
+\newcounter{seccnt}
+\newcommand{\secbox}[3]{%
+  \stepcounter{seccnt}
+  \vspace{6pt}
+  \begin{tcolorbox}[
+    enhanced, colback=#3, colframe=#2, boxrule=0pt, leftrule=5pt,
+    arc=4pt, left=8pt, right=6pt, top=5pt, bottom=5pt, breakable
+  ]
+  {\color{#2}\small\bfseries #1}
+  \end{tcolorbox}%
+  \vspace{2pt}
+}
+
+% Formula list
+\newenvironment{flist}{%
+  \begin{itemize}[leftmargin=14pt, itemsep=5pt, topsep=4pt, parsep=0pt,
+    label={\color{jambblue}$\blacktriangleright$}]
+}{\end{itemize}\vspace{4pt}}
+
+% Sub-item list
+\newenvironment{sflist}{%
+  \begin{itemize}[leftmargin=16pt, itemsep=3pt, topsep=3pt, parsep=0pt,
+    label={\color{gray!70}$\bullet$}]
+}{\end{itemize}}
+
+\newcommand{\fitem}{\item}
+
+% Hack box
+\newcommand{\hackbox}[1]{%
+  \vspace{4pt}
+  \begin{tcolorbox}[enhanced, colback=hackbg, colframe=hackborder,
+    boxrule=1pt, arc=3pt, left=8pt, right=6pt, top=4pt, bottom=4pt, breakable]
+  {\color{hackborder}\small\bfseries HACK:} \small #1
+  \end{tcolorbox}
+  \vspace{2pt}
+}
+
+% Trap box
+\newcommand{\trapbox}[1]{%
+  \vspace{4pt}
+  \begin{tcolorbox}[enhanced, colback=trapbg, colframe=trapborder,
+    boxrule=1pt, arc=3pt, left=8pt, right=6pt, top=4pt, bottom=4pt, breakable]
+  {\color{trapborder}\small\bfseries TRAP:} \small #1
+  \end{tcolorbox}
+  \vspace{2pt}
+}
+
+\begin{document}
+\pagestyle{empty}
+
+% TITLE BANNER
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=8pt,
+  boxrule=0pt, left=14pt, right=14pt, top=12pt, bottom=12pt]
+\begin{center}
+  {\color{white}\LARGE\bfseries CHEMISTRY PRACTICAL PREDICTED QUESTIONS}\\[5pt]
+  {\color{white!75!jambblue}\normalsize Quantitative Analysis, Qualitative Analysis \& Theory}
+\end{center}
+\end{tcolorbox}
+
+\vspace{10pt}
+
+% MAJOR SECTION 1
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=5pt,
+  boxrule=0pt, left=10pt, right=10pt, top=6pt, bottom=6pt]
+{\color{white}\normalsize\bfseries QUESTION 1: QUANTITATIVE ANALYSIS (TITRATION)}
+\end{tcolorbox}
+
+\secbox{The Setup}{jambblue}{sectionbg1}
+\begin{flist}
+    \fitem \textbf{Solution A:} Dilute Tetraoxosulphate (VI) acid ($H_2SO_4$). You are given the specific preparation data: $5.60 \text{ cm}^3$ of concentrated $H_2SO_4$ (Specific Gravity/R.D = $1.84$, Purity = $98\%$) diluted to make $1 \text{ dm}^3$ of solution.
+    \fitem \textbf{Solution B:} Sodium Hydroxide ($NaOH$) solution containing $4.0\text{ g}$ per $dm^3$.
+    \fitem \textbf{Reaction:}
+    \[ H_2SO_4 + 2NaOH \rightarrow Na_2SO_4 + 2H_2O \]
+\end{flist}
+
+\secbox{1. The Procedural Question}{accentgreen}{sectionbg2}
+\begin{flist}
+    \fitem Put A into the burette and titrate it against 20.0 cm³ or 25.0 cm³ portions of B using methyl orange (or phenolphthalein) as an indicator. Tabulate your burette readings and calculate the average volume of A used.
+    \fitem \textit{Note: WAEC may ask you to state the color change at the endpoint.}
+    \begin{sflist}
+        \item \textbf{If Methyl Orange:} Yellow (in base B) to Orange/Pink (at endpoint).
+        \item \textbf{If Phenolphthalein:} Pink (in base B) to Colorless (at endpoint).
+    \end{sflist}
+\end{flist}
+
+\secbox{2. Standard Concentration Calculations}{accentorange}{sectionbg3}
+\begin{flist}
+    \fitem Calculate the concentration of solution B in $g \text{ dm}^{-3}$. \textit{(Answer is already given in the instruction as 4.0g/dm³)}.
+    \fitem Calculate the concentration of solution B in $\text{mol dm}^{-3}$. \textit{(Formula: Conc in g/dm³ $\div$ Molar Mass of NaOH)}.
+    \fitem Calculate the concentration of solution A in $\text{mol dm}^{-3}$. \textit{(Using $C_AV_A / C_BV_B = n_A / n_B$)}.
+    \fitem Calculate the concentration of solution A in $g \text{ dm}^{-3}$.
+\end{flist}
+
+\secbox{3. Advanced Calculations (Based on Stock Preparation Data)}{accentpurple}{sectionbg4}
+\textit{WAEC loves to use the stock acid data to test advanced mole concepts. They can ask:}
+\begin{flist}
+    \fitem Calculate the concentration of the \textbf{concentrated} $H_2SO_4$ stock solution in $g \text{ dm}^{-3}$. \textit{(Formula: $1000 \times R.D \times \text{percentage purity}$)}.
+    \fitem Calculate the concentration of the \textbf{concentrated} $H_2SO_4$ stock solution in $\text{mol dm}^{-3}$.
+    \fitem Determine the theoretical concentration of Solution A based on the preparation data, and compare it with your experimental concentration from the titration.
+    \fitem Calculate the volume of the concentrated acid that would be required to prepare $250 \text{ cm}^3$ of $0.1 \text{ M}$ solution.
+\end{flist}
+
+\secbox{4. Yield and Product Calculations}{accentred}{sectionbg5}
+\begin{flist}
+    \fitem Calculate the mass of the salt (Sodium tetraoxosulphate (VI), $Na_2SO_4$) formed when 1 $dm^3$ (or 250 cm³) of solution B is completely neutralized.
+    \fitem Calculate the number of moles of water produced during the neutralization of the average titre of A.
+\end{flist}
+
+\vspace{10pt}
+
+% MAJOR SECTION 2
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=5pt,
+  boxrule=0pt, left=10pt, right=10pt, top=6pt, bottom=6pt]
+{\color{white}\normalsize\bfseries QUESTION 2: QUALITATIVE ANALYSIS (SALT ANALYSIS)}
+\end{tcolorbox}
+
+\secbox{The Setup}{jambblue}{sectionbg1}
+\begin{flist}
+    \fitem \textbf{Specimen C:} A 1:1 mixture of \textbf{Lead (II) carbonate ($PbCO_3$)} and \textbf{Starch}.
+    \fitem \textit{Chemistry Insight:} $PbCO_3$ is an insoluble inorganic salt. Starch is an insoluble (or partially soluble colloidal) organic carbohydrate.
+\end{flist}
+
+\secbox{1. Initial Separation (Filtration)}{accentgreen}{sectionbg2}
+\begin{flist}
+    \fitem \textbf{Question:} Put all of C into a beaker/boiling tube, add about $10 \text{ cm}^3$ of distilled water, stir thoroughly and filter. Keep the filtrate and the residue.
+    \fitem \textbf{Observation:} C partially dissolves. A white residue remains on the filter paper. The filtrate is a colorless/cloudy colloidal solution.
+    \fitem \textbf{Inference:} C is a mixture of soluble/colloidal and insoluble salts.
+\end{flist}
+
+\secbox{2. Tests on the Filtrate (Starch)}{accentorange}{sectionbg3}
+\begin{flist}
+    \fitem \textbf{Question:} To about $2 \text{ cm}^3$ of the filtrate, add a few drops of \textbf{Iodine solution}.
+    \fitem \textbf{Observation:} A blue-black / dark-blue coloration is observed.
+    \fitem \textbf{Inference:} Starch is present.
+\end{flist}
+
+\secbox{3. Tests on the Residue ($PbCO_3$)}{accentpurple}{sectionbg4}
+\textit{Because Lead carbonate is insoluble in water, you must dissolve it in acid. Notice that dilute $HNO_3$ is provided, NOT just HCl.}
+\begin{flist}
+    \fitem \textbf{Question:} To the residue in a test tube, add dilute $HNO_3$.
+    \fitem \textbf{Observation:} Effervescence occurs. A colorless, odorless gas is evolved which turns limewater milky. The residue dissolves to form a colorless solution.
+    \fitem \textbf{Inference:} $CO_2$ gas evolved from $CO_3^{2-}$ or $HCO_3^-$. Since it's a residue, $CO_3^{2-}$ is confirmed.
+\end{flist}
+
+\secbox{4. Testing for the Cation ($Pb^{2+}$) from the dissolved residue}{accentred}{sectionbg5}
+\textit{WAEC will ask you to divide the resulting solution from the $HNO_3$ test into several portions.}
+\begin{flist}
+    \fitem \textbf{Question:} To the first portion, add aqueous NaOH in drops, and then in excess.
+    \begin{sflist}
+        \item \textbf{Observation:} White precipitate formed. Precipitate is soluble in excess NaOH to form a colorless solution.
+        \item \textbf{Inference:} $Pb^{2+}$, $Zn^{2+}$, or $Al^{3+}$ present.
+    \end{sflist}
+    \fitem \textbf{Question:} To the second portion, add aqueous $NH_3$ in drops, and then in excess.
+    \begin{sflist}
+        \item \textbf{Observation:} White precipitate formed. Precipitate is \textbf{insoluble} in excess $NH_3$.
+        \item \textbf{Inference:} $Pb^{2+}$ or $Al^{3+}$ present. ($Zn^{2+}$ is absent).
+    \end{sflist}
+    \fitem \textbf{Question (Confirmatory Test 1):} To the third portion, add dilute HCl. Heat the mixture, then allow it to cool.
+    \begin{sflist}
+        \item \textbf{Observation:} White precipitate formed upon adding HCl. Precipitate dissolves on warming/heating to form a colorless solution, and reappears as needle-like crystals on cooling.
+        \item \textbf{Inference:} $Pb^{2+}$ is confirmed.
+    \end{sflist}
+    \fitem \textbf{Question (Confirmatory Test 2):} To the fourth portion, add dilute $H_2SO_4$.
+    \begin{sflist}
+        \item \textbf{Observation:} A heavy white precipitate is formed.
+        \item \textbf{Inference:} $Pb^{2+}$ is confirmed. (This is $PbSO_4$).
+    \end{sflist}
+\end{flist}
+
+\secbox{5. Distractor Tests (Using $AgNO_3$ and $BaCl_2$)}{jambblue}{sectionbg1}
+\textit{WAEC provided $AgNO_3$ and $BaCl_2$. They might ask you to add them to a portion of the dissolved residue just to test your confidence.}
+\begin{flist}
+    \fitem \textbf{Question:} Add $BaCl_2$ followed by dilute $HCl/HNO_3$.
+    \begin{sflist}
+        \item \textbf{Observation:} No visible reaction / No precipitate.
+        \item \textbf{Inference:} $SO_4^{2-}$, $SO_3^{2-}$, $CO_3^{2-}$ absent in the solution.
+    \end{sflist}
+    \fitem \textbf{Question:} Add $AgNO_3$ followed by dilute $HNO_3$.
+    \begin{sflist}
+        \item \textbf{Observation:} No visible reaction / No precipitate.
+        \item \textbf{Inference:} Halides ($Cl^-$, $Br^-$, $I^-$) absent.
+    \end{sflist}
+\end{flist}
+
+\secbox{6. Action of Heat (Dry Test)}{accentgreen}{sectionbg2}
+\begin{flist}
+    \fitem \textbf{Question:} Heat a small portion of C strongly in a dry test tube.
+    \fitem \textbf{Observation:} The white powder turns \textbf{yellow on cooling} and \textbf{reddish-brown when hot}. A colorless gas that turns limewater milky is evolved. Charring occurs (black mass formed) with a smell of burnt sugar.
+    \fitem \textbf{Inference:} Yellow cooling/Brown hot indicates Lead (II) Oxide ($PbO$) from $PbCO_3$. Gas is $CO_2$ from $CO_3^{2-}$. Charring indicates the presence of a carbohydrate (Starch).
+\end{flist}
+
+\vspace{10pt}
+
+% MAJOR SECTION 3
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=5pt,
+  boxrule=0pt, left=10pt, right=10pt, top=6pt, bottom=6pt]
+{\color{white}\normalsize\bfseries QUESTION 3: THEORY OF PRACTICAL}
+\end{tcolorbox}
+
+\secbox{Titration Theory}{accentorange}{sectionbg3}
+\begin{flist}
+    \fitem \textbf{Why is it wrong to prepare a standard solution of NaOH by weighing the solid pellets directly?} \textit{(Answer: NaOH is deliquescent; it absorbs moisture and $CO_2$ from the air, meaning its mass cannot be accurately weighed)}.
+    \fitem \textbf{Describe how you would safely prepare the dilute $H_2SO_4$ (Solution A) from the concentrated stock.} \textit{(Answer: Measure the required volume of distilled water into a beaker. Slowly add the concentrated acid to the water while stirring constantly. NEVER add water to concentrated acid to avoid an explosive boiling/splashing)}.
+    \fitem \textbf{Why is a white tile placed under the conical flask during titration?} \textit{(Answer: To provide a contrasting background, making it easier to accurately observe the color change at the endpoint)}.
+    \fitem \textbf{If a student adds $10 \text{ cm}^3$ of distilled water to the conical flask containing NaOH before titrating, how will it affect the titre value?} \textit{(Answer: It will have NO effect. The number of moles of the base in the flask remains the same, regardless of the volume of water added)}.
+\end{flist}
+
+\secbox{Qualitative Theory}{accentpurple}{sectionbg4}
+\begin{flist}
+    \fitem \textbf{Why was dilute $HNO_3$ used to dissolve the residue (Lead carbonate) instead of dilute HCl or $H_2SO_4$?} \textit{(Answer: $HNO_3$ forms soluble Lead (II) nitrate. If HCl or $H_2SO_4$ were used, they would form insoluble Lead (II) chloride or Lead (II) sulphate, which would coat the carbonate and stop further reaction)}.
+    \fitem \textbf{State one chemical test to distinguish between $Pb^{2+}$ and $Al^{3+}$ in a solution.} \textit{(Answer: Add dilute HCl. $Pb^{2+}$ will form a white precipitate that dissolves on heating, while $Al^{3+}$ will give no visible reaction. Alternatively, add dilute $H_2SO_4$; $Pb^{2+}$ forms a white precipitate, $Al^{3+}$ does not)}.
+    \fitem \textbf{State the separation technique you would use to recover pure Lead (II) carbonate from Mixture C.} \textit{(Answer: Add water to dissolve the starch, filter to obtain Lead (II) carbonate as the residue, wash the residue with distilled water, and dry)}.
+\end{flist}
+
+\vspace{15pt}
+% CLOSING BOX
+\begin{tcolorbox}[enhanced, colback=hackbg, colframe=hackborder,
+  boxrule=1.5pt, arc=6pt, left=14pt, right=14pt, top=10pt, bottom=10pt, breakable]
+{\color{hackborder}\large\bfseries Tutor's Final Advice}
+\vspace{6pt}
+You have the ultimate cheat sheet right here. For the titration, practice your moles, molarity, and density calculations. For the salt analysis, memorize the exact phrasing for Lead ($Pb^{2+}$), Carbonate ($CO_3^{2-}$), and Starch tests. WAEC marks strictly on how you record your observations (e.g., writing "White ppt" instead of "It turned white").
+\vspace{4pt}
+\hfill{\normalsize\color{accentgreen}\textbf{Good luck!}}
+\end{tcolorbox}
+
+\end{document}
