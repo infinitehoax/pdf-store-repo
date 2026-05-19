@@ -1,0 +1,287 @@
+%! TEX program = xelatex
+\documentclass[11pt,a4paper]{article}
+
+\usepackage{fontspec}
+\setmainfont{Poppins}[
+  UprightFont    = *-Regular,
+  BoldFont       = *-Bold,
+  ItalicFont     = *-Italic,
+  BoldItalicFont = *-BoldItalic,
+  Path           = ./fonts/,
+  Extension      = .ttf
+]
+\usepackage[a4paper, top=2cm, bottom=2cm, left=1.8cm, right=1.8cm]{geometry}
+\usepackage[dvipsnames,svgnames,table]{xcolor}
+
+\definecolor{jambblue}{HTML}{1A237E}
+\definecolor{accentgreen}{HTML}{00695C}
+\definecolor{accentorange}{HTML}{E65100}
+\definecolor{accentpurple}{HTML}{4A148C}
+\definecolor{accentred}{HTML}{B71C1C}
+\definecolor{sectionbg1}{HTML}{E8EAF6}
+\definecolor{sectionbg2}{HTML}{E0F2F1}
+\definecolor{sectionbg3}{HTML}{FFF3E0}
+\definecolor{sectionbg4}{HTML}{F3E5F5}
+\definecolor{sectionbg5}{HTML}{FCE4EC}
+\definecolor{hackbg}{HTML}{F1F8E9}
+\definecolor{hackborder}{HTML}{558B2F}
+\definecolor{trapbg}{HTML}{FFF3E0}
+\definecolor{trapborder}{HTML}{E65100}
+
+\usepackage{tcolorbox}
+\tcbuselibrary{skins, breakable, most}
+\usepackage{tikz}
+\usepackage{amsmath, amsfonts, amssymb}
+\usepackage{enumitem}
+\usepackage{parskip}
+\usepackage{microtype}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+
+% Section header box
+\newcounter{seccnt}
+\newcommand{\secbox}[3]{%
+  \stepcounter{seccnt}
+  \vspace{6pt}
+  \begin{tcolorbox}[
+    enhanced, colback=#3, colframe=#2, boxrule=0pt, leftrule=5pt,
+    arc=4pt, left=8pt, right=6pt, top=5pt, bottom=5pt, breakable
+  ]
+  {\color{#2}\small\bfseries #1}
+  \end{tcolorbox}%
+  \vspace{2pt}
+}
+
+% Formula list
+\newenvironment{flist}{%
+  \begin{itemize}[leftmargin=14pt, itemsep=5pt, topsep=4pt, parsep=0pt,
+    label={\color{jambblue}$\blacktriangleright$}]
+}{\end{itemize}\vspace{4pt}}
+
+% Sub-item list
+\newenvironment{sflist}{%
+  \begin{itemize}[leftmargin=16pt, itemsep=3pt, topsep=3pt, parsep=0pt,
+    label={\color{gray!70}$\bullet$}]
+}{\end{itemize}}
+
+\newcommand{\fitem}{\item}
+
+% Hack box
+\newcommand{\hackbox}[1]{%
+  \vspace{4pt}
+  \begin{tcolorbox}[enhanced, colback=hackbg, colframe=hackborder,
+    boxrule=1pt, arc=3pt, left=8pt, right=6pt, top=4pt, bottom=4pt, breakable]
+  {\color{hackborder}\small\bfseries HACK:} \small #1
+  \end{tcolorbox}
+  \vspace{2pt}
+}
+
+% Trap box
+\newcommand{\trapbox}[1]{%
+  \vspace{4pt}
+  \begin{tcolorbox}[enhanced, colback=trapbg, colframe=trapborder,
+    boxrule=1pt, arc=3pt, left=8pt, right=6pt, top=4pt, bottom=4pt, breakable]
+  {\color{trapborder}\small\bfseries TRAP:} \small #1
+  \end{tcolorbox}
+  \vspace{2pt}
+}
+
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[C]{\color{gray}\small \textsf{Page \thepage}}
+
+\begin{document}
+\begin{tcolorbox}[enhanced, colback=accentpurple, colframe=accentpurple, arc=8pt,
+  boxrule=0pt, left=14pt, right=14pt, top=12pt, bottom=12pt]
+\begin{center}
+  {\color{white}\LARGE\bfseries CHEMISTRY PRACTICAL: ADVANCED PREDICTED QUESTIONS}\\[5pt]
+  {\color{white!75!accentpurple}\normalsize Deep-Dive Questions on Titration, Lead Carbonate, and Starch}
+\end{center}
+\end{tcolorbox}
+
+\vspace{10pt}
+
+\begin{tcolorbox}[enhanced, colback=sectionbg4, colframe=accentpurple,
+  boxrule=1pt, arc=4pt, left=10pt, right=10pt, top=8pt, bottom=8pt]
+WAEC often tests the \textbf{fringes} of the syllabus in the ``Theory of Practical'' (Question 3) or as sub-questions in the titration and qualitative analysis. Because they provided specific data (like the specific gravity of the acid, starch as an organic compound, and a toxic heavy metal like Lead), they have opened the door to advanced questions.
+\end{tcolorbox}
+
+\vspace{10pt}
+
+% MAJOR SECTION 1
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=5pt,
+  boxrule=0pt, left=10pt, right=10pt, top=6pt, bottom=6pt]
+{\color{white}\normalsize\bfseries CATEGORY 1: ADVANCED STOICHIOMETRY \& TITRATION TWISTS}
+\end{tcolorbox}
+
+\textit{Mapped to Syllabus Section 6.0: Stoichiometry and Section 9.0: Acids, Bases, and Salts. Beyond simple $C_A V_A = C_B V_B$, WAEC can test your understanding of moles, ions, and pH.}
+
+\secbox{1. The Stock Solution Calculation}{jambblue}{sectionbg1}
+\begin{flist}
+    \fitem \textbf{Question:} Given that the concentrated $H_2SO_4$ has a specific gravity of 1.84 and a percentage purity of 98\%, calculate the concentration of the original concentrated acid in $\text{mol dm}^{-3}$.
+    \fitem \textbf{Answer/Method:}
+    \begin{sflist}
+        \item Mass concentration = $\frac{1000 \times \text{Specific Gravity} \times \text{Percentage Purity}}{100}$
+        \item Mass conc. = $\frac{1000 \times 1.84 \times 98}{100} = 1803.2 \text{ g dm}^{-3}$.
+        \item Molar concentration = $\frac{1803.2}{\text{Molar Mass of } H_2SO_4 (98)} = \mathbf{18.4 \text{ mol dm}^{-3}}$.
+    \end{sflist}
+\end{flist}
+
+\secbox{2. The Dilution Factor Question}{accentgreen}{sectionbg2}
+\begin{flist}
+    \fitem \textbf{Question:} $5.60 \text{ cm}^3$ of this concentrated acid was diluted to $1 \text{ dm}^3$ ($1000 \text{ cm}^3$). Calculate the theoretical concentration of Solution A in $\text{mol dm}^{-3}$.
+    \fitem \textbf{Answer/Method:} Use $C_1 V_1 = C_2 V_2$.
+    \begin{sflist}
+        \item $18.4 \times 5.60 = C_2 \times 1000$.
+        \item $C_2 = \mathbf{0.103 \text{ mol dm}^{-3}}$.
+    \end{sflist}
+\end{flist}
+
+\secbox{3. pH and pOH Calculations}{accentorange}{sectionbg3}
+\begin{flist}
+    \fitem \textbf{Question:} Calculate the pH of Solution B (NaOH containing $4.0 \text{ g dm}^{-3}$).
+    \fitem \textbf{Answer/Method:}
+    \begin{sflist}
+        \item Molarity of NaOH = $\frac{4.0}{40} = 0.1 \text{ mol dm}^{-3}$.
+        \item Since NaOH is a strong base, $[OH^-] = 0.1 \text{ M}$ (or $10^{-1}$).
+        \item $pOH = -\log[OH^-] = -\log(10^{-1}) = 1$.
+        \item $pH = 14 - pOH = 14 - 1 = \mathbf{13}$.
+    \end{sflist}
+\end{flist}
+
+\secbox{4. Avogadro's Constant \& Ions}{accentpurple}{sectionbg4}
+\begin{flist}
+    \fitem \textbf{Question:} Calculate the number of Sodium ions ($Na^+$) present in $25.0 \text{ cm}^3$ of Solution B. ($N_A = 6.02 \times 10^{23}$)
+    \fitem \textbf{Answer/Method:}
+    \begin{sflist}
+        \item Moles of NaOH in 25 cm³ = $\frac{0.1 \times 25}{1000} = 0.0025 \text{ moles}$.
+        \item Since 1 mole of NaOH contains 1 mole of $Na^+$, moles of $Na^+$ = $0.0025$.
+        \item Number of $Na^+$ ions = $0.0025 \times 6.02 \times 10^{23} = \mathbf{1.505 \times 10^{21} \text{ ions}}$.
+    \end{sflist}
+\end{flist}
+
+\secbox{5. Indicator Theory}{accentred}{sectionbg5}
+\begin{flist}
+    \fitem \textbf{Question:} Why is methyl orange a suitable indicator for this titration? State its working pH range.
+    \fitem \textbf{Answer:} It is a titration between a strong acid ($H_2SO_4$) and a strong base (NaOH). For a strong acid/strong base titration, any indicator (methyl orange or phenolphthalein) is suitable because the pH change at the end-point is steep enough to cover the working range of both. Methyl orange works in the pH range of \textbf{3.1 to 4.4}.
+\end{flist}
+
+\vspace{10pt}
+
+% MAJOR SECTION 2
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=5pt,
+  boxrule=0pt, left=10pt, right=10pt, top=6pt, bottom=6pt]
+{\color{white}\normalsize\bfseries CATEGORY 2: DEEP QUALITATIVE MECHANICS ($PbCO_3$)}
+\end{tcolorbox}
+
+\textit{Mapped to Syllabus Section 16.0: Qualitative Analysis. WAEC will not just ask you to test for the ions; they will ask \textit{why} certain things happen.}
+
+\secbox{1. The ``Passivity'' Question}{jambblue}{sectionbg1}
+\begin{flist}
+    \fitem \textbf{Question:} Why is it not advisable to use dilute $H_2SO_4$ or dilute $HCl$ to dissolve the residue (Lead (II) carbonate) instead of dilute $HNO_3$?
+    \fitem \textbf{Answer:} If dilute $H_2SO_4$ or $HCl$ is used, an \textbf{insoluble coating} of Lead (II) sulphate ($PbSO_4$) or Lead (II) chloride ($PbCl_2$) will form on the surface of the carbonate. This insoluble layer stops further reaction (passivates the salt), preventing the carbonate from dissolving completely. $HNO_3$ is used because all nitrates are soluble.
+\end{flist}
+
+\secbox{2. Thermal Decomposition (Action of Heat)}{accentgreen}{sectionbg2}
+\begin{flist}
+    \fitem \textbf{Question:} Write a balanced chemical equation for the action of heat on the residue ($PbCO_3$). State the colour changes observed.
+    \fitem \textbf{Answer:} $PbCO_3(s) \xrightarrow{\Delta} PbO(s) + CO_2(g)$.
+    \fitem \textbf{Colour change:} The white solid turns \textbf{reddish-brown when hot} and \textbf{yellow when cold}. (The yellow solid is Lead (II) oxide, also known as litharge).
+\end{flist}
+
+\secbox{3. Unorthodox Confirmatory Tests for $Pb^{2+}$}{accentorange}{sectionbg3}
+\begin{flist}
+    \fitem \textbf{Question:} What would be observed if aqueous Potassium Iodide ($KI$) is added to a solution of the residue? Write the ionic equation.
+    \fitem \textbf{Answer:} A \textbf{golden-yellow precipitate} is formed.
+    \fitem \textbf{Ionic Equation:} $Pb^{2+}_{(aq)} + 2I^-_{(aq)} \rightarrow PbI_{2(s)}$
+    \fitem \textbf{Question:} What would be observed if Potassium Chromate ($K_2CrO_4$) is added?
+    \fitem \textbf{Answer:} A \textbf{bright yellow precipitate} of Lead (II) chromate is formed.
+\end{flist}
+
+\secbox{4. Differentiating Similar Ions}{accentpurple}{sectionbg4}
+\begin{flist}
+    \fitem \textbf{Question:} Both $Pb^{2+}$ and $Al^{3+}$ give a white precipitate soluble in excess NaOH and insoluble in excess $NH_3$. Give ONE chemical test to distinguish between them.
+    \fitem \textbf{Answer:} Add dilute $HCl$ to the solution. $Pb^{2+}$ will form a white precipitate that dissolves on heating and reappears as needle-like crystals on cooling. $Al^{3+}$ will give NO visible reaction (no precipitate).
+\end{flist}
+
+\vspace{10pt}
+
+% MAJOR SECTION 3
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=5pt,
+  boxrule=0pt, left=10pt, right=10pt, top=6pt, bottom=6pt]
+{\color{white}\normalsize\bfseries CATEGORY 3: THE BIOCHEMISTRY / ORGANIC TWIST (STARCH)}
+\end{tcolorbox}
+
+\textit{Mapped to Syllabus Section 13.0: Carbon Compounds and Section 15.0: Basic Biochemistry. Because starch is included, WAEC has the perfect opportunity to mix inorganic and organic chemistry.}
+
+\secbox{1. Hydrolysis of Carbohydrates}{jambblue}{sectionbg1}
+\begin{flist}
+    \fitem \textbf{Question:} A portion of the filtrate (starch solution) is boiled with dilute Hydrochloric acid for 10 minutes, cooled, and neutralized with NaOH. Fehling's solution is then added and the mixture is heated. State the observations and inferences.
+    \fitem \textbf{Observation:} A \textbf{brick-red precipitate} is formed.
+    \fitem \textbf{Inference:} The starch has been \textbf{hydrolyzed} by the acid into simple reducing sugars (Glucose). Fehling's solution tests positive for reducing sugars.
+\end{flist}
+
+\secbox{2. Nature of the Mixture}{accentgreen}{sectionbg2}
+\begin{flist}
+    \fitem \textbf{Question:} When distilled water is added to sample C and filtered, is the resulting filtrate a true solution? Give a reason for your answer.
+    \fitem \textbf{Answer:} No, it is a \textbf{colloidal solution (or starch sol)}. Starch molecules are macromolecules (polymers) that are too large to form a true solution but small enough to remain suspended in water, exhibiting the Tyndall effect.
+\end{flist}
+
+\secbox{3. Monomers and Polymers}{accentorange}{sectionbg3}
+\begin{flist}
+    \fitem \textbf{Question:} Starch is a natural polymer. Name the monomeric unit that makes up starch.
+    \fitem \textbf{Answer:} $\alpha$-Glucose.
+\end{flist}
+
+\vspace{10pt}
+
+% MAJOR SECTION 4
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=5pt,
+  boxrule=0pt, left=10pt, right=10pt, top=6pt, bottom=6pt]
+{\color{white}\normalsize\bfseries CATEGORY 4: LABORATORY ERRORS, SAFETY \& TECHNIQUES}
+\end{tcolorbox}
+
+\textit{Mapped to Item 14 of the Supervisor's Instructions: Caution Statement on Toxicity. WAEC put this here specifically because of Lead. They will definitely test your safety knowledge.}
+
+\secbox{1. Heavy Metal Toxicity}{jambblue}{sectionbg1}
+\begin{flist}
+    \fitem \textbf{Question:} Specimen C contains a heavy metal compound. State two safety precautions a student must take when handling Specimen C in the laboratory.
+    \fitem \textbf{Answer:}
+    \begin{sflist}
+        \item Wash hands thoroughly with soap and water immediately after handling the specimen.
+        \item Avoid inhaling the dust of the specimen.
+        \item Do not ingest/taste the specimen.
+    \end{sflist}
+\end{flist}
+
+\secbox{2. Titration Mechanics and Errors}{accentgreen}{sectionbg2}
+\begin{flist}
+    \fitem \textbf{Question:} Why is it necessary to rinse the burette with the acid (Solution A) before filling it, but the conical flask is ONLY rinsed with distilled water?
+    \fitem \textbf{Answer:} The burette is rinsed with acid to remove residual water, which would dilute the acid and change its concentration. The conical flask is rinsed only with distilled water because rinsing it with the base would introduce extra moles of base into the flask, leading to an inaccurate, higher titre value.
+    \fitem \textbf{Question:} What is the effect of an air bubble trapped at the tip of the burette during titration?
+    \fitem \textbf{Answer:} The air bubble will take up volume. When the tap is opened, the bubble escapes, and the volume read on the burette will be greater than the actual volume of acid delivered into the flask. This leads to an overestimation of the acid volume (a higher titre value).
+    \fitem \textbf{Question:} Why must the funnel be removed from the top of the burette before commencing titration?
+    \fitem \textbf{Answer:} Drops of acid left in the funnel could fall into the burette during the titration, causing the recorded volume to be lower than the actual volume used.
+\end{flist}
+
+\secbox{3. Separation Techniques}{accentorange}{sectionbg3}
+\begin{flist}
+    \fitem \textbf{Question:} Describe briefly how you would recover a pure, dry sample of Lead (II) carbonate from Mixture C.
+    \fitem \textbf{Answer:} Add distilled water to Mixture C and stir thoroughly to form a starch colloidal suspension. Filter the mixture using a filter paper and funnel. The Lead (II) carbonate will remain on the filter paper as the residue. Wash the residue with a little distilled water to remove impurities, and leave it to dry between folds of filter paper or in a desiccator.
+\end{flist}
+
+\vspace{15pt}
+% CLOSING BOX
+\begin{tcolorbox}[enhanced, colback=hackbg, colframe=hackborder,
+  boxrule=1.5pt, arc=6pt, left=14pt, right=14pt, top=10pt, bottom=10pt, breakable]
+{\color{hackborder}\large\bfseries Final Mastery Tip}
+\vspace{6pt}
+This exhaustive, ``no-limits'' list covers all other types of questions WAEC can spin from this exact setup. Master these advanced concepts, and you will be prepared for any curveball Question 3 might throw!
+\vspace{4pt}
+\hfill{\normalsize\color{accentgreen}\textbf{Aim for the A1!}}
+\end{tcolorbox}
+
+\end{document}
