@@ -1,0 +1,227 @@
+%! TEX program = xelatex
+\documentclass[11pt,a4paper]{article}
+
+\usepackage{fontspec}
+\setmainfont{Poppins}[
+  UprightFont    = *-Regular,
+  BoldFont       = *-Bold,
+  ItalicFont     = *-Italic,
+  BoldItalicFont = *-BoldItalic,
+  Path           = ./fonts/,
+  Extension      = .ttf
+]
+\usepackage[a4paper, top=2cm, bottom=2cm, left=1.8cm, right=1.8cm]{geometry}
+\usepackage[dvipsnames,svgnames,table]{xcolor}
+
+\definecolor{jambblue}{HTML}{1A237E}
+\definecolor{accentgreen}{HTML}{00695C}
+\definecolor{accentorange}{HTML}{E65100}
+\definecolor{accentpurple}{HTML}{4A148C}
+\definecolor{accentred}{HTML}{B71C1C}
+\definecolor{sectionbg1}{HTML}{E8EAF6}
+\definecolor{sectionbg2}{HTML}{E0F2F1}
+\definecolor{sectionbg3}{HTML}{FFF3E0}
+\definecolor{sectionbg4}{HTML}{F3E5F5}
+\definecolor{sectionbg5}{HTML}{FCE4EC}
+\definecolor{hackbg}{HTML}{F1F8E9}
+\definecolor{hackborder}{HTML}{558B2F}
+\definecolor{trapbg}{HTML}{FFF3E0}
+\definecolor{trapborder}{HTML}{E65100}
+
+\usepackage{tcolorbox}
+\tcbuselibrary{skins, breakable, most}
+\usepackage{tikz}
+\usepackage{amsmath, amsfonts, amssymb}
+\usepackage{enumitem}
+\usepackage{parskip}
+\usepackage{microtype}
+\usepackage{tabularx}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+
+% Section header box
+\newcounter{seccnt}
+\newcommand{\secbox}[3]{%
+  \stepcounter{seccnt}
+  \vspace{6pt}
+  \begin{tcolorbox}[
+    enhanced, colback=#3, colframe=#2, boxrule=0pt, leftrule=5pt,
+    arc=4pt, left=8pt, right=6pt, top=5pt, bottom=5pt, breakable
+  ]
+  {\color{#2}\small\bfseries #1}
+  \end{tcolorbox}%
+  \vspace{2pt}
+}
+
+% Formula list
+\newenvironment{flist}{%
+  \begin{itemize}[leftmargin=14pt, itemsep=5pt, topsep=4pt, parsep=0pt,
+    label={\color{jambblue}$\blacktriangleright$}]
+}{\end{itemize}\vspace{4pt}}
+
+% Sub-item list
+\newenvironment{sflist}{%
+  \begin{itemize}[leftmargin=16pt, itemsep=3pt, topsep=3pt, parsep=0pt,
+    label={\color{gray!70}$\bullet$}]
+}{\end{itemize}}
+
+\newcommand{\fitem}{\item}
+
+% Hack box
+\newcommand{\hackbox}[1]{%
+  \vspace{4pt}
+  \begin{tcolorbox}[enhanced, colback=hackbg, colframe=hackborder,
+    boxrule=1pt, arc=3pt, left=8pt, right=6pt, top=4pt, bottom=4pt, breakable]
+  {\color{hackborder}\small\bfseries HACK:} \small #1
+  \end{tcolorbox}
+  \vspace{2pt}
+}
+
+% Trap box
+\newcommand{\trapbox}[1]{%
+  \vspace{4pt}
+  \begin{tcolorbox}[enhanced, colback=trapbg, colframe=trapborder,
+    boxrule=1pt, arc=3pt, left=8pt, right=6pt, top=4pt, bottom=4pt, breakable]
+  {\color{trapborder}\small\bfseries TRAP:} \small #1
+  \end{tcolorbox}
+  \vspace{2pt}
+}
+
+\begin{document}
+\pagestyle{empty}
+
+% TITLE BANNER
+\begin{tcolorbox}[enhanced, colback=accentred, colframe=accentred, arc=8pt,
+  boxrule=0pt, left=14pt, right=14pt, top=12pt, bottom=12pt]
+\begin{center}
+  {\color{white}\LARGE\bfseries CHEMISTRY PRACTICAL: ANSWERED VERSION}\\[5pt]
+  {\color{white!75!accentred}\normalsize Detailed Calculations, Observations \& Theoretical Answers}
+\end{center}
+\end{tcolorbox}
+
+\vspace{10pt}
+
+\trapbox{
+  \textbf{IMPORTANT INSTRUCTIONS FOR EXAM DAY:}
+  \begin{enumerate}
+    \item \textbf{DO NOT} copy the burette readings (titre values) I have provided below. You \textbf{MUST} use the actual burette readings you get in the laboratory. I have used $12.10 \text{ cm}^3$ as a \textit{dummy average titre} so you can see exactly how the calculation is laid out.
+    \item Ensure you state the volume of the pipette used (either 20.0 cm³ or 25.0 cm³). I am using \textbf{25.0 cm³} for these calculations.
+  \end{enumerate}
+}
+
+% MAJOR SECTION 1
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=5pt,
+  boxrule=0pt, left=10pt, right=10pt, top=6pt, bottom=6pt]
+{\color{white}\normalsize\bfseries QUESTION 1: QUANTITATIVE ANALYSIS (TITRATION)}
+\end{tcolorbox}
+
+\secbox{1(a) Tabulation of Results}{jambblue}{sectionbg1}
+\textbf{Volume of Pipette used = 25.00 cm³} \\
+\textbf{Indicator used = Methyl Orange}
+
+\vspace{8pt}
+\begin{center}
+\begin{tabularx}{\textwidth}{|X|c|c|c|c|}
+\hline
+\rowcolor{sectionbg1} \textbf{Burette Readings} & \textbf{Rough} & \textbf{1st Titr.} & \textbf{2nd Titr.} & \textbf{3rd Titr.} \\ \hline
+Final Burette Reading (cm³) & 12.30 & 12.10 & 24.20 & 12.10 \\ \hline
+Initial Burette Reading (cm³) & 0.00 & 0.00 & 12.10 & 0.00 \\ \hline
+\textbf{Volume of Acid Used (cm³)} & \textbf{12.30} & \textbf{12.10} & \textbf{12.10} & \textbf{12.10} \\ \hline
+\end{tabularx}
+\end{center}
+
+\vspace{8pt}
+\textbf{Average volume of acid (A) used:} \\
+Average Titre = $\frac{12.10 + 12.10 + 12.10}{3} = \mathbf{12.10 \text{ cm}^3}$
+
+\textbf{Equation of Reaction:} \\
+\[ H_2SO_4 + 2NaOH \rightarrow Na_2SO_4 + 2H_2O \]
+
+\secbox{(b) Calculations}{accentgreen}{sectionbg2}
+\begin{flist}
+    \fitem \textbf{(i) Concentration of Solution B ($NaOH$) in $\text{mol dm}^{-3}$}
+    \begin{sflist}
+        \item Molar mass of $NaOH = 23 + 16 + 1 = 40 \text{ gmol}^{-1}$
+        \item Mass concentration of B = $4.0 \text{ gdm}^{-3}$
+        \item $\text{Molar Concentration} = \frac{\text{Mass Concentration}}{\text{Molar Mass}}$
+        \item Concentration of B = $\frac{4.0}{40} = \mathbf{0.100 \text{ mol dm}^{-3}}$
+    \end{sflist}
+
+    \fitem \textbf{(ii) Concentration of Solution A ($H_2SO_4$) in $\text{mol dm}^{-3}$}
+    \begin{sflist}
+        \item Using the formula: $\frac{C_A V_A}{C_B V_B} = \frac{n_A}{n_B}$
+        \item $C_A = ?$, $V_A = 12.10 \text{ cm}^3$, $C_B = 0.100 \text{ mol dm}^{-3}$, $V_B = 25.0 \text{ cm}^3$, $n_A = 1$, $n_B = 2$
+        \item $C_A = \frac{C_B V_B n_A}{V_A n_B} = \frac{0.100 \times 25.0 \times 1}{12.10 \times 2} = \frac{2.5}{24.20}$
+        \item \textbf{Concentration of A ($C_A$) = 0.103 $\text{mol dm}^{-3}$} \textit{(to 3 sig figs)}
+    \end{sflist}
+
+    \fitem \textbf{(iii) Concentration of Solution A in $\text{g dm}^{-3}$}
+    \begin{sflist}
+        \item Molar mass of $H_2SO_4 = (1 \times 2) + 32 + (16 \times 4) = 98 \text{ gmol}^{-1}$
+        \item $\text{Mass concentration} = \text{Molar concentration} \times \text{Molar mass}$
+        \item Mass conc. of A = $0.103 \times 98 = \mathbf{10.09 \text{ g dm}^{-3}}$
+    \end{sflist}
+\end{flist}
+
+% MAJOR SECTION 2
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=5pt,
+  boxrule=0pt, left=10pt, right=10pt, top=6pt, bottom=6pt]
+{\color{white}\normalsize\bfseries QUESTION 2: QUALITATIVE ANALYSIS (SALT ANALYSIS)}
+\end{tcolorbox}
+
+\begin{center}
+{\small
+\begin{tabularx}{\textwidth}{|p{4.2cm}|X|X|}
+\hline
+\rowcolor{jambblue} \textcolor{white}{\textbf{TEST}} & \textcolor{white}{\textbf{OBSERVATION}} & \textcolor{white}{\textbf{INFERENCE}} \\ \hline
+\textbf{(a)} Put all of sample C into a beaker, add about 10 cm³ of distilled water, stir thoroughly and filter. & Sample C partially dissolves. A colourless (or cloudy) filtrate and a white residue are obtained. & C is a mixture of soluble and insoluble salts. \\ \hline
+\textbf{(b)} To about 2 cm³ of the \textbf{filtrate}, add a few drops of Iodine solution. & A blue-black / dark-blue colouration is observed. & Starch is present. \\ \hline
+\textbf{(c)} To the \textbf{residue} in a test tube, add dilute $HNO_3$. & Effervescence occurs. A colourless, odourless gas is evolved which turns limewater milky. The residue dissolves to form a colourless solution. & $CO_2$ gas evolved from $CO_3^{2-}$ or $HCO_3^-$. \newline Since it is a residue, $CO_3^{2-}$ is present. \\ \hline
+\textbf{(d)} Divide the resulting solution from (c) into four portions. & & \\ \hline
+\textbf{(i)} To the first portion, add aqueous NaOH in drops, and then in excess. & White precipitate formed. \newline Precipitate dissolves in excess NaOH to form a colourless solution. & $Pb^{2+}$, $Al^{3+}$, or $Zn^{2+}$ is present. \\ \hline
+\textbf{(ii)} To the second portion, add aqueous $NH_3$ in drops, and then in excess. & White precipitate formed. \newline Precipitate is insoluble in excess $NH_3$. & $Pb^{2+}$ or $Al^{3+}$ is present. ($Zn^{2+}$ is absent). \\ \hline
+\textbf{(iii)} To the third portion, add dilute HCl. Heat the mixture, then allow to cool. & White precipitate formed. \newline Precipitate dissolves on warming/heating to give a colourless solution, and reappears as needle-like crystals on cooling. & $Pb^{2+}$ is confirmed. \\ \hline
+\textbf{(iv)} To the fourth portion, add dilute $H_2SO_4$. & A heavy white precipitate is formed. & $Pb^{2+}$ is confirmed. \\ \hline
+\end{tabularx}
+}
+\end{center}
+
+\secbox{Alternative Distractor Tests}{accentorange}{sectionbg3}
+\begin{center}
+{\small
+\begin{tabularx}{\textwidth}{|p{4.2cm}|X|X|}
+\hline
+\textbf{(i)} To another portion of the solution, add $BaCl_2(aq)$ followed by dilute $HNO_3$. & No visible reaction / No precipitate formed. & $SO_4^{2-}$, $SO_3^{2-}$, $CO_3^{2-}$ are absent in the solution. \\ \hline
+\textbf{(ii)} To another portion, add $AgNO_3(aq)$ followed by dilute $HNO_3$. & No visible reaction / No precipitate formed. & $Cl^-$, $Br^-$, $I^-$ are absent. \\ \hline
+\end{tabularx}
+}
+\end{center}
+
+% MAJOR SECTION 3
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=5pt,
+  boxrule=0pt, left=10pt, right=10pt, top=6pt, bottom=6pt]
+{\color{white}\normalsize\bfseries QUESTION 3: THEORY OF PRACTICAL (PREDICTED ANSWERS)}
+\end{tcolorbox}
+
+\secbox{Theoretical Questions}{accentpurple}{sectionbg4}
+\begin{flist}
+    \fitem \textbf{1. Why was dilute $HNO_3$ used to dissolve the residue instead of dilute $HCl$ or dilute $H_2SO_4$?} \\
+    \textbf{Answer:} Dilute $HNO_3$ reacts with Lead (II) carbonate to form Lead (II) nitrate, which is a soluble salt, allowing the reaction to go to completion. If HCl or $H_2SO_4$ were used, they would form insoluble Lead (II) chloride or Lead (II) sulphate, which would coat the unreacted carbonate and stop the reaction.
+
+    \fitem \textbf{2. State one chemical test to distinguish between $Pb^{2+}$ and $Al^{3+}$ in solution.} \\
+    \textbf{Answer:} Add dilute HCl to the solution. $Pb^{2+}$ will form a white precipitate which dissolves on heating and reappears on cooling. $Al^{3+}$ will give no visible reaction (no precipitate). \textit{(Alternatively: Add dilute $H_2SO_4$. $Pb^{2+}$ forms a white precipitate; $Al^{3+}$ gives no precipitate)}.
+
+    \fitem \textbf{3. State two precautions taken during the titration.} \\
+    \textbf{Answer:}
+    \begin{enumerate}
+        \item I ensured there were no air bubbles in the burette/pipette.
+        \item I took my burette readings at eye level to avoid parallax error.
+        \item I removed the funnel from the burette before taking my initial reading.
+    \end{enumerate}
+
+    \fitem \textbf{4. Why can standard sodium hydroxide solution not be prepared by weighing the solid accurately?} \\
+    \textbf{Answer:} Sodium hydroxide is deliquescent. It absorbs moisture and carbon (IV) oxide ($CO_2$) from the atmosphere, making it impossible to determine its exact mass by direct weighing.
+\end{flist}
+
+\end{document}
