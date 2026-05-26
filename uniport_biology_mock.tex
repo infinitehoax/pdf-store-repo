@@ -1,0 +1,1721 @@
+%! TEX program = xelatex
+\documentclass[11pt,a4paper]{article}
+
+\usepackage{fontspec}
+\setmainfont{Poppins}[
+  UprightFont    = *-Regular,
+  BoldFont       = *-Bold,
+  ItalicFont     = *-Italic,
+  BoldItalicFont = *-BoldItalic,
+  Path           = ./fonts/,
+  Extension      = .ttf
+]
+\usepackage[a4paper, top=2cm, bottom=2cm, left=1.5cm, right=1.5cm, columnsep=1cm]{geometry}
+\usepackage{multicol}
+\usepackage[dvipsnames,svgnames,table]{xcolor}
+
+\definecolor{jambblue}{HTML}{1A237E}
+\definecolor{accentgreen}{HTML}{00695C}
+\definecolor{accentorange}{HTML}{E65100}
+\definecolor{accentpurple}{HTML}{4A148C}
+\definecolor{accentred}{HTML}{B71C1C}
+\definecolor{sectionbg1}{HTML}{E8EAF6}
+\definecolor{sectionbg2}{HTML}{E0F2F1}
+\definecolor{sectionbg3}{HTML}{FFF3E0}
+\definecolor{sectionbg4}{HTML}{F3E5F5}
+\definecolor{sectionbg5}{HTML}{FCE4EC}
+\definecolor{hackbg}{HTML}{F1F8E9}
+\definecolor{hackborder}{HTML}{558B2F}
+\definecolor{trapbg}{HTML}{FFF3E0}
+\definecolor{trapborder}{HTML}{E65100}
+
+\usepackage{tcolorbox}
+\tcbuselibrary{skins, breakable, most}
+\usepackage{tikz}
+\usepackage{amsmath, amsfonts, amssymb}
+\usepackage{enumitem}
+\usepackage{parskip}
+\usepackage{microtype}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+
+% Section header box
+\newcounter{seccnt}
+\newcommand{\secbox}[3]{%
+  \stepcounter{seccnt}
+  \vspace{6pt}
+  \begin{tcolorbox}[
+    enhanced, colback=#3, colframe=#2, boxrule=0pt, leftrule=5pt,
+    arc=4pt, left=8pt, right=6pt, top=5pt, bottom=5pt, breakable
+  ]
+  {\color{#2}\small\bfseries #1}
+  \end{tcolorbox}%
+  \vspace{2pt}
+}
+
+% Formula list
+\newenvironment{flist}{%
+  \begin{itemize}[leftmargin=14pt, itemsep=5pt, topsep=4pt, parsep=0pt,
+    label={\color{jambblue}$\blacktriangleright$}]
+}{\end{itemize}\vspace{4pt}}
+
+% Sub-item list
+\newenvironment{sflist}{%
+  \begin{itemize}[leftmargin=16pt, itemsep=3pt, topsep=3pt, parsep=0pt,
+    label={\color{gray!70}$\bullet$}]
+}{\end{itemize}}
+
+\newcommand{\fitem}{\item}
+
+% Hack box
+\newcommand{\hackbox}[1]{%
+  \vspace{4pt}
+  \begin{tcolorbox}[enhanced, colback=hackbg, colframe=hackborder,
+    boxrule=1pt, arc=3pt, left=8pt, right=6pt, top=4pt, bottom=4pt, breakable]
+  {\color{hackborder}\small\bfseries TUTOR'S EXPLANATION:} \small #1
+  \end{tcolorbox}
+  \vspace{2pt}
+}
+
+% Trap box
+\newcommand{\trapbox}[1]{%
+  \vspace{4pt}
+  \begin{tcolorbox}[enhanced, colback=trapbg, colframe=trapborder,
+    boxrule=1pt, arc=3pt, left=8pt, right=6pt, top=4pt, bottom=4pt, breakable]
+  {\color{trapborder}\small\bfseries ANSWER:} \small #1
+  \end{tcolorbox}
+  \vspace{2pt}
+}
+
+\begin{document}
+\pagestyle{empty}
+
+% TITLE BANNER
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=8pt,
+  boxrule=0pt, left=14pt, right=14pt, top=12pt, bottom=12pt]
+\begin{center}
+  {\color{white}\LARGE\bfseries UNIPORT POST-UTME BIOLOGY MOCK}\\[5pt]
+  {\color{white!75!jambblue}\normalsize 101 Comprehensive Questions with Tutor's Explanations}
+\end{center}
+\end{tcolorbox}
+
+\vspace{10pt}
+\begin{multicols}{2}
+\secbox{Question 1}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem The lenticels:
+  \begin{sflist}
+    \item A. remove excess water in plant
+    \item B. absorbs water from the
+atmosphere
+    \item C. is for gaseous exchange
+    \item D. absorbs light
+    \item E. stores food
+  \end{sflist}
+\end{flist}
+\trapbox{C.
+is for gaseous exchange}
+\hackbox{Lenticels are small, raised pores
+found on the stems and roots of woody plants that allow for the exchange of
+gases (oxygen and carbon dioxide) between the internal tissues and the
+atmosphere.}
+
+\secbox{Question 2}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem A photometer is used to determine the rate at which a shoot
+  \begin{sflist}
+    \item A. respires
+    \item B. sucks air bubbles
+    \item C. lose weight
+    \item D. absorbs air
+    \item E. transpires
+  \end{sflist}
+\end{flist}
+\trapbox{E.
+transpires}
+\hackbox{Take note of this UNIPORT typo! The correct
+instrument is a potometer, which measures the rate of water uptake
+(transpiration). A photometer measures light intensity. However, always pick
+"transpires" when you see this exact question in the exam.}
+
+\secbox{Question 3}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem One of these is not a digestive enzyme.
+  \begin{sflist}
+    \item A. bile
+    \item B. lipase
+    \item C. maltase
+    \item D. pepsin
+    \item E. ptyalin
+  \end{sflist}
+\end{flist}
+\trapbox{A. bile}
+\hackbox{Bile is produced by the
+liver and emulsifies fats (breaks them into smaller droplets). It is a fluid,
+not an enzyme.}
+
+\secbox{Question 4}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem Which of these is not metamerically segmented?
+  \begin{sflist}
+    \item A. tapeworm
+    \item B. earthworm
+    \item C. centipede
+    \item D. cray sh
+    \item E. shark
+  \end{sflist}
+\end{flist}
+\trapbox{A. tapeworm (or E. shark based on some
+UNIPORT keys)}
+\hackbox{Earthworms, crayfish, and centipedes are
+definitely segmented. Tapeworms have "proglottids" which is pseudo-segmentation,
+but sharks lack metameric segmentation entirely. In past UNIPORT marking
+schemes, E (Shark) is sometimes chosen, but biologically A (Tapeworm -
+pseudo-segmented) or E are the odd ones out.}
+
+\secbox{Question 5}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem Which of these diseases could be exclusively associated with a river basin?
+  \begin{sflist}
+    \item A. malaria
+    \item B. syphilis
+    \item C. anchocerciasis
+    \item D. cholera
+    \item E. poliomyelitis
+  \end{sflist}
+\end{flist}
+\trapbox{C.
+anchocerciasis}
+\hackbox{Also known as River Blindness. It is
+transmitted by the black fly, which breeds in fast-flowing rivers and streams.}
+
+\secbox{Question 6}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem Which of these statements is true about enzymes? They
+  \begin{sflist}
+    \item A. are carbohydrates
+    \item B. most times do not need co-factors to be active
+    \item C. are not sensitive to hydrogen
+ion concentration
+    \item D. are not speci c in their actions
+    \item E. cannot withstand high
+temperature
+  \end{sflist}
+\end{flist}
+\trapbox{E. cannot withstand high temperature}
+\hackbox{Enzymes are proteins. High temperatures destroy their 3D shape, a process called
+denaturation.}
+
+\secbox{Question 7}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem Evidence that the tooth is a living part of the body can be found in the
+  \begin{sflist}
+    \item A. gum
+    \item B. pump cavity
+    \item C. cement
+    \item D. enamel
+    \item E. diastema
+  \end{sflist}
+\end{flist}
+\trapbox{B. pump cavity}
+\hackbox{Another UNIPORT typo! They meant pulp cavity. The pulp
+cavity contains the blood vessels and nerves that keep the tooth alive.}
+
+\secbox{Question 8}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem In higher animals, most cells retain power division except
+  \begin{sflist}
+    \item A. lymphocytes
+    \item B. nerve cells
+    \item C. malphighian cells
+    \item D. germ cells
+    \item E. liver cells
+  \end{sflist}
+\end{flist}
+\trapbox{B. nerve
+cells}
+\hackbox{Nerve cells (neurons) lack centrioles and lose their
+ability to divide once fully matured. (Note: Past keys mistakenly listed D, but
+B is biologically correct).}
+
+\secbox{Question 9}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem Taxism is di erent from tropism in that in taxism:
+  \begin{sflist}
+    \item A. the whole organism is a
+ected
+    \item B. one directional movement is involved
+    \item C. it is a response to
+multi-directional movement
+    \item D. part of the organism is a ected
+    \item E. the organism is
+not in motion
+  \end{sflist}
+\end{flist}
+\trapbox{A. the whole organism is a ected}
+\hackbox{Taxis (taxism) is a directional movement of the entire organism in response to a
+stimulus, whereas tropism is a growth response of a part of a plant.}
+
+\secbox{Question 10}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem The pigment in the malphigian layer responsible for skin colouration is ……..
+  \begin{sflist}
+    \item A. haemoglobin
+    \item B. haomocyanin
+    \item C. chlorocruorin
+    \item D. melanin
+  \end{sflist}
+\end{flist}
+\trapbox{D. melanin}
+\hackbox{Melanin gives skin its color and protects it from
+ultraviolet (UV) radiation.}
+
+\secbox{Question 11}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem Cordination is achieved in the body of mammals through the action of the
+  \begin{sflist}
+    \item A. endocrine and nervous systems
+    \item B. skeletal and nervous systems
+    \item C. muscular and
+nervous systems
+    \item D. circulatory and nervous systems
+  \end{sflist}
+\end{flist}
+\trapbox{A. endocrine and
+nervous systems}
+\hackbox{The nervous system provides rapid,
+short-term coordination, while the endocrine system provides slower,
+long-lasting coordination via hormones.}
+
+\secbox{Question 12}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem Which of the following statements is correct of hormones? Hormones are
+  \begin{sflist}
+    \item A. cell into the blood through ducts
+    \item B. secreted directly into the blood
+    \item C. chemical substances in the blood stream
+    \item D. non-specific in their mode of
+operation
+  \end{sflist}
+\end{flist}
+\trapbox{C. chemical substances in the blood stream}
+\hackbox{Hormones are chemical messengers secreted by ductless glands
+directly into the bloodstream to act on specific target organs.}
+
+\secbox{Question 13}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem The pituitary is called ``master gland'' because
+  \begin{sflist}
+    \item A. it is located in the brain
+    \item B. its lanes are more numerous than those of any other gland
+    \item C. its secretion
+has other glands
+    \item D. it is the only organ that produces hormone
+  \end{sflist}
+\end{flist}
+\trapbox{C. its
+secretion has other glands (controls other glands)}
+\hackbox{The
+phrasing is slightly awkward, but it means its secretions control the functions
+of other endocrine glands.}
+
+\secbox{Question 14}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem Auxins are produced in the
+  \begin{sflist}
+    \item A. petiole of leaves
+    \item B. parenchyma of roots and
+shoots
+    \item C. epidermis of roots and shoot
+    \item D. apical regions of root and shoots
+  \end{sflist}
+\end{flist}
+\trapbox{D. apical regions of root and shoots}
+\hackbox{Auxins are
+growth hormones primarily produced in the rapidly dividing cells at the tips
+(apices) of roots and shoots.}
+
+\secbox{Question 15}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem The brain and the spinal cord make up the
+  \begin{sflist}
+    \item A. peripheral nervous system
+    \item B. autonomic nervous system
+    \item C. central nervous system
+    \item D. somatic nervous system
+  \end{sflist}
+\end{flist}
+\trapbox{C. central nervous system}
+\hackbox{The CNS consists of the
+brain and spinal cord, which process information.}
+
+\secbox{Question 16}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem Increasing specialization of structure and function among animals of the
+same class or order for survival in new and different environments is called?
+  \begin{sflist}
+    \item A. adaptive radiation
+    \item B. phylogeny
+    \item C. homology
+    \item D. analogy
+  \end{sflist}
+\end{flist}
+\trapbox{A. adaptive
+radiation}
+\hackbox{This is the evolutionary process where organisms
+rapidly diversify from an ancestral species into a multitude of new forms (like
+Darwin's finches).}
+
+\secbox{Question 17}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem When large numbers of organisms share limited space and resources, result is
+  \begin{sflist}
+    \item A. immigration
+    \item B. commensalism
+    \item C. symbiosis
+    \item D. competition
+  \end{sflist}
+\end{flist}
+\trapbox{D.
+competition}
+\hackbox{Limited resources (food, space, mates)
+inevitably lead to competition among organisms.}
+
+\secbox{Question 18}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem The change in colour of the chameleon serves as a means of
+  \begin{sflist}
+    \item A. attraction to
+the opposite sex
+    \item B. repulsion of the enemy
+    \item C. camouflage from a predator
+    \item D. regulation of body temperature
+  \end{sflist}
+\end{flist}
+\trapbox{C. camouflage from a predator}
+\hackbox{Camouflage helps the organism blend into its environment to avoid
+detection.}
+
+\secbox{Question 19}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem Species can be defined as the group of organisms that
+  \begin{sflist}
+    \item A. resemble each and
+live in the same habitat
+    \item B. are of common origin and are always found together
+    \item C. resemble each other and can interbreed freely
+    \item D. resemble each other and
+occupy the same niche
+  \end{sflist}
+\end{flist}
+\trapbox{C. resemble each other and can interbreed freely}
+\hackbox{The biological species concept relies on the ability of
+organisms to interbreed and produce fertile offspring.}
+
+\secbox{Question 20}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem In mammals, the function of the sebaceous gland is to
+  \begin{sflist}
+    \item A. produce sweat
+    \item B. secrete sodium
+    \item C. secrete water
+    \item D. produce an oil substance
+    \item E. manufacture
+vitamin
+  \end{sflist}
+\end{flist}
+\trapbox{D. produce an oil substance}
+\hackbox{Sebaceous
+glands secrete sebum, an oily substance that lubricates the skin and hair.}
+
+\secbox{Question 21}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem Movement and positions of the head in man are detected by the
+  \begin{sflist}
+    \item A. cochlea
+    \item B. malleus
+    \item C. utriculus
+    \item D. semicircular canals
+    \item E. outer
+  \end{sflist}
+\end{flist}
+\trapbox{D. semicircular
+canals}
+\hackbox{Located in the inner ear, they are responsible for
+dynamic balance and detecting head movements.}
+
+\secbox{Question 22}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem The maize grain is a fruit and not a seed because it has
+  \begin{sflist}
+    \item A. large endosperm
+    \item B. is formed from an ovary
+    \item C. is a monocotyledon
+    \item D. has no plumule and radical
+    \item E. has a hypogeal germination
+  \end{sflist}
+\end{flist}
+\trapbox{B. is formed from an ovary}
+\hackbox{By definition, a fruit develops from a ripened ovary. In maize, the
+ovary wall (pericarp) is fused with the seed coat (testa).}
+
+\secbox{Question 23}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem The characters by which an organism is recognized are termed its
+  \begin{sflist}
+    \item A. phenotype
+    \item B. genotype
+    \item C. morphology
+    \item D. anatomy
+    \item E. physiology
+  \end{sflist}
+\end{flist}
+\trapbox{A.
+phenotype}
+\hackbox{Phenotype refers to the observable physical
+characteristics of an organism.}
+
+\secbox{Question 24}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem Germination which results in the cotyledons being brought above ground is
+called
+  \begin{sflist}
+    \item A. hypocytyls
+    \item B. epicotyls
+    \item C. epigeal
+    \item D. hypogeal
+    \item E. plumule
+  \end{sflist}
+\end{flist}
+\trapbox{C.
+epigeal}
+\hackbox{In epigeal germination, the hypocotyl elongates
+rapidly, pushing the cotyledons above the soil (e.g., beans).}
+
+\secbox{Question 25}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem In a mammal, stimulus is transferred from the receptor muscle to the central
+nervous system through the
+  \begin{sflist}
+    \item A. motor neurons
+    \item B. effector muscle
+    \item C. dentrities
+    \item D. sensory neurons
+    \item E. synapses
+  \end{sflist}
+\end{flist}
+\trapbox{D. sensory neurons}
+\hackbox{Sensory (afferent) neurons carry impulses from receptors to the CNS.}
+
+\secbox{Question 26}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem Which of the following food chains is the correct sequence?
+  \begin{sflist}
+    \item A. weeds
+tadpoles beetles fish man
+    \item B. weeds tadpoles fish beetles man
+    \item C. tadpoles beetles
+weeds man fish
+    \item D. man fish beetles tadpoles weeds
+    \item E. fish beetles tadpoles weeds
+tadpoles
+  \end{sflist}
+\end{flist}
+\trapbox{A. weeds tadpoles beetles fish man}
+\hackbox{Energy
+flows from producers (weeds) -> primary consumers (tadpoles) -> secondary
+(beetles) -> tertiary (fish) -> quaternary (man). UNIPORT often accepts this
+sequence.}
+
+\secbox{Question 27}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem The primary and secondary hosts respectively of bilharzias are
+  \begin{sflist}
+    \item A. fish and
+man
+    \item B. man and dog
+    \item C. snail and man
+    \item D. man and snail
+    \item E. fish and snail
+  \end{sflist}
+\end{flist}
+\trapbox{D. man and snail}
+\hackbox{Bilharzia (Schistosomiasis) uses man as
+the primary host (where sexual reproduction occurs) and the freshwater water
+snail as the secondary host.}
+
+\secbox{Question 28}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem The origin of mineral particles in the seed is
+  \begin{sflist}
+    \item A. humus
+    \item B. water
+    \item C. micro-organisms
+    \item D. weathered rock
+    \item E. organic matter
+  \end{sflist}
+\end{flist}
+\trapbox{D. weathered rock}
+\hackbox{Typo alert! UNIPORT meant "soil" instead of "seed". The
+mineral particles in soil come from the breakdown (weathering) of underlying
+rocks.}
+
+\secbox{Question 29}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem The initial volume of water poured in bag of dry soil was 50ml and the
+amount that drained through was 35ml. the percentage water content of the full
+soak soil is therefore
+  \begin{sflist}
+    \item A. 46.7
+    \item B. 25.0
+    \item C. 20.0
+    \item D. 30.0
+    \item E. 58.3
+  \end{sflist}
+\end{flist}
+\trapbox{D. 30.0}
+\hackbox{Water retained = 50ml - 35ml = 15ml. Percentage = (15 / 50)
+x 100 = 30\%.}
+
+\secbox{Question 30}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem From the following list of type of mutation, identify the one that is not
+hereditary
+  \begin{sflist}
+    \item A. germinal mutation
+    \item B. somatic mutation
+    \item C. germinal mutation
+    \item D. genetic mutation
+  \end{sflist}
+\end{flist}
+\trapbox{B. somatic mutation}
+\hackbox{Somatic
+mutations occur in body cells and cannot be passed to offspring. Only germinal
+(sex cell) mutations are hereditary.}
+
+\secbox{Question 31}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem In a cell, digestive enzymes mostly occur in
+  \begin{sflist}
+    \item A. ribosome's
+    \item B. lysosomes
+    \item C. mitochondria
+    \item D. plastids
+  \end{sflist}
+\end{flist}
+\trapbox{B. lysosomes}
+\hackbox{Lysosomes
+contain hydrolytic (digestive) enzymes used to break down waste materials and
+cellular debris.}
+
+\secbox{Question 32}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem Which of the following habitats from the highest diversity of living
+species?
+  \begin{sflist}
+    \item A. tropical rain forests
+    \item B. savannah grassland
+    \item C. desert
+    \item D. tropical
+forests
+  \end{sflist}
+\end{flist}
+\trapbox{A. tropical rain forests}
+\hackbox{Due to optimal
+temperature, high rainfall, and abundant sunlight, tropical rainforests support
+the highest biodiversity.}
+
+\secbox{Question 33}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem Lack of protein in the diet of children manifest easily because
+  \begin{sflist}
+    \item A. children
+do not store up protein efficiently
+    \item B. it is difficult for the children to chew
+meat
+    \item C. protein supplies energy to the body
+    \item D. protein is responsible for growth
+and repairs
+  \end{sflist}
+\end{flist}
+\trapbox{D. protein is responsible for growth and repairs}
+\hackbox{Children are actively growing; a lack of protein immediately halts
+growth and tissue repair, leading to Kwashiorkor.}
+
+\secbox{Question 34}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem Growth response of a plant to a light gradient is known as
+  \begin{sflist}
+    \item A. mastic
+movement
+    \item B. geotropism
+    \item C. hydrotropism
+    \item D. Phototropism
+  \end{sflist}
+\end{flist}
+\trapbox{D. Phototropism}
+\hackbox{"Photo" means light, and "tropism" means directional
+growth.}
+
+\secbox{Question 35}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem A characteristic feature of subsistence agriculture is
+  \begin{sflist}
+    \item A. supply of labour
+by farm families
+    \item B. wholesale of farm harvest
+    \item C. purchasing of seeds for
+planting
+    \item D. disease's control
+    \item E. none of the above
+  \end{sflist}
+\end{flist}
+\trapbox{A. supply of labour
+by farm families}
+\hackbox{Subsistence farming is small-scale,
+mainly to feed the farmer's family, using family labor rather than hired
+machines.}
+
+\secbox{Question 36}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem Which of the following is primary product of the forest trees?
+  \begin{sflist}
+    \item A. paper
+    \item B. particle board
+    \item C. timber
+    \item D. cardboard
+    \item E. pulp
+  \end{sflist}
+\end{flist}
+\trapbox{C. timber}
+\hackbox{Timber is the direct raw material obtained from trees, which is
+later processed into secondary products like paper and pulp.}
+
+\secbox{Question 37}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem One of the sexually transmitted diseases in livestock is
+  \begin{sflist}
+    \item A. brucellosis
+    \item B. rinderpest
+    \item C. scabies
+    \item D. ring worm
+    \item E. red water
+  \end{sflist}
+\end{flist}
+\trapbox{A. brucellosis}
+\hackbox{Brucellosis is highly contagious in cattle and can be transmitted
+sexually or through contact with aborted fetuses.}
+
+\secbox{Question 38}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem Checking on costs and returns enables the farmer to
+  \begin{sflist}
+    \item A. ascertain the
+immediate financial position of the farm
+    \item B. ascertain the future financial
+position of the farm
+    \item C. keep farm records
+    \item D. plan the organization of a farm
+annually
+    \item E. know when there is excessive depreciation of farm machinery
+  \end{sflist}
+\end{flist}
+\trapbox{A. ascertain the immediate financial position of the farm}
+\hackbox{Comparing current expenses (costs) and income (returns) gives a snapshot of
+current profitability.}
+
+\secbox{Question 39}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem Exposing farmers to scientific knowledge is the responsibility of the
+  \begin{sflist}
+    \item A. research institute
+    \item B. farm settlers
+    \item C. agro-service centre
+    \item D. extension
+personnel
+    \item E. agricultural development project
+  \end{sflist}
+\end{flist}
+\trapbox{D. extension personnel}
+\hackbox{Agricultural extension officers bridge the gap between
+researchers and farmers, teaching them new techniques.}
+
+\secbox{Question 40}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem Stud bull is the term used in describing
+  \begin{sflist}
+    \item A. a castrated male cattle
+    \item B. a
+bull kept for breeding
+    \item C. an old bull used for draft purposes
+    \item D. a bull used for
+artificial insemination
+    \item E. an immature male cattle
+  \end{sflist}
+\end{flist}
+\trapbox{B. a bull kept for
+breeding}
+\hackbox{A student is a male animal retained specifically for
+its high-quality genetics for breeding purposes.}
+
+\secbox{Question 41}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem Which of the following groups of crops will perform better in the savannah
+zone of West Africa?
+  \begin{sflist}
+    \item A. cotton, millet and groundnut
+    \item B. cotton, coffee and cocoa
+    \item C. tobacco, sorghum and banana
+    \item D. sorghum, millet and oil palm
+    \item E. millet, melon
+and cassava
+  \end{sflist}
+\end{flist}
+\trapbox{A. cotton, millet and groundnut}
+\hackbox{These
+crops thrive in environments with less rainfall and longer dry seasons,
+characteristic of the savannah.}
+
+\secbox{Question 42}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem The following livestock diseases are caused by viruses except
+  \begin{sflist}
+    \item A. anthrax
+    \item B. foot and mouth diseases
+    \item C. rinderpest
+    \item D. Newcastle disease
+    \item E. fowl pox
+  \end{sflist}
+\end{flist}
+\trapbox{A. anthrax}
+\hackbox{Anthrax is caused by a bacterium (Bacillus
+anthracis). The rest are viral.}
+
+\secbox{Question 43}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem The most important soil micro organisms concerned with decay and nutrient
+recycling are
+  \begin{sflist}
+    \item A. bacteria and fungi
+    \item B. fungi and algae
+    \item C. algae and actinomyces
+    \item D. actinomyces and bacteria
+    \item E. bacteria and algae
+  \end{sflist}
+\end{flist}
+\trapbox{A. bacteria and fungi}
+\hackbox{These are the primary saprophytes (decomposers) in the
+ecosystem.}
+
+\secbox{Question 44}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem When leaves of crop plants show brownish colouration from the tips of the
+mid-ribs backward, they are showing deficiency symptom of
+  \begin{sflist}
+    \item A. magnesium
+    \item B. zinc
+    \item C. nitrogen
+    \item D. copper
+    \item E. phosphorus
+  \end{sflist}
+\end{flist}
+\trapbox{E. phosphorus (UNIPORT Key sometimes
+accepts B. Zinc)}
+\hackbox{Typically, phosphorus deficiency causes
+purplish-brown discoloration. Be aware of varying marking schemes.}
+
+\secbox{Question 45}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem Which of the following crops cannot be easily improved by cross-breeding
+  \begin{sflist}
+    \item A. groundnut
+    \item B. cowpea
+    \item C. oil palm
+    \item D. maize
+    \item E. yam
+  \end{sflist}
+\end{flist}
+\trapbox{E. yam}
+\hackbox{Yams are mostly propagated vegetatively (by tubers) making sexual
+cross-breeding difficult compared to seed crops.}
+
+\secbox{Question 46}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem The correct sequence in preparing new land for cropping is usually
+  \begin{sflist}
+    \item A. stumping, laying out of farm, ridging and tilling
+    \item B. laying out of farm,
+ridging, stumping and tilling
+    \item C. tilling, stumping, ridging and laying out of
+farm
+    \item D. ridging, laying out of farm, tilling and stumping
+    \item E. laying out of farm,
+stumping, tilling and ridging
+  \end{sflist}
+\end{flist}
+\trapbox{E. laying out of farm, stumping, tilling
+and ridging}
+\hackbox{You first map the area (layout), remove
+roots/stumps (stumping), break the soil (tilling), then make ridges for
+planting.}
+
+\secbox{Question 47}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem Diarrhea tainted with blood is a symptom of
+  \begin{sflist}
+    \item A. trypanosomiasis
+    \item B. coccidiosis
+    \item C. ketosis
+    \item D. brucellosis
+    \item E. Aspergilliosis
+  \end{sflist}
+\end{flist}
+\trapbox{B. coccidiosis}
+\hackbox{Coccidiosis affects the intestinal tract of animals
+(especially poultry), leading to bloody feces.}
+
+\secbox{Question 48}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem Which path does sound entering the human ear follow?
+  \begin{sflist}
+    \item A. oral window ossicles
+eardrum
+    \item B. eardrum oval window ossicles
+    \item C. ossicles eardrum oval window
+    \item D. eardrum ossicles oval window
+  \end{sflist}
+\end{flist}
+\trapbox{D. eardrum ossicles oval window}
+\hackbox{Sound hits the eardrum first, vibrates the three ossicles (hammer,
+anvil, stirrup), which push against the oval window. (Note: UNIPORT had a typo
+in their options on page 25, just look for Eardrum -> Ossicles -> Oval window).}
+
+\secbox{Question 49}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem The activity of ptyalin is likely to decrease with an increase in the
+concentration of
+  \begin{sflist}
+    \item A. oxygen
+    \item B. starch
+    \item C. protein
+    \item D. acid
+  \end{sflist}
+\end{flist}
+\trapbox{D. acid}
+\hackbox{Ptyalin (salivary amylase) works best in a slightly alkaline or
+neutral pH. The acid in the stomach stops its activity.}
+
+\secbox{Question 50}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem An individual in the AB blood group is a universal recipient for blood done
+because
+  \begin{sflist}
+    \item A. all the red blood cells do not carry antigen
+    \item B. all the red blood
+cells carry antigen A
+    \item C. all the red blood cells carry antigen B
+    \item D. there are no
+antigen A and B anti-bodies in the serum
+  \end{sflist}
+\end{flist}
+\trapbox{D. there are no antigen A and B
+anti-bodies in the serum}
+\hackbox{Since they lack both antibodies
+in their blood plasma, they won't attack and clump transfused blood.}
+
+\secbox{Question 51}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem Neurons that receive stimuli from the body or internal organs are called
+  \begin{sflist}
+    \item A. sensory neurons
+    \item B. efferent neurons
+    \item C. motor neurons
+    \item D. relay neurons
+  \end{sflist}
+\end{flist}
+\trapbox{A.
+sensory neurons}
+\hackbox{They "sense" changes and carry the
+information to the brain.}
+
+\secbox{Question 52}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem A population is defined as a collection of similar organism that
+  \begin{sflist}
+    \item A. behave
+in the same way
+    \item B. interbreed freely
+    \item C. are found in the same habitat
+    \item D. eat the
+same food
+  \end{sflist}
+\end{flist}
+\trapbox{B. interbreed freely}
+\hackbox{A population
+consists of members of the same species living together, capable of
+interbreeding.}
+
+\secbox{Question 53}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem In a typical predator food chain involving secondary and tertiary consumers,
+organism become progressively
+  \begin{sflist}
+    \item A. smaller and more numerous along the food chain
+    \item B. equal in number and size along the food chain
+    \item C. larger and fewer along the
+food chain
+    \item D. parasitized along the food chain as consumers get bigger
+  \end{sflist}
+\end{flist}
+\trapbox{C. larger and fewer along the food chain}
+\hackbox{Predators are
+generally larger than their prepaid, but because of energy loss at each trophic
+level, they are fewer in number.}
+
+\secbox{Question 54}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem In a bean seed, absorption of water at the beginning of germination is
+through the
+  \begin{sflist}
+    \item a. Hilum
+    \item b. Microphyle
+    \item c. Testa
+    \item d. plumule
+  \end{sflist}
+\end{flist}
+\trapbox{B. Microphyle}
+\hackbox{Typo alert! They meant Micropyle, a tiny hole in the seed
+coat that lets water in to kickstart germination.}
+
+\secbox{Question 55}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem The reproductive system of a male mammal is made up of
+  \begin{sflist}
+    \item a. Claspers, prostate
+gland, sperm duct and vas deferens
+    \item b. Testes prostrate gland, sperm duct and vas
+deferens
+    \item c. Oviduct, urethra, testis and sperm duct
+    \item d. Testis, uterus, prostrate
+gland and sperm duct
+  \end{sflist}
+\end{flist}
+\trapbox{B. Testes, prostrate gland, sperm duct and vas
+deferens}
+\hackbox{Typo alert! UNIPORT wrote "prostrate" instead of
+"prostate". Oviduct and uterus (C and D) are female organs. Claspers (A) are
+found in male sharks, not mammals.}
+
+\secbox{Question 56}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem The axial skeleton is found in the
+  \begin{sflist}
+    \item a. Skull, ribs, vertebral column and
+breast bone
+    \item b. Skull, humerus, vertebral column
+    \item c. Breast bone, Clavicle, ribs
+and vertebral
+    \item d. Femur, sternum, ulna and skull
+  \end{sflist}
+\end{flist}
+\trapbox{A. Skull, ribs,
+vertical column and breast bone}
+\hackbox{The axial skeleton is the
+central axis of the body. Limbs and girdles (clavicle, humerus, femur) belong to
+the appendicular skeleton.}
+
+\secbox{Question 57}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem In insects, the structure that performs the same function as the kidney in
+man is the
+  \begin{sflist}
+    \item a. Nephridium
+    \item b. Flame cell
+    \item c. Malphigian tubule d Trachea
+  \end{sflist}
+\end{flist}
+\trapbox{C.
+Malphigian tubule}
+\hackbox{It removes nitrogenous wastes from the
+insect's hemolymph.}
+
+\secbox{Question 58}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem The more the hydrogen peroxide ($H_2O_2$) in urine, the
+  \begin{sflist}
+    \item A. lighter the color of
+the strip
+    \item B. the acidic the urine be
+    \item C. darker the color of the strip D more
+healthier a person be
+  \end{sflist}
+\end{flist}
+\trapbox{C. darker the color of the strip}
+\hackbox{This refers to urinalysis testing strips; high oxidative stress or
+specific reactions turn the indicator pad darker.}
+
+\secbox{Question 59}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem Hydrogen peroxide ($H_2O_2$)
+  \begin{sflist}
+    \item A. helps line up cell proteins
+    \item B. is poisonous to
+tissues
+    \item C. is often needed as a catalyst
+    \item D. aids in oxidation of glucose
+  \end{sflist}
+\end{flist}
+\trapbox{B. is poisonous to tissues}
+\hackbox{$H_2O_2$ is a toxic byproduct of
+metabolism that must be rapidly broken down by the enzyme catalase into water
+and oxygen.}
+
+\secbox{Question 60}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem The nature of rennin is slightly
+  \begin{sflist}
+    \item A. Acidic
+    \item B. alkaline
+    \item C. water based
+    \item D. mineral based
+  \end{sflist}
+\end{flist}
+\trapbox{A. Acidic}
+\hackbox{Rennin is a stomach enzyme
+that coagulates milk, operating best in the acidic environment of the stomach.}
+
+\secbox{Question 61}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem The application of biotechnology procedures in agricultural field is
+classified as
+  \begin{sflist}
+    \item A. white biotechnology
+    \item B. red biotechnology
+    \item C. blue biotechnology
+    \item D. green biotechnology
+  \end{sflist}
+\end{flist}
+\trapbox{D. green biotechnology}
+\hackbox{Green relates to agriculture. Red is medical, white is industrial, and blue is
+aquatic biotechnology.}
+
+\secbox{Question 62}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem Consequences of water pollution includes
+  \begin{sflist}
+    \item A. discharge of untreated sewage
+    \item B. burning of fossil fuels
+    \item C. loss of habitat
+    \item D. climate changes
+  \end{sflist}
+\end{flist}
+\trapbox{C. loss of
+habitat}
+\hackbox{Options A and B are causes, not consequences.
+Pollution destroys the aquatic habitat, killing marine life.}
+
+\secbox{Question 63}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem Deforestation is caused due to
+  \begin{sflist}
+    \item A. Grazing
+    \item B. timber
+    \item C. Cultivation
+    \item D. all of
+these
+  \end{sflist}
+\end{flist}
+\trapbox{D. all of these}
+\hackbox{Clearing trees for livestock
+grazing, logging for timber, and clearing land for farming all cause
+deforestation.}
+
+\secbox{Question 64}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem Endemics include
+  \begin{sflist}
+    \item A. Malaria
+    \item B. plague
+    \item C. cholera
+    \item D. typhoid
+  \end{sflist}
+\end{flist}
+\trapbox{A.
+Malaria}
+\hackbox{An endemic disease is constantly present in a
+specific population or region. Malaria is endemic to Sub-Saharan Africa.}
+
+\secbox{Question 65}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem In the outer corner of the upper lid, is the
+  \begin{sflist}
+    \item A. lachrymal tear gland
+    \item B. naso-lachrymal duct
+    \item C. liberal palpebral ligament
+    \item D. orbital part
+  \end{sflist}
+\end{flist}
+\trapbox{A.
+lachrymal tear gland}
+\hackbox{It produces tears to keep the eye
+moist.}
+
+\secbox{Question 66}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem The innermost layer of the eyeball is
+  \begin{sflist}
+    \item A. iris
+    \item B. retina
+    \item C. ciliary body
+    \item D. pupil
+  \end{sflist}
+\end{flist}
+\trapbox{B. retina}
+\hackbox{The sclera is the outer layer, the
+choroid is the middle, and the retina is the inner layer containing
+photoreceptors.}
+
+\secbox{Question 67}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem Front of the ribs are attached to the
+  \begin{sflist}
+    \item A. diaphragm
+    \item B. sternum
+    \item C. external
+intercostal muscles
+    \item D. internal intercostal muscles
+  \end{sflist}
+\end{flist}
+\trapbox{B. sternum}
+\hackbox{The ribs connect to the vertebral column at the back and the
+sternum (breastbone) at the front.}
+
+\secbox{Question 68}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem The vains of the leaf are formed by the
+  \begin{sflist}
+    \item A. vascular bundles
+    \item B. cambium cell
+    \item C. palisade tissue
+    \item D. spongy mesophyll
+  \end{sflist}
+\end{flist}
+\trapbox{A. vascular bundles}
+\hackbox{Typo alert! UNIPORT spelled it "vains" instead of "veins". Veins
+contain the xylems and phloems (vascular bundles) for transport.}
+
+\secbox{Question 69}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem The two type of biogenetic tissues are
+  \begin{sflist}
+    \item A. phloem and parenchyma
+    \item B. meristematic and non-meristematic
+    \item C. meristematic and fruit
+    \item D. flower and fruit
+  \end{sflist}
+\end{flist}
+\trapbox{B. meristematic and non-meristematic (permanent)}
+\hackbox{Plant tissues are broadly grouped into those that divide actively (meristematic)
+and those that do not (non-meristematic/permanent).}
+
+\secbox{Question 70}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem The surface of an alveolus in a mammals is well supplied with tiny blood
+vessels known as
+  \begin{sflist}
+    \item A. capillaries
+    \item B. arteries
+    \item C. arterioles
+    \item D. venules
+  \end{sflist}
+\end{flist}
+\trapbox{A.
+capillaries}
+\hackbox{Capillaries are only one cell thick, allowing
+for rapid diffusion of gases between the lungs and the blood.}
+
+\secbox{Question 71}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem The stunted growth of a leguminious plant suffering from nitrogen deficiency
+may be corrected by inoculating the soil with
+  \begin{sflist}
+    \item A. saprophytic bacteria
+    \item B. rhizobium
+    \item C. denitrifying bacteria
+    \item D. nitrosomonas
+  \end{sflist}
+\end{flist}
+\trapbox{B. rhizobium}
+\hackbox{Rhizobium bacteria form root nodules in legumes and fix atmospheric
+nitrogen into the soil.}
+
+\secbox{Question 72}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem The gall bladder of a mammal has duct connected to the
+  \begin{sflist}
+    \item A. duodenum
+    \item B. liver
+    \item C. pancreas
+    \item D. small
+  \end{sflist}
+\end{flist}
+\trapbox{A. duodenum}
+\hackbox{The bile duct
+carries bile from the gall bladder into the duodenum (first part of the small
+intestine).}
+
+\secbox{Question 73}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem The aspect of ferns are dispersed by
+  \begin{sflist}
+    \item A. wind
+    \item B. water
+    \item C. insects
+    \item D. explosive mechanism
+  \end{sflist}
+\end{flist}
+\trapbox{A. wind}
+\hackbox{Ferns reproduce via
+lightweight spores that are easily blown by the wind.}
+
+\secbox{Question 74}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem The spores of ferns are dispersed by
+  \begin{sflist}
+    \item A. wind
+    \item B. water
+    \item C. insects
+    \item D. explosive mechanism
+  \end{sflist}
+\end{flist}
+\trapbox{A. wind}
+\hackbox{(This is essentially a
+repeat of Q73 from UNIPORT's 2014 Health Science paper!).}
+
+\secbox{Question 75}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem The structures found only in plant cells are:
+  \begin{sflist}
+    \item A. cell membrane and cytoplasm
+    \item B. chromatin and nucleolus
+    \item C. cell and chloroplast
+  \end{sflist}
+\end{flist}
+\trapbox{C. cell (wall) and
+chloroplast}
+\hackbox{Typo alert! UNIPORT wrote "cell" instead of
+"cell wall". Animal cells lack both cell walls and chloroplasts.}
+
+\secbox{Question 76}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem Which of the following is the youngest plant tissue?
+  \begin{sflist}
+    \item A. meristem
+    \item B. phloem
+    \item C. epidermis
+    \item D. xylem
+  \end{sflist}
+\end{flist}
+\trapbox{A. meristem}
+\hackbox{Meristematic
+tissues are regions of continuous active cell division, making them the
+newest/youngest cells.}
+
+\secbox{Question 77}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem Viruses differ from all forms of life because they ……..
+  \begin{sflist}
+    \item A. have a thick cell
+wall
+    \item B. feed on waste products of other organisms
+    \item C. cause infectious diseases
+    \item D. require other living cells to multiply
+  \end{sflist}
+\end{flist}
+\trapbox{D. require other living cells
+to multiply}
+\hackbox{Viruses are obligate intracellular parasites.
+They cannot reproduce on their own outside a host cell.}
+
+\secbox{Question 78}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem The endoplasm cells found in hydra are used for
+  \begin{sflist}
+    \item A. reproduction
+    \item B. offence
+and defense
+    \item C. locomotion and nutrition
+    \item D. food collection
+  \end{sflist}
+\end{flist}
+\trapbox{C. locomotion
+and nutrition}
+\hackbox{The inner layer (endoderm) contains gland
+and muscle cells aiding in digestion and some movement functions.}
+
+\secbox{Question 79}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem Annelids differ from nematodes in that they ……
+  \begin{sflist}
+    \item A. exhibit bilateral symmetry
+    \item B. are triploblastic
+    \item C. are metamerically segmented
+    \item D. possess complete
+digestive system
+  \end{sflist}
+\end{flist}
+\trapbox{C. are metamerically segmented}
+\hackbox{Annelids (like earthworms) have bodies divided into visible, repetitive
+segments, while nematodes (roundworms) do not.}
+
+\secbox{Question 80}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem Which of the following perform similar functions?
+  \begin{sflist}
+    \item A. ascospores and ascocarp
+    \item B. antherozoids and rhizoids
+    \item C. sorus and indusium
+    \item D. strobili and
+inflorenscence
+  \end{sflist}
+\end{flist}
+\trapbox{D. strobili and inflorenscence}
+\hackbox{Both
+are reproductive structures. Strobili (cones) in gymnosperms, and inflorescence
+(flower clusters) in angiosperms.}
+
+\secbox{Question 81}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem In ferns, the sporophyte ……
+  \begin{sflist}
+    \item A. develops from a haploid zygote
+    \item B. produce
+spores
+    \item C. is haploid and dependent on the gametophyte
+    \item D. is haploid and
+independent of the gametophyte
+  \end{sflist}
+\end{flist}
+\trapbox{B. produce spores}
+\hackbox{The sporophyte generation is diploid (making A incorrect) and produces haploid
+spores via meiosis.}
+
+\secbox{Question 82}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem The group of insects that undergoes metamorphosis is …….
+  \begin{sflist}
+    \item A. house flies,
+beetles and cockroaches
+    \item B. cockroaches, grasshopper and bees
+    \item C. house flies,
+beetle and butterflies
+    \item D. aphids, grasshoppers and butterflies
+  \end{sflist}
+\end{flist}
+\trapbox{C. house
+flies, beetle and butterflies}
+\hackbox{These undergo complete
+metamorphosis (holometabolous: egg -> larva -> pupa -> adult).}
+
+\secbox{Question 83}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem The nitrogenous substance that is excreted by birds in order to conserve
+water is ….
+  \begin{sflist}
+    \item A. ammonia
+    \item B. urea
+    \item C. uric acid
+    \item D. nitric acid
+  \end{sflist}
+\end{flist}
+\trapbox{C. uric acid}
+\hackbox{Uric acid requires very little water to be flushed out,
+making it ideal for egg-laying and flying animals to conserve weight and
+hydration.}
+
+\secbox{Question 84}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem In mammals, the exchange of nutrients and metabolic products occurs in the
+….
+  \begin{sflist}
+    \item A. lymph
+    \item B. lungs
+    \item C. heart
+    \item D. liver
+  \end{sflist}
+\end{flist}
+\trapbox{A. lymph (and tissue
+fluid/capillaries)}
+\hackbox{Lymph and tissue fluids bathe the
+cells, facilitating the direct exchange of materials between blood and cells.}
+
+\secbox{Question 85}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem The part of the stomach nearer the gullet is called the ……
+  \begin{sflist}
+    \item A. epiglottis
+    \item B. cardiac sphincter
+    \item C. duodenum
+    \item D. pyloric sphincter
+  \end{sflist}
+\end{flist}
+\trapbox{B. cardiac sphincter}
+\hackbox{It connects the esophagus (gullet) to the stomach,
+preventing stomach acid from splashing upward. The pyloric sphincter is at the
+bottom end.}
+
+\secbox{Question 86}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem A biological association in which one organism benefits while the other is
+neither harmed nor benefits is known as
+  \begin{sflist}
+    \item A. Parasitism
+    \item B. Mutualism
+    \item C. Commensalism
+    \item D. Symbiosis
+  \end{sflist}
+\end{flist}
+\trapbox{C. Commensalism}
+\hackbox{A
+classic example frequently tested by UNIPORT is the shark and remora fish.}
+
+\secbox{Question 87}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem The deficiency of vitamin D and calcium in the diet of a child leads to a
+condition known as
+  \begin{sflist}
+    \item A. Scurvy
+    \item B. Rickets
+    \item C. Pellagra
+    \item D. Kwashiorkor
+  \end{sflist}
+\end{flist}
+\trapbox{B.
+Rickets}
+\hackbox{Causes soft and bowed legs in growing children.
+Scurvy is Vitamin C deficiency.}
+
+\secbox{Question 88}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem In plants, the transport of manufactured food from the leaves to other parts
+of the plant is carried out by the
+  \begin{sflist}
+    \item A. Xylem
+    \item B. Phloem
+    \item C. Cambium
+    \item D. Epidermis
+  \end{sflist}
+\end{flist}
+\trapbox{B. Phloem}
+\hackbox{Xylem transports water; Phloem
+transports food (translocation).}
+
+\secbox{Question 89}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem The part of the mammalian brain responsible for the maintenance of posture
+and balance is the
+  \begin{sflist}
+    \item A. Cerebrum
+    \item B. Medulla oblongata
+    \item C. Cerebellum
+    \item D. Hypothalamus
+  \end{sflist}
+\end{flist}
+\trapbox{C. Cerebellum}
+\hackbox{The cerebellum
+coordinates fine motor movements and balance.}
+
+\secbox{Question 90}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem Which of the following blood vessels carries oxygenated blood from the lungs
+to the heart?
+  \begin{sflist}
+    \item A. Pulmonary artery
+    \item B. Pulmonary vein
+    \item C. Hepatic portal vein
+    \item D. Aorta
+  \end{sflist}
+\end{flist}
+\trapbox{B. Pulmonary vein}
+\hackbox{It is the only vein in the
+human body that carries oxygen-rich blood.}
+
+\secbox{Question 91}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem The process by which green plants lose water in the form of water vapour to
+the atmosphere is called
+  \begin{sflist}
+    \item A. Evaporation
+    \item B. Guttation
+    \item C. Transpiration
+    \item D. Respiration
+  \end{sflist}
+\end{flist}
+\trapbox{C. Transpiration}
+\hackbox{Mostly occurs through
+the stomata on the leaves.}
+
+\secbox{Question 92}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem Which of the following enzymes is responsible for the breakdown of proteins
+in the stomach?
+  \begin{sflist}
+    \item A. Ptyalin
+    \item B. Lipase
+    \item C. Pepsin
+    \item D. Amylase
+  \end{sflist}
+\end{flist}
+\trapbox{C. Pepsin}
+\hackbox{It requires the acidic environment (HCl) of the stomach to
+function.}
+
+\secbox{Question 93}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem An organism with the genotype RrYy produces how many types of gametes?
+  \begin{sflist}
+    \item A. 1
+    \item B. 2
+    \item C. 4
+    \item D. 8
+  \end{sflist}
+\end{flist}
+\trapbox{C. 4}
+\hackbox{Using the formula $2^n$ where n
+is the number of heterozygotes (2). The gametes are RY, Ry, rY, ry.}
+
+\secbox{Question 94}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem The conversion of atmospheric nitrogen into nitrates by soil bacteria is an
+example of
+  \begin{sflist}
+    \item A. Denitrification
+    \item B. Putrefaction
+    \item C. Nitrogen fixation
+    \item D. Ammonification
+  \end{sflist}
+\end{flist}
+\trapbox{C. Nitrogen fixation}
+\hackbox{Crucial for
+making nitrogen available for plant growth.}
+
+\secbox{Question 95}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem The structural and functional unit of the mammalian kidney is the
+  \begin{sflist}
+    \item A. Bowman's capsule
+    \item B. Glomerulus
+    \item C. Nephron
+    \item D. Ureter
+  \end{sflist}
+\end{flist}
+\trapbox{C. Nephron}
+\hackbox{There are about a million nephrons in each kidney handling blood
+filtration.}
+
+\secbox{Question 96}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem In genetic crosses, a trait that is expressed in the phenotype of a
+heterozygous individual is said to be
+  \begin{sflist}
+    \item A. Recessive
+    \item B. Dominant
+    \item C. Co-dominant
+    \item D. Mutated
+  \end{sflist}
+\end{flist}
+\trapbox{B. Dominant}
+\hackbox{The dominant allele masks the
+effect of the recessive allele (e.g., Tt appears tall).}
+
+\secbox{Question 97}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem The primary host of the parasite \textit{Taenia solium} (pork tapeworm) is
+  \begin{sflist}
+    \item A. Pig
+    \item B. Snail
+    \item C. Dog
+    \item D. Man
+  \end{sflist}
+\end{flist}
+\trapbox{D. Man}
+\hackbox{Humans are the
+definitive (primary) host where the adult tapeworm reproduces. Pigs are
+intermediate.}
+
+\secbox{Question 98}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem The structure that prevents food from entering the trachea during swallowing
+is the
+  \begin{sflist}
+    \item A. Larynx
+    \item B. Pharynx
+    \item C. Epiglottis
+    \item D. Glottis
+  \end{sflist}
+\end{flist}
+\trapbox{C. Epiglottis}
+\hackbox{It acts as a mechanical lid to protect your airway.}
+
+\secbox{Question 99}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem The progressive series of changes in plant and animal communities in a given
+habitat over a period of time until a climax community is established is called
+  \begin{sflist}
+    \item A. Evolution
+    \item B. Adaptive radiation
+    \item C. Ecological succession
+    \item D. Natural selection
+  \end{sflist}
+\end{flist}
+\trapbox{C. Ecological succession}
+\hackbox{A common example is an
+abandoned farm eventually turning into a forest.}
+
+\secbox{Question 100}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem A red blood cell placed in distilled water will swell and burst. This is
+because distilled water is
+  \begin{sflist}
+    \item A. Isotonic to the cell
+    \item B. Hypertonic to the cell
+    \item C. Hypotonic to the cell
+    \item D. Plasmolysed
+  \end{sflist}
+\end{flist}
+\trapbox{C. Hypotonic to the cell}
+\hackbox{Hypotonic solutions have lower solute concentrations, causing water
+to enter the cell via osmosis.}
+
+\secbox{Question 101}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem The hormone responsible for the conversion of excess glucose to glycogen in
+the human body is
+  \begin{sflist}
+    \item A. Adrenaline
+    \item B. Thyroxine
+    \item C. Insulin
+    \item D. Glucagon
+  \end{sflist}
+\end{flist}
+\trapbox{C.
+Insulin}
+\hackbox{Produced by the pancreas, insulin lowers blood
+sugar levels.}
+
+
+\end{multicols}
+
+\vspace{10pt}
+% CLOSING BOX
+\begin{tcolorbox}[enhanced, colback=hackbg, colframe=hackborder,
+  boxrule=1.5pt, arc=6pt, left=14pt, right=14pt, top=10pt, bottom=10pt, breakable]
+{\color{hackborder}\large\bfseries Final Exam Strategy}
+\vspace{6pt}
+UNIPORT Biology often includes specific typos and unique marking schemes (like "photometer" for "potometer"). Always prioritize the options that have appeared in past keys. Focus on nomenclature, metabolic processes, and ecological associations.
+\vspace{4pt}
+\hfill{\normalsize\color{accentgreen}\textbf{Good luck with your POST-UTME!}}
+\end{tcolorbox}
+
+\end{document}
