@@ -1,0 +1,623 @@
+%! TEX program = xelatex
+\documentclass[11pt,a4paper]{article}
+
+\usepackage{fontspec}
+\setmainfont{Poppins}[
+  UprightFont    = *-Regular,
+  BoldFont       = *-Bold,
+  ItalicFont     = *-Italic,
+  BoldItalicFont = *-BoldItalic,
+  Path           = /usr/share/fonts/truetype/google-fonts/,
+  Extension      = .ttf
+]
+\usepackage{unicode-math}
+\usepackage[a4paper, top=2cm, bottom=2cm, left=1.8cm, right=1.8cm, columnsep=1.2cm]{geometry}
+\usepackage{multicol}
+\usepackage[dvipsnames,svgnames,table]{xcolor}
+
+\definecolor{jambblue}{HTML}{1A237E}
+\definecolor{accentgreen}{HTML}{00695C}
+\definecolor{accentorange}{HTML}{E65100}
+\definecolor{accentpurple}{HTML}{4A148C}
+\definecolor{accentred}{HTML}{B71C1C}
+\definecolor{sectionbg1}{HTML}{E8EAF6}
+\definecolor{sectionbg2}{HTML}{E0F2F1}
+\definecolor{sectionbg3}{HTML}{FFF3E0}
+\definecolor{sectionbg4}{HTML}{F3E5F5}
+\definecolor{sectionbg5}{HTML}{FCE4EC}
+\definecolor{hackbg}{HTML}{F1F8E9}
+\definecolor{hackborder}{HTML}{558B2F}
+\definecolor{trapbg}{HTML}{FFF3E0}
+\definecolor{trapborder}{HTML}{E65100}
+
+\usepackage{tcolorbox}
+\tcbuselibrary{skins, breakable, most}
+\usepackage{tikz}
+\usepackage{amsmath, amssymb}
+\usepackage{enumitem}
+\usepackage{parskip}
+\usepackage{microtype}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+
+\newcounter{seccnt}
+\newcommand{\secbox}[3]{%
+  \stepcounter{seccnt}
+  \vspace{6pt}
+  \begin{tcolorbox}[
+    enhanced, colback=#3, colframe=#2, boxrule=0pt, leftrule=5pt,
+    arc=4pt, left=8pt, right=6pt, top=5pt, bottom=5pt,
+  ]
+  {\color{#2}\small\bfseries #1}
+  \end{tcolorbox}%
+  \vspace{2pt}
+}
+
+\newenvironment{flist}{%
+  \begin{itemize}[leftmargin=14pt, itemsep=5pt, topsep=4pt, parsep=0pt,
+    label={\color{jambblue}$\blacktriangleright$}]
+}{\end{itemize}\vspace{4pt}}
+
+\newenvironment{sflist}{%
+  \begin{itemize}[leftmargin=16pt, itemsep=3pt, topsep=3pt, parsep=0pt,
+    label={\color{gray!70}$\bullet$}]
+}{\end{itemize}}
+
+\newcommand{\fitem}{\item}
+
+\newcommand{\hackbox}[1]{%
+  \vspace{4pt}
+  \begin{tcolorbox}[enhanced, colback=hackbg, colframe=hackborder,
+    boxrule=1pt, arc=3pt, left=8pt, right=6pt, top=4pt, bottom=4pt]
+  {\color{hackborder}\small\bfseries HACK:} \small #1
+  \end{tcolorbox}
+  \vspace{2pt}
+}
+
+\newcommand{\trapbox}[1]{%
+  \vspace{4pt}
+  \begin{tcolorbox}[enhanced, colback=trapbg, colframe=trapborder,
+    boxrule=1pt, arc=3pt, left=8pt, right=6pt, top=4pt, bottom=4pt]
+  {\color{trapborder}\small\bfseries TRAP:} \small #1
+  \end{tcolorbox}
+  \vspace{2pt}
+}
+
+\begin{document}
+\pagestyle{empty}
+
+% TITLE BANNER
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=8pt,
+  boxrule=0pt, left=14pt, right=14pt, top=12pt, bottom=12pt]
+\begin{center}
+  {\color{white}\LARGE\bfseries 2026 UNIPORT Post-UTME English}\\[5pt]
+  {\color{white!75!jambblue}\normalsize The Complete Masterclass Cheat Sheet --- Lexis, Grammar, Idioms, Oral English \& Comprehension}
+\end{center}
+\end{tcolorbox}
+
+\vspace{10pt}
+\begin{multicols}{2}
+
+%% ========================================================
+%% MODULE 1: VOCABULARY VAULT
+%% ========================================================
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=5pt,
+  boxrule=0pt, left=10pt, right=10pt, top=6pt, bottom=6pt]
+{\color{white}\normalsize\bfseries MODULE 1: THE VOCABULARY VAULT}
+\end{tcolorbox}
+
+\hackbox{THE GOLDEN RULE: Context is King! A word can have five dictionary meanings, but UNIPORT only cares about what the word means \textit{inside the specific sentence}. Always plug your answer back into the sentence to check.}
+
+\secbox{1.1 High-Frequency Synonyms (Must-Knows)}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem \textbf{Antipathy} = Hostility \textit{(``His antipathy to religious ideas...'')}
+  \fitem \textbf{Audacious} = Bold \textit{(``He suddenly became audacious...'')}
+  \fitem \textbf{Animated} = Lively \textit{(``The discussion became animated...'')}
+  \fitem \textbf{Aquiline} = Large and curved \textit{(``Tade has an aquiline nose'')}
+  \fitem \textbf{Camaraderie} = Companionship \textit{(``The camaraderie in the club...'')}
+  \fitem \textbf{Concession} = An allowance \textit{(``The tax rebate was a concession...'')}
+  \fitem \textbf{Concerted} = Joint \textit{(``A concerted effort to combat the epidemic'')}
+  \fitem \textbf{Disinterestedness} = Impartiality / Lack of personal interest
+  \fitem \textbf{Extinct} = Dead \textit{(``An extinct volcano'')}
+  \fitem \textbf{Inordinate} = Excessive \textit{(``His inordinate ambition...'')}
+  \fitem \textbf{Infuriates} = Annoys \textit{(``Your patience infuriates me...'')}
+  \fitem \textbf{Instantaneous} = Immediate \textit{(``An instantaneous effect'')}
+  \fitem \textbf{Jurisdiction} = Authority \textit{(``The court lacked jurisdiction'')}
+  \fitem \textbf{Maladies} = Illnesses \textit{(``Violent crime is one of the maladies...'')}
+  \fitem \textbf{Misgivings} = Distrust \textit{(``His wife has misgivings about him'')}
+  \fitem \textbf{Penury} = Poverty \textit{(``His penury gave him a lifetime of hunger'')}
+  \fitem \textbf{Pessimistic} = Unconvinced / Negative
+  \fitem \textbf{Protagonists} = Leading figures \textit{(``...of the new movement'')}
+  \fitem \textbf{Sonorous} = Beautiful \textit{(UNIPORT key answer: ``Bola has a sonorous voice'')}
+  \fitem \textbf{Stealthily} = Quietly \textit{(``My nephew came in stealthily'')}
+  \fitem \textbf{Verve} = Energy \textit{(``The boys admire Olu's verve'')}
+  \fitem \textbf{Vociferous} = Clamorous / Loud \textit{(``The vociferous demand for reforms'')}
+  \fitem \textbf{Officious} = Overzealous / Bossy
+  \fitem \textbf{Ineffectual} = Useless \textit{(UNIPORT key answer)}
+  \fitem \textbf{Make-belief} = Fantasy
+  \fitem \textbf{Seldom} = Rarely / Hardly ever
+\end{flist}
+\trapbox{UNIPORT puts the Synonym as Option A or B to trap rushing students. Train your brain to always look for the OPPOSITE direction when told it is an Antonym question!}
+
+\secbox{1.2 Everyday Words with Tricky Meanings}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem \textbf{Impossible} = Unreasonable \textit{(``You're impossible!'' --- not ``unable to happen'')}
+  \fitem \textbf{Brief and straight to the point} = Precise
+  \fitem \textbf{Rampage} = Turned violent \textit{(``Workers went on rampage'')}
+  \fitem \textbf{Impossible} $\neq$ ``cannot happen'' in conversational use
+\end{flist}
+
+\secbox{1.3 Phrases as Synonyms}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem \textbf{Cross the Rubicon} = Irrevocably committed (point of no return)
+  \fitem \textbf{In the air} = Uncertain / Undecided
+  \fitem \textbf{Die hard} = Tend to last a long time
+  \fitem \textbf{Put paid to} = Terminated / Ended completely
+  \fitem \textbf{Cold feet} = Be reluctant / Nervous
+  \fitem \textbf{Answer for} = Account for
+  \fitem \textbf{Launch} = Start off
+  \fitem \textbf{Gone under} = Become bankrupt
+  \fitem \textbf{Strings attached} = Conditions
+  \fitem \textbf{In good faith} = In trust
+  \fitem \textbf{Sixth sense} = Intuition
+  \fitem \textbf{As the crow flies} = By the shortest route (straight line)
+  \fitem \textbf{Taken off} = Started
+\end{flist}
+
+%% ========================================================
+%% MODULE 2: ANTONYMS
+%% ========================================================
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=5pt,
+  boxrule=0pt, left=10pt, right=10pt, top=6pt, bottom=6pt]
+{\color{white}\normalsize\bfseries MODULE 2: ANTONYMS (OPPOSITE IN MEANING)}
+\end{tcolorbox}
+
+\secbox{2.1 UNIPORT ``Quirk'' Opposites (Memorize Exactly)}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem \textbf{Embellished} $\leftrightarrow$ \textbf{Obliterated}
+    \begin{sflist}
+      \item \textit{``A novel is an embellished falsehood.''} Embellished = decorated/added to; Obliterated = wiped out/stripped bare
+    \end{sflist}
+  \fitem \textbf{Shadow} $\leftrightarrow$ \textbf{Rays}
+    \begin{sflist}
+      \item \textit{``The sun cast its shadow on the wall.''} Opposite of shadow is rays.
+    \end{sflist}
+  \fitem \textbf{Collectively} $\leftrightarrow$ \textbf{Severally}
+    \begin{sflist}
+      \item In Nigerian law/British English: ``severally'' = individually/separately
+    \end{sflist}
+  \fitem \textbf{Curiously} $\leftrightarrow$ \textbf{Unsurprisingly}
+    \begin{sflist}
+      \item Here ``curiously'' = surprisingly, so its opposite = unsurprisingly
+    \end{sflist}
+  \fitem \textbf{Printable} $\leftrightarrow$ \textbf{Offensive}
+    \begin{sflist}
+      \item A printable comment is acceptable to publish; its opposite is offensive
+    \end{sflist}
+\end{flist}
+\trapbox{UNIPORT's 2018/2019 ``Loyal'' Trap: The official key marked ``selfish'' as the antonym of ``loyal'' in a marriage context --- not ``unfaithful'' (the dictionary answer). Always read all 4 options and think like the examiner!}
+
+\secbox{2.2 High-Frequency Adjective Antonyms}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem \textbf{Conscientious} $\leftrightarrow$ \textbf{Carefree} (not ``corrupt'' or ``energetic'')
+  \fitem \textbf{Spurious} $\leftrightarrow$ \textbf{Genuine}
+  \fitem \textbf{Disinterested} $\leftrightarrow$ \textbf{Biased} (Disinterested = neutral/impartial)
+  \fitem \textbf{Apathetic} $\leftrightarrow$ \textbf{Enthusiastic}
+  \fitem \textbf{Listless} $\leftrightarrow$ \textbf{Energetic}
+  \fitem \textbf{Provocative} $\leftrightarrow$ \textbf{Modest} \textit{(``Mrs. Koffi is very provocative in her dressing'')}
+  \fitem \textbf{Ecstatic} $\leftrightarrow$ \textbf{Sad}
+  \fitem \textbf{Impatient} $\leftrightarrow$ \textbf{Tolerant}
+  \fitem \textbf{Vociferous} $\leftrightarrow$ \textbf{Quiet / Peaceful}
+  \fitem \textbf{Unsuccessful} $\leftrightarrow$ \textbf{Prosperous}
+  \fitem \textbf{Flexible} $\leftrightarrow$ \textbf{Rigid / Stiff}
+  \fitem \textbf{Coarse} $\leftrightarrow$ \textbf{Smooth}
+  \fitem \textbf{Soothed} $\leftrightarrow$ \textbf{Worsened}
+  \fitem \textbf{Courageously} $\leftrightarrow$ \textbf{Timidly / Cowardly}
+\end{flist}
+
+\secbox{2.3 Contextual Traps (Context Changes the Opposite!)}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem \textbf{Handsome (profit)} $\leftrightarrow$ \textbf{Meagre}
+    \begin{sflist}
+      \item Here ``handsome'' = large/abundant, NOT good-looking
+    \end{sflist}
+  \fitem \textbf{Firm} $\leftrightarrow$ \textbf{Flexible}
+    \begin{sflist}
+      \item Not ``careless'' or ``irresponsible'' --- context is about stance/decision
+    \end{sflist}
+  \fitem \textbf{Articulate} $\leftrightarrow$ \textbf{Incoherent}
+    \begin{sflist}
+      \item Not ``timid'' --- articulate is about clarity of speech
+    \end{sflist}
+  \fitem \textbf{Reconciling} $\leftrightarrow$ \textbf{Separating}
+  \fitem \textbf{Improved} $\leftrightarrow$ \textbf{Deteriorated} (not ``decreased'')
+  \fitem \textbf{Indifferent} $\leftrightarrow$ \textbf{Interested in}
+\end{flist}
+
+\secbox{2.4 Noun Antonyms}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem \textbf{Spendthrift} $\leftrightarrow$ \textbf{Miser}
+  \fitem \textbf{Spectators} $\leftrightarrow$ \textbf{Performers}
+  \fitem \textbf{Conductor} $\leftrightarrow$ \textbf{Passenger}
+  \fitem \textbf{Profane} $\leftrightarrow$ \textbf{Sacred}
+  \fitem \textbf{Impudence} $\leftrightarrow$ \textbf{Politeness}
+  \fitem \textbf{Altruism} $\leftrightarrow$ \textbf{Selfishness}
+  \fitem \textbf{Liberty} $\leftrightarrow$ \textbf{Captivity}
+  \fitem \textbf{Dissent} $\leftrightarrow$ \textbf{Assent}
+  \fitem \textbf{Monogamy} $\leftrightarrow$ \textbf{Polygamy}
+  \fitem \textbf{Liable} $\leftrightarrow$ \textbf{Unaccountable}
+\end{flist}
+\hackbox{THE PREFIX HACK: If you don't know the opposite of a word, scan the options for a word sharing the same root with a negative prefix: \textbf{un-, in-, dis-, ir-, im-}. Example: Opposite of ``loyal'' $\rightarrow$ look for ``dis-loyal'' or ``un-faithful''.}
+\hackbox{REVERSE SUBSTITUTION TEST: Pick your answer, then read the original sentence with your answer in it. Does it now mean the \textit{exact opposite}? If yes, you have your answer.}
+
+%% ========================================================
+%% MODULE 3: IDIOMS
+%% ========================================================
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=5pt,
+  boxrule=0pt, left=10pt, right=10pt, top=6pt, bottom=6pt]
+{\color{white}\normalsize\bfseries MODULE 3: IDIOMS \& FIGURATIVE EXPRESSIONS}
+\end{tcolorbox}
+
+\trapbox{GOLDEN RULE: If an option explains the idiom literally (word-for-word), it is 100\% a TRAP and it is WRONG. If the idiom mentions a ``dog'', the answer has nothing to do with animals.}
+
+\secbox{3.1 Responsibility, Blame \& Consequence}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem \textbf{Carry the can} = Accept responsibility / take the blame
+    \begin{sflist}
+      \item \textit{``The senior prefect had to carry the can because he refused to identify the culprit.''}
+      \item Trap option: ``Dispose the can of refuse'' --- DO NOT pick this!
+    \end{sflist}
+  \fitem \textbf{Eat humble pie} = Apologize, admit you were wrong, suffer humiliation
+    \begin{sflist}
+      \item \textit{``When she realizes I am telling the truth, she will eat humble pie.''}
+    \end{sflist}
+  \fitem \textbf{Under a cloud} = Under suspicion / in disgrace
+    \begin{sflist}
+      \item \textit{``The lawyer was under a cloud.''}
+    \end{sflist}
+  \fitem \textbf{Answer for} = Account for / take responsibility for
+    \begin{sflist}
+      \item \textit{``The clerk refused to answer for the mistakes.''}
+    \end{sflist}
+  \fitem \textbf{Put paid to} = Terminate / ruin something completely
+    \begin{sflist}
+      \item \textit{``The death of the king put paid to the minister's ambition.''}
+    \end{sflist}
+\end{flist}
+
+\secbox{3.2 Conflict \& Relationships}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem \textbf{At daggers drawn} = Bitterly hostile / always fighting
+    \begin{sflist}
+      \item \textit{``James and Henry were at daggers drawn when I knew them.''}
+      \item Trap option: ``good at drawing daggers''
+    \end{sflist}
+  \fitem \textbf{Hand-in-glove} = In a very close relationship (often secretly)
+    \begin{sflist}
+      \item \textit{``Amina used to be hand-in-glove with her boyfriend.''}
+      \item Trap option: ``wear her boyfriend's glove''
+    \end{sflist}
+  \fitem \textbf{Making a mountain out of a molehill} = Exaggerating / making a big deal of a minor issue
+    \begin{sflist}
+      \item \textit{``The opposition party is merely making a mountain out of a molehill.''}
+    \end{sflist}
+\end{flist}
+
+\secbox{3.3 Time, Commitment \& Plans}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem \textbf{Cross the Rubicon} = Irrevocably committed (point of no return)
+    \begin{sflist}
+      \item \textit{``It is hard to change course when one crosses the Rubicon.''}
+      \item Trap options: ``cross a river / cross a bridge''
+    \end{sflist}
+  \fitem \textbf{In the air} = Uncertain / undecided / not finalized
+    \begin{sflist}
+      \item \textit{``His plans are still quite in the air.''}
+    \end{sflist}
+  \fitem \textbf{Get cold feet} = Become reluctant / nervous / lose courage
+    \begin{sflist}
+      \item \textit{``As the wedding day approached, the bride began to develop cold feet.''}
+      \item Trap options: ``fall sick'' or ``feel cold''
+    \end{sflist}
+  \fitem \textbf{Put the clock back} = Go back in time
+    \begin{sflist}
+      \item \textit{``At the age of 80, Muse wished he could put the clock back.''}
+    \end{sflist}
+  \fitem \textbf{Once in a blue moon} = On very rare occasions
+\end{flist}
+
+\secbox{3.4 Descriptive \& Miscellaneous Idioms}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem \textbf{Dyed-in-the-wool} = Unbending, inflexible, deeply stubborn in beliefs
+    \begin{sflist}
+      \item \textit{``...he is a dyed-in-the-wool capitalist.''}
+    \end{sflist}
+  \fitem \textbf{Dog-eared} = Corners of pages are crumbled/folded from overuse
+    \begin{sflist}
+      \item \textit{``My book has become dog-eared through use.''}
+      \item Trap option: ``designed like a dog's ears''
+    \end{sflist}
+  \fitem \textbf{As the crow flies} = By the shortest route / in a straight line
+    \begin{sflist}
+      \item \textit{``The distance is not more than twenty kilometres as the crow flies.''}
+    \end{sflist}
+  \fitem \textbf{Gone under} = Become bankrupt / fail completely
+  \fitem \textbf{Old customs die hard} = They tend to last a long time / hard to get rid of
+  \fitem \textbf{No strings attached} = No financial obligations or hidden conditions
+  \fitem \textbf{In good faith} = In trust
+    \begin{sflist}
+      \item \textit{``The Director left his secret file to the Secretary in good faith.''}
+    \end{sflist}
+\end{flist}
+\hackbox{THE TONE MATCH HACK for idioms: Determine if the sentence has a positive or negative vibe, then look for the option that matches that tone. \textit{``The company has gone under.''} ``Under'' = sinking/failing. Look for the negative option: \textbf{Become bankrupt}.}
+\hackbox{CONTEXT CLUES HACK: You don't need to know the idiom if you understand the rest of the sentence. \textit{``The senior prefect had to carry the can \textbf{because he refused to identify the culprit}.''} He refused to tell who did it, so he takes the fall $\rightarrow$ Accept responsibility.}
+
+%% ========================================================
+%% MODULE 4: GRAMMAR \& CONCORD
+%% ========================================================
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=5pt,
+  boxrule=0pt, left=10pt, right=10pt, top=6pt, bottom=6pt]
+{\color{white}\normalsize\bfseries MODULE 4: GRAMMAR \& CONCORD (SUBJECT-VERB AGREEMENT)}
+\end{tcolorbox}
+
+\hackbox{40\% of UNIPORT Grammar questions come from Concord. Examiners deliberately put lots of words between the Subject and the Verb to confuse you. Always find the true Subject first!}
+
+\secbox{4.1 The ``Every'' Rule}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem The word \textbf{Every} makes the subject \textit{strictly singular}, no matter how many items are joined.
+  \fitem \textit{Past Question:} ``Every programming language and software package \underline{\hspace{1.5cm}} limitations.''
+  \fitem Answer: \textbf{has its} (singular verb + singular pronoun)
+\end{flist}
+
+\secbox{4.2 ``A Number'' vs. ``The Number'' Rule}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem \textbf{``A number of...''} $\rightarrow$ takes a \textbf{Plural Verb}
+    \begin{sflist}
+      \item \textit{``A number of students \textbf{have} missed the opportunity.''}
+    \end{sflist}
+  \fitem \textbf{``The number of...''} $\rightarrow$ takes a \textbf{Singular Verb}
+    \begin{sflist}
+      \item \textit{``The number of soldiers \textbf{was} shocking.''}
+    \end{sflist}
+\end{flist}
+
+\secbox{4.3 The Intervening Phrase Rule}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem When you see phrases like \textbf{no less than}, \textbf{as well as}, \textbf{together with}, or \textbf{along with}, \textit{ignore the words between the commas}. The verb agrees only with the \textbf{FIRST subject}.
+  \fitem \textit{Past Question:} ``The chairman, no less than the members, \underline{\hspace{1.5cm}} to blame.''
+    \begin{sflist}
+      \item Ignore ``the members'' $\rightarrow$ The chairman [is singular]
+      \item Answer: \textbf{is}
+    \end{sflist}
+\end{flist}
+
+\secbox{4.4 Pronouns of Reciprocity}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem \textbf{Each other} = Use for \textbf{exactly two} people
+  \fitem \textbf{One another} = Use for \textbf{three or more} people
+  \fitem \textit{Past Question:} ``Did the ladies enjoy \underline{\hspace{1.5cm}}?''
+    \begin{sflist}
+      \item Answer: \textbf{themselves} (not ``theirselves'' or ``each other'')
+    \end{sflist}
+\end{flist}
+
+%% ========================================================
+%% MODULE 5: SENTENCE STRUCTURE \& SYNTAX
+%% ========================================================
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=5pt,
+  boxrule=0pt, left=10pt, right=10pt, top=6pt, bottom=6pt]
+{\color{white}\normalsize\bfseries MODULE 5: SENTENCE STRUCTURE \& SYNTAX}
+\end{tcolorbox}
+
+\secbox{5.1 Sentence Types}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem \textbf{Compound Sentence:} Two or more independent clauses joined by a co-ordinating conjunction.
+    \begin{sflist}
+      \item Co-ordinating conjunctions = FANBOYS: \textbf{F}or, \textbf{A}nd, \textbf{N}or, \textbf{B}ut, \textbf{O}r, \textbf{Y}et, \textbf{S}o
+    \end{sflist}
+  \fitem \textbf{Complex Sentence:} An independent clause + at least one dependent/subordinate clause.
+  \fitem \textbf{Simple Sentence:} One independent clause with one subject and one verb.
+\end{flist}
+
+\secbox{5.2 Parts of Speech Identification}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem \textbf{Reflexive Pronoun:} Words ending in \textit{-self} or \textit{-selves}
+    \begin{sflist}
+      \item \textit{``He listed \textbf{HIMSELF} in the directory.''} = Reflexive pronoun
+    \end{sflist}
+  \fitem \textbf{Adverb:} Modifies a verb, adjective, or another adverb
+    \begin{sflist}
+      \item \textit{``...is a \textbf{VERY} good dancer.''} --- VERY modifies the adjective ``good'' = Adverb
+    \end{sflist}
+  \fitem \textbf{Object Complement:} Describes the object of the sentence
+    \begin{sflist}
+      \item \textit{``John considered himself \textbf{SUCCESSFUL}.''} --- ``Successful'' describes John (the object) = Object Complement
+    \end{sflist}
+  \fitem \textbf{Adjectival Phrase:} A phrase that modifies a noun
+    \begin{sflist}
+      \item \textit{``The girl \textbf{AT THE GATE} saw me.''} --- ``At the gate'' tells us \textit{which} girl = Adjectival phrase
+    \end{sflist}
+\end{flist}
+
+%% ========================================================
+%% MODULE 6: PREPOSITIONS \& PHRASAL VERBS
+%% ========================================================
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=5pt,
+  boxrule=0pt, left=10pt, right=10pt, top=6pt, bottom=6pt]
+{\color{white}\normalsize\bfseries MODULE 6: PREPOSITIONS \& PHRASAL VERBS}
+\end{tcolorbox}
+
+\secbox{6.1 Common Preposition Pairings (Fill-in-the-Blank)}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem To hang \textbf{up} (the telephone)
+  \fitem To shuttle \textbf{between} (two places)
+    \begin{sflist}
+      \item \textit{``Some motor bikes shuttle \textbf{between} Aroma and Unizik.''}
+    \end{sflist}
+  \fitem To atone \textbf{for} one's sins
+  \fitem Handed \textbf{down} from generation to generation
+  \fitem Desist \textbf{from} (blackmailing)
+  \fitem Working \textbf{with a view to} + [Verb-ing]
+    \begin{sflist}
+      \item \textit{``Refurbishing the flat with a view to \textbf{selling} it.''} NEVER use ``sell it''
+    \end{sflist}
+  \fitem Charge \textbf{to} court (not ``charge \textit{in} court'')
+  \fitem In need \textbf{of} a tune-up
+  \fitem Confer \textbf{with} (somebody) \textbf{on/about} (something)
+  \fitem Advise vs. Advice: \textbf{Advise} (S) = Verb; \textbf{Advice} (C) = Noun
+    \begin{sflist}
+      \item \textit{``I \textbf{advise} you refuse the \textbf{advice}.''}
+    \end{sflist}
+\end{flist}
+\trapbox{``Nigerian English'' preposition trap: Do not say ``charged \textit{in} court'' (direct translation from Nigerian dialect). The Standard British English is ``charged \textit{to} court''. UNIPORT marks dialect usage as WRONG.}
+
+%% ========================================================
+%% MODULE 7: ORAL ENGLISH \& PHONETICS
+%% ========================================================
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=5pt,
+  boxrule=0pt, left=10pt, right=10pt, top=6pt, bottom=6pt]
+{\color{white}\normalsize\bfseries MODULE 7: ORAL ENGLISH \& PHONETICS}
+\end{tcolorbox}
+
+\hackbox{UNIPORT tests British Received Pronunciation (RP) --- sound like a BBC news anchor, NOT like how words are spoken on the streets of Choba. Your biggest enemy is your Nigerian accent!}
+
+\secbox{7.1 Emphatic Stress (Free Marks!)}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem UNIPORT gives a sentence with one word in \textbf{CAPITAL LETTERS}. You must find which question prompted it.
+  \fitem \textbf{Cheat Code:} The correct question MUST challenge or ask about the \textit{exact capitalized word}, while all other words in the sentence remain identical.
+  \fitem \textit{Past Question:} ``Oladipo is the \textbf{MANAGER} of the country's best team.''
+    \begin{sflist}
+      \item The word is MANAGER $\rightarrow$ the question must suggest a different job title
+      \item Answer: ``Is Oladipo the \textit{coach} of the country's best team?''
+      \item Wrong: ``Is Oladipo the manager of the country's best \textit{player}?'' (changes ``team'', not ``manager'')
+    \end{sflist}
+\end{flist}
+
+\secbox{7.2 Consonant Sound Traps}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem \textbf{The /f/ vs /v/ Trap:}
+    \begin{sflist}
+      \item Wi\textbf{f}e, o\textbf{ff}, lau\textbf{gh} = /f/ sound
+      \item O\textbf{f} = \textbf{/v/} sound (pronounced ``ov'') $\rightarrow$ ODD ONE OUT
+    \end{sflist}
+  \fitem \textbf{The ``CH'' Trap (three possible sounds):}
+    \begin{sflist}
+      \item \textbf{/t\textesh/} (Ch sound): \textbf{Ch}urch, \textbf{Ch}air, Cat\textbf{ch}, Na\textbf{t}ure
+      \item \textbf{/k/} (K sound): \textbf{Ch}emistry, \textbf{Ch}aracter, \textbf{Ch}orus, S\textbf{ch}ool
+      \item \textbf{/\textesh/} (Sh sound): Ma\textbf{ch}ine, \textbf{Ch}ampagne, \textbf{Ch}ef, \textbf{Ch}ute
+    \end{sflist}
+  \fitem \textbf{Silent Letters (written but NEVER pronounced):}
+    \begin{sflist}
+      \item Silent \textbf{B}: Plum\textbf{b}er (Plum-er), Com\textbf{b} (Kome), De\textbf{b}t (Det), Su\textbf{b}tle (Sut-l), Bom\textbf{b}
+      \item Silent \textbf{T}: Lis\textbf{t}en, Cas\textbf{t}le, Fas\textbf{t}en
+      \item Silent \textbf{K}: \textbf{K}nife, \textbf{K}now, \textbf{K}night
+      \item Silent \textbf{W}: S\textbf{w}ord, Ans\textbf{w}er, T\textbf{w}o
+    \end{sflist}
+\end{flist}
+
+\secbox{7.3 Vowel Sound Traps (Short vs. Long)}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem \textbf{The /i:/ (Long E) vs. /\textsci/ (Short I) Trap:}
+    \begin{sflist}
+      \item K\textbf{ey}, \textbf{E}ven, P\textbf{eo}ple = /i:/ (long E)
+      \item W\textbf{i}n = /\textsci/ (short I) $\rightarrow$ ODD ONE OUT
+    \end{sflist}
+  \fitem \textbf{The /\textschwa\textupsilon/ (Long O) vs. /\textopeno/ (Short O) Trap:}
+    \begin{sflist}
+      \item W\textbf{o}n't, H\textbf{o}pe, C\textbf{oa}st = /\textschwa\textupsilon/ (``Oh'' sound)
+      \item C\textbf{o}st = /\textopeno/ (short ``aw'' sound) $\rightarrow$ ODD ONE OUT
+    \end{sflist}
+  \fitem \textbf{The Nigerian ``A'' Trap:}
+    \begin{sflist}
+      \item B\textbf{a}ke, P\textbf{a}per, M\textbf{a}ke = /e\textsci/ (sounds like ``ey'')
+      \item B\textbf{a}t, C\textbf{a}t, M\textbf{a}t = /\ae/ (short, sharp ``a'')
+    \end{sflist}
+\end{flist}
+\hackbox{WHISPER HACK: When you reach the Oral English section, whisper the words to yourself. Stretch them out: \textit{Coooast... Woooon't... Hoooope... Cost}. The odd one reveals itself immediately!}
+\hackbox{LIP-BITE TEST for /f/ vs /v/: Bite your lower lip gently. If it feels natural (like ``wife'' or ``off''), it's /f/. If your vocal cords vibrate while biting (like ``of''), it's /v/.}
+
+\secbox{7.4 Word Stress Rules}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem \textbf{Nouns and Adjectives:} Stress usually on the \textbf{FIRST} syllable
+    \begin{sflist}
+      \item \textbf{RE}-cord (noun), \textbf{PRE}-sent (noun), \textbf{TEA}-cher
+    \end{sflist}
+  \fitem \textbf{Verbs:} Stress usually on the \textbf{SECOND} syllable
+    \begin{sflist}
+      \item re-\textbf{CORD} (verb), pre-\textbf{SENT} (verb), de-\textbf{CIDE}
+    \end{sflist}
+  \fitem \textbf{Words ending in -TION, -SION, -IC:} Stress on syllable \textbf{right before} the ending
+    \begin{sflist}
+      \item edu-\textbf{CA}-tion, infor-\textbf{MA}-tion, eco-\textbf{NO}-mic, dra-\textbf{MA}-tic
+    \end{sflist}
+  \fitem \textbf{Words ending in -PHY, -GY, -TY, -CAL:} Stress on the \textbf{third syllable from end}
+    \begin{sflist}
+      \item ge-\textbf{O}-gra-phy, bi-\textbf{O}-lo-gy, cri-\textbf{TI}-cal
+    \end{sflist}
+\end{flist}
+
+%% ========================================================
+%% MODULE 8: READING COMPREHENSION
+%% ========================================================
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=5pt,
+  boxrule=0pt, left=10pt, right=10pt, top=6pt, bottom=6pt]
+{\color{white}\normalsize\bfseries MODULE 8: READING COMPREHENSION}
+\end{tcolorbox}
+
+\secbox{8.1 The Ultimate Strategy (Never Read the Passage First!)}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem \textbf{Step 1:} Scroll down and read the \textbf{5 questions} attached to the passage FIRST.
+    \begin{sflist}
+      \item This tells your brain exactly what to hunt for, saving 3--5 minutes.
+      \item Use that saved time for Chemistry or Physics calculations!
+    \end{sflist}
+  \fitem \textbf{Step 2:} Now scan the passage \textit{with a purpose}. You know what you need.
+  \fitem \textbf{Step 3:} For vocabulary questions, go back to the exact line and read the sentence \textit{before and after} it.
+\end{flist}
+
+\secbox{8.2 Famous Recurring UNIPORT Passages (Predict the Answers!)}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem \textbf{The Agriculture/Farming Passage:}
+    \begin{sflist}
+      \item Topic: Farming is the mainstay of the economy, but developing nations use outmoded tools and suffer from poor storage, leading to rural-urban migration.
+      \item Core insight: The primary need of villagers is ``\textbf{workplaces}'' (employment). Migration is caused by ``\textbf{inadequate job opportunities}''.
+    \end{sflist}
+  \fitem \textbf{The Fossil Fuels / Energy Crisis Passage:}
+    \begin{sflist}
+      \item Topic: World energy consumption is rocketing, fossil fuels (oil, coal, natural gas) will be exhausted in the 21st century.
+      \item Core insight: ``Standard of living will \textbf{plummet}'' = the economy of rich nations will stagnate/decline.
+    \end{sflist}
+  \fitem \textbf{The Democracy Passage:}
+    \begin{sflist}
+      \item Topic: Aristotle's definition of democracy, the American, French, and Haitian revolutions, Abraham Lincoln's Gettysburg Address.
+      \item Core insight: Democracy is rooted in ``\textbf{fair representation and liberty}''.
+    \end{sflist}
+  \fitem \textbf{The ``Wives vs. Women'' Passage:}
+    \begin{sflist}
+      \item Topic: How wives maximize their singleness to prepare for marriage, while mere women chase superficial things.
+      \item Core insight: A man finds favour when he finds a \textbf{prepared wife}, not just a woman.
+    \end{sflist}
+\end{flist}
+\hackbox{UNIPORT re-uses comprehension passages across different years! If you recognize a passage in the exam hall, you already know the answers. Familiarize yourself with these four passages thoroughly.}
+
+\end{multicols}
+
+\vspace{10pt}
+% CLOSING BOX
+\begin{tcolorbox}[enhanced, colback=hackbg, colframe=hackborder,
+  boxrule=1.5pt, arc=6pt, left=14pt, right=14pt, top=10pt, bottom=10pt]
+{\color{hackborder}\large\bfseries TUTOR'S FINAL EXAM DAY TIPS FOR UNIPORT CBT 2026}
+\vspace{6pt}
+\begin{enumerate}[leftmargin=20pt, itemsep=6pt, topsep=2pt]
+  \item \textbf{Time Management:} English questions are usually the easiest to answer quickly. Do them first to buy time for your Science/Maths/Calculation subjects.
+  \item \textbf{The Elimination Method:} If you don't know an answer, first eliminate the two options that are definitely wrong. This gives you a 50/50 chance on the remaining two.
+  \item \textbf{Watch Out for ``NOT'':} Examiners love to sneak the word ``NOT'' into questions (e.g., ``Which of the following is NOT...''\,). Read every question twice before answering!
+  \item \textbf{Watch the Tense:} If a sentence is in the past tense, fill the blank with a past tense verb. \textit{``As we \textbf{sat} in the silence, my eyes \textbf{roamed} the room.''}
+  \item \textbf{Don't Overthink:} UNIPORT English questions are generally straightforward. If an idiom answer sounds like a literal translation (e.g., ``Carry the can'' = ``Dispose the can of refuse''), it is \textbf{100\% WRONG}. Idioms NEVER mean what their literal words say.
+  \item \textbf{The Tone Strategy for Unknown Words:} Ask yourself: is this word positive (+) or negative (-)? Find the answer option that matches the tone of the sentence. \textit{``Vociferous complaints disrupted the peaceful meeting.''} ``Complaints'' and ``disrupted'' = negative. Pick \textbf{Clamorous}, not ``Quiet'' or ``Sweet''.
+\end{enumerate}
+\vspace{4pt}
+\hfill{\normalsize\color{accentgreen}\textbf{You have the blueprint. Study twice a week. You will dominate. See you on campus at University Park!}}
+\end{tcolorbox}
+
+\end{document}
