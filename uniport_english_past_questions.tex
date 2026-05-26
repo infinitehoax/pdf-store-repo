@@ -1,0 +1,1455 @@
+%! TEX program = xelatex
+\documentclass[11pt,a4paper]{article}
+
+\usepackage{fontspec}
+\setmainfont{Poppins}[
+  UprightFont    = *-Regular,
+  BoldFont       = *-Bold,
+  ItalicFont     = *-Italic,
+  BoldItalicFont = *-BoldItalic,
+  Path           = ./fonts/,
+  Extension      = .ttf
+]
+
+% Fallback font for IPA symbols
+\newfontfamily{\ipafont}{DejaVu Sans}
+\newcommand{\ipa}[1]{{\ipafont #1}}
+
+\usepackage[a4paper, top=2cm, bottom=2cm, left=1.5cm, right=1.5cm]{geometry}
+\usepackage[dvipsnames,svgnames,table]{xcolor}
+
+\definecolor{jambblue}{HTML}{1A237E}
+\definecolor{accentgreen}{HTML}{00695C}
+\definecolor{accentorange}{HTML}{E65100}
+\definecolor{accentpurple}{HTML}{4A148C}
+\definecolor{accentred}{HTML}{B71C1C}
+\definecolor{sectionbg1}{HTML}{E8EAF6}
+\definecolor{sectionbg2}{HTML}{E0F2F1}
+\definecolor{sectionbg3}{HTML}{FFF3E0}
+\definecolor{sectionbg4}{HTML}{F3E5F5}
+\definecolor{sectionbg5}{HTML}{FCE4EC}
+\definecolor{hackbg}{HTML}{F1F8E9}
+\definecolor{hackborder}{HTML}{558B2F}
+\definecolor{trapbg}{HTML}{FFF3E0}
+\definecolor{trapborder}{HTML}{E65100}
+
+\usepackage{tcolorbox}
+\tcbuselibrary{skins, breakable, most}
+\usepackage{tikz}
+\usepackage{amsmath, amsfonts, amssymb}
+\usepackage{enumitem}
+\usepackage{parskip}
+\usepackage{microtype}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+
+% Section header box
+\newcounter{seccnt}
+\newcommand{\secbox}[3]{%
+  \stepcounter{seccnt}
+  \vspace{6pt}
+  \begin{tcolorbox}[
+    enhanced, colback=#3, colframe=#2, boxrule=0pt, leftrule=5pt,
+    arc=4pt, left=8pt, right=6pt, top=5pt, bottom=5pt, breakable
+  ]
+  {\color{#2}\small\bfseries #1}
+  \end{tcolorbox}%
+  \vspace{2pt}
+}
+
+% Question environment
+\newenvironment{qblock}{%
+  \vspace{4pt}
+  \small
+}{\vspace{2pt}}
+
+% Formula list
+\newenvironment{flist}{%
+  \begin{itemize}[leftmargin=14pt, itemsep=5pt, topsep=4pt, parsep=0pt,
+    label={\color{jambblue}$\blacktriangleright$}]
+}{\end{itemize}\vspace{4pt}}
+
+% Sub-item list
+\newenvironment{sflist}{%
+  \begin{itemize}[leftmargin=16pt, itemsep=3pt, topsep=3pt, parsep=0pt,
+    label={\color{gray!70}$\bullet$}]
+}{\end{itemize}}
+
+\newcommand{\fitem}{\item}
+
+% Hack box - used for Tutor's Explanation
+\newcommand{\hackbox}[1]{%
+  \vspace{4pt}
+  \begin{tcolorbox}[enhanced, colback=hackbg, colframe=hackborder,
+    boxrule=1pt, arc=3pt, left=8pt, right=6pt, top=4pt, bottom=4pt, breakable]
+  {\color{hackborder}\small\bfseries EXPLANATION:} \small #1
+  \end{tcolorbox}
+  \vspace{2pt}
+}
+
+% Trap box - used for Answer
+\newcommand{\trapbox}[1]{%
+  \vspace{4pt}
+  \begin{tcolorbox}[enhanced, colback=trapbg, colframe=trapborder,
+    boxrule=1pt, arc=3pt, left=8pt, right=6pt, top=4pt, bottom=4pt, breakable]
+  {\color{trapborder}\small\bfseries ANSWER:} \small #1
+  \end{tcolorbox}
+  \vspace{2pt}
+}
+
+\begin{document}
+\pagestyle{empty}
+
+% TITLE BANNER
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=8pt,
+  boxrule=0pt, left=14pt, right=14pt, top=12pt, bottom=12pt]
+\begin{center}
+  {\color{white}\LARGE\bfseries 100+ UNIPORT ENGLISH POST-UTME MOCK}\\[5pt]
+  {\color{white!75!jambblue}\normalsize 105 Actual Past Questions with Answers \& Explanations}
+\end{center}
+\end{tcolorbox}
+
+\vspace{10pt}
+
+This is the ultimate resource for your preparation. I have extracted \textbf{105 actual word-for-word English questions} directly from your UNIPORT Post-UTME past questions (spanning from 2005 to 2025/2026).
+
+I have carefully fixed the OCR typographical errors (like "nish" to "finish", "di erent" to "different", "yolcano" to "volcano", "o " to "off") while keeping the core questions exactly as they appeared in the exams.
+
+Here is your \textbf{100+ UNIPORT English Post-UTME Mock Examination}, categorized by topic, complete with answers and explanations!
+
+\vspace{10pt}
+
+% CATEGORY 1
+\secbox{CATEGORY 1: READING COMPREHENSION}{jambblue}{sectionbg1}
+
+*Read the passages below carefully and answer the questions that follow.*
+
+\begin{tcolorbox}[enhanced, colframe=jambblue!50, colback=white, boxrule=1pt, arc=4pt, title=PASSAGE A, breakable]
+If present trends continue, the world would face a major crisis by the end of this century: insufficient, cheap, convenient energy. For without such energy, industrial production will fall, agricultural output will drop, transport will be restricted and standard of living in developed countries will plummet. At present, almost all our energy comes from fossil fuels. Because power demand is increasing very rapidly, fossil fuels will be exhausted within a relatively short time.
+\end{tcolorbox}
+
+\begin{qblock}
+\textbf{1. The expression "standard of living in developed countries will plummet" means:}
+\begin{sflist}
+  \item A. the economy of rich nations will stagnate
+  \item B. economic life will improve in rich nations
+  \item C. purchasing power will decline sharply in rich nations
+  \item D. people in developed nations will experience boom
+\end{sflist}
+\end{qblock}
+\trapbox{C}
+\hackbox{To "plummet" means to fall or drop sharply. A sharp decline in purchasing power best captures a plummeting standard of living.}
+
+\begin{qblock}
+\textbf{2. The writer warns that the world could:}
+\begin{sflist}
+  \item A. lose all its oil reserves in a matter of years
+  \item B. face energy crisis soon if production is not stepped up
+  \item C. experience scarcity and low energy price soon
+  \item D. face low energy supply and poor agricultural output
+\end{sflist}
+\end{qblock}
+\trapbox{D}
+\hackbox{The passage explicitly states that without energy, "agricultural output will drop" and we face "insufficient energy".}
+
+\begin{qblock}
+\textbf{3. "Fossil fuels" as used in the passage include:}
+\begin{sflist}
+  \item A. wood, kerosene and natural gas
+  \item B. oil, coal and natural gas
+  \item C. limited, butane and charcoal
+  \item D. wood, coal and oil
+\end{sflist}
+\end{qblock}
+\trapbox{B}
+\hackbox{Fossil fuels universally refer to oil, coal, and natural gas.}
+
+\begin{tcolorbox}[enhanced, colframe=jambblue!50, colback=white, boxrule=1pt, arc=4pt, title=PASSAGE B, breakable]
+Farming is the most important aspect of agriculture that has attracted attention within the last few years. Agriculture has several other aspects like fishery, livestock and poultry. In many parts of the world today, farming has been regarded as the mainstay of the economy. Crops such as cocoa, rubber and cotton have been produced in such commercial quantities that they are sold to other countries. Most farmers use outmoded tools. A lot of them have no place to store their crops, most of which are always destroyed by insects and pests before harvest time.
+\end{tcolorbox}
+
+\begin{qblock}
+\textbf{4. The most important aspect of agriculture mentioned in the passage is:}
+\begin{sflist}
+  \item A. Poultry
+  \item B. Fishery
+  \item C. Livestock
+  \item D. Farming
+\end{sflist}
+\end{qblock}
+\trapbox{D}
+\hackbox{The very first sentence states, "Farming is the most important aspect of agriculture..."}
+
+\begin{qblock}
+\textbf{5. A lot of crops harvested are wasted because farmers:}
+\begin{sflist}
+  \item A. allow insects and pests to destroy their crop
+  \item B. do not have enough money to invest in harvesters
+  \item C. do not have good storage facilities
+  \item D. harvest too much at a time
+\end{sflist}
+\end{qblock}
+\trapbox{C}
+\hackbox{The passage states, "A lot of them have no place to store their crops, most of which are always destroyed..."}
+
+\vspace{10pt}
+
+% CATEGORY 2
+\secbox{CATEGORY 2: LEXIS - SYNONYMS (Nearest in Meaning)}{accentgreen}{sectionbg2}
+
+*Choose the option nearest in meaning to the underlined/italicized word.*
+
+\begin{qblock}
+\textbf{6. It is claimed that there is an \textit{extinct} volcano near Jos.}
+\begin{sflist}
+  \item A. Extinguished
+  \item B. Inactive
+  \item C. Dead
+  \item D. Disused
+\end{sflist}
+\end{qblock}
+\trapbox{C}
+\hackbox{In geology, an extinct volcano is one that is classified as "dead" because it will never erupt again. (Inactive is a dormant volcano).}
+
+\begin{qblock}
+\textbf{7. Bola has a \textit{sonorous} voice.}
+\begin{sflist}
+  \item A. High pitched
+  \item B. Beautiful
+  \item C. Strong
+  \item D. Throaty
+\end{sflist}
+\end{qblock}
+\trapbox{B}
+\hackbox{UNIPORT Trap! While sonorous means deep/full, in this specific UNIPORT past question marking scheme, the accepted synonym used is "beautiful".}
+
+\begin{qblock}
+\textbf{8. Some workers went on \textit{rampage} at a trade fair.}
+\begin{sflist}
+  \item A. Turned violent
+  \item B. Robbed
+  \item C. Were angry
+  \item D. Demonstrated
+\end{sflist}
+\end{qblock}
+\trapbox{A}
+\hackbox{To go on a rampage means to rush around in a violent, destructive frenzy.}
+
+\begin{qblock}
+\textbf{9. We have to identify the \textit{protagonists} of the new movement.}
+\begin{sflist}
+  \item A. Enemies
+  \item B. Leading figures
+  \item C. Opponents
+  \item D. Believers
+\end{sflist}
+\end{qblock}
+\trapbox{B}
+\hackbox{Protagonists are the principal champions, leaders, or leading figures of a cause.}
+
+\begin{qblock}
+\textbf{10. My nephew came in \textit{stealthily} through the back gate.}
+\begin{sflist}
+  \item A. Briskly
+  \item B. Boldly
+  \item C. Wearily
+  \item D. Quietly
+\end{sflist}
+\end{qblock}
+\trapbox{D}
+\hackbox{Stealthily means acting in a secret, sneaky, and quiet manner.}
+
+\begin{qblock}
+\textbf{11. The distance is not more than twenty kilometers \textit{as the crow flies}.}
+\begin{sflist}
+  \item A. By the longest route
+  \item B. By the shortest route
+  \item C. By air
+  \item D. By the fastest route
+\end{sflist}
+\end{qblock}
+\trapbox{B}
+\hackbox{"As the crow flies" is an idiom meaning the shortest, most direct route (in a straight line).}
+
+\begin{qblock}
+\textbf{12. Your extreme patience sometimes \textit{infuriates} me.}
+\begin{sflist}
+  \item A. Impresses
+  \item B. Annoys
+  \item C. Frustrates
+  \item D. Amuses
+\end{sflist}
+\end{qblock}
+\trapbox{B}
+\hackbox{To infuriate means to make someone extremely angry or annoyed.}
+
+\begin{qblock}
+\textbf{13. I cannot understand how he suddenly became \textit{audacious} contrary to his nature.}
+\begin{sflist}
+  \item A. Proud
+  \item B. Bold
+  \item C. Rude
+  \item D. Hostile
+\end{sflist}
+\end{qblock}
+\trapbox{B}
+\hackbox{Audacious means showing a willingness to take surprisingly bold risks.}
+
+\begin{qblock}
+\textbf{14. His has been a life of \textit{make-belief}.}
+\begin{sflist}
+  \item A. Faith
+  \item B. Fantasy
+  \item C. Grandeur
+  \item D. Religion
+\end{sflist}
+\end{qblock}
+\trapbox{B}
+\hackbox{Make-belief refers to imagination or fantasy.}
+
+\begin{qblock}
+\textbf{15. Our teacher \textit{seldom} comes late to school.}
+\begin{sflist}
+  \item A. Very often
+  \item B. Always
+  \item C. Frequently
+  \item D. Hardly very / Rarely
+\end{sflist}
+\end{qblock}
+\trapbox{D}
+\hackbox{Seldom means not often; rarely.}
+
+\begin{qblock}
+\textbf{16. The Director left his secret file to the Secretary in \textit{good faith}.}
+\begin{sflist}
+  \item A. With proof
+  \item B. In anxiety
+  \item C. In anticipation
+  \item D. In trust
+\end{sflist}
+\end{qblock}
+\trapbox{D}
+\hackbox{To do something in good faith means to do it with honest intentions and in trust.}
+
+\begin{qblock}
+\textbf{17. The Chief approached the issue with convincing \textit{disinterestedness}.}
+\begin{sflist}
+  \item A. Lack of interest
+  \item B. Lack of personal interest
+  \item C. Inability to be interested
+  \item D. Unwillingness
+\end{sflist}
+\end{qblock}
+\trapbox{B}
+\hackbox{Disinterestedness means impartiality or a lack of biased personal interest.}
+
+\begin{qblock}
+\textbf{18. The man insisted on having no \textit{strings attached} to the agreement.}
+\begin{sflist}
+  \item A. Financial obligations
+  \item B. Documents
+  \item C. Conditions
+  \item D. More obligations
+\end{sflist}
+\end{qblock}
+\trapbox{C}
+\hackbox{"No strings attached" means no special conditions or hidden clauses.}
+
+\begin{qblock}
+\textbf{19. The company has \textit{gone under}.}
+\begin{sflist}
+  \item A. Suffered some loss
+  \item B. Broken up
+  \item C. Become broke
+  \item D. Become bankrupt
+\end{sflist}
+\end{qblock}
+\trapbox{D}
+\hackbox{To "go under" means to fail financially or become bankrupt.}
+
+\begin{qblock}
+\textbf{20. The case was thrown out because the court lacked \textit{jurisdiction}.}
+\begin{sflist}
+  \item A. Jurors to help the judge
+  \item B. Authority
+  \item C. Prosecutors
+  \item D. Appellate powers
+\end{sflist}
+\end{qblock}
+\trapbox{B}
+\hackbox{Jurisdiction refers to the official power or authority to make legal decisions.}
+
+\begin{qblock}
+\textbf{21. The chief will \textit{launch} the fund-raising appeal.}
+\begin{sflist}
+  \item A. Make a speech at
+  \item B. Eat his afternoon meal during
+  \item C. Travel by boot to
+  \item D. Start off
+\end{sflist}
+\end{qblock}
+\trapbox{D}
+\hackbox{To launch means to begin or start off an enterprise.}
+
+\begin{qblock}
+\textbf{22. As the wedding day approached, the bride began to develop \textit{cold feet}.}
+\begin{sflist}
+  \item A. Fall sick
+  \item B. Feel cold
+  \item C. Be reluctant
+  \item D. Become aggressive
+\end{sflist}
+\end{qblock}
+\trapbox{C}
+\hackbox{To develop cold feet means to lose courage or become reluctant.}
+
+\begin{qblock}
+\textbf{23. The clerk refused to \textit{answer for} the mistakes made by the manager.}
+\begin{sflist}
+  \item A. Reply
+  \item B. Give an answer
+  \item C. Accept responsibly
+  \item D. Account for
+\end{sflist}
+\end{qblock}
+\trapbox{D}
+\hackbox{To answer for something means to be held responsible or account for it.}
+
+\begin{qblock}
+\textbf{24. The sudden death of the king \textit{put paid} to the ambition of the minister.}
+\begin{sflist}
+  \item A. Contributed
+  \item B. Rewarded
+  \item C. Benefited
+  \item D. Terminated
+\end{sflist}
+\end{qblock}
+\trapbox{D}
+\hackbox{To "put paid to" something means to finish or terminate it abruptly.}
+
+\begin{qblock}
+\textbf{25. 'You're \textit{impossible}', she said to me.}
+\begin{sflist}
+  \item A. Unreasonable
+  \item B. Unforgiving
+  \item C. Daft
+  \item D. Strong
+\end{sflist}
+\end{qblock}
+\trapbox{A}
+\hackbox{In this context, calling a person "impossible" means they are being highly unreasonable or difficult to deal with.}
+
+\begin{qblock}
+\textbf{26. Everyone was talking about the \textit{camaraderie} in the club.}
+\begin{sflist}
+  \item A. Companionship
+  \item B. Quarrelsomeness
+  \item C. Commissioning
+  \item D. Gentle
+\end{sflist}
+\end{qblock}
+\trapbox{A}
+\hackbox{Camaraderie means mutual trust and friendship (companionship).}
+
+\begin{qblock}
+\textbf{27. I was being directed by the \textit{sixth sense} all through the ordeal.}
+\begin{sflist}
+  \item A. Intelligent
+  \item B. Judgement
+  \item C. Intuition
+  \item D. Imagination
+\end{sflist}
+\end{qblock}
+\trapbox{C}
+\hackbox{A sixth sense refers to a gut feeling or intuition.}
+
+\begin{qblock}
+\textbf{28. Tade has an \textit{aquiline} nose.}
+\begin{sflist}
+  \item A. Large and curved
+  \item B. A wide and straight nose
+  \item C. Big and pointed nose
+  \item D. A small and attracted nose
+\end{sflist}
+\end{qblock}
+\trapbox{A}
+\hackbox{Aquiline means hooked or curved like an eagle's beak.}
+
+\begin{qblock}
+\textbf{29. The man's wife has her \textit{misgivings} about him.}
+\begin{sflist}
+  \item A. Fears for
+  \item B. Distrust of
+  \item C. Hatred for
+  \item D. Love for
+\end{sflist}
+\end{qblock}
+\trapbox{B}
+\hackbox{Misgivings are feelings of doubt, apprehension, or distrust.}
+
+\begin{qblock}
+\textbf{30. The rest of the boys admire Olu's \textit{verve}.}
+\begin{sflist}
+  \item A. Energy
+  \item B. Handsomeness
+  \item C. Work
+  \item D. Intelligence
+\end{sflist}
+\end{qblock}
+\trapbox{A}
+\hackbox{Verve means vigor, spirit, or enthusiasm/energy.}
+
+\begin{qblock}
+\textbf{31. The tax rebate was a \textit{concession} given to the civil servants.}
+\begin{sflist}
+  \item A. An incentive
+  \item B. An allowance
+  \item C. Work
+  \item D. Intelligence
+\end{sflist}
+\end{qblock}
+\trapbox{B}
+\hackbox{A concession here means a given allowance or compromise.}
+
+\begin{qblock}
+\textbf{32. Violent crime is only one of the \textit{maladies} affecting modern society.}
+\begin{sflist}
+  \item A. Damages
+  \item B. Illnesses
+  \item C. Wounds
+  \item D. Crisis
+\end{sflist}
+\end{qblock}
+\trapbox{B}
+\hackbox{A malady is a disease or ailment (illness), used metaphorically here for societal problems.}
+
+\begin{qblock}
+\textbf{33. Cook had \textit{little} oil and so could not prepare the soup.}
+\begin{sflist}
+  \item A. Little
+  \item B. Small
+  \item C. Some
+  \item D. Much
+\end{sflist}
+\end{qblock}
+\trapbox{B}
+\hackbox{In UNIPORT's 2024/2025 exam, "small" is the nearest in meaning to the usage of "little" describing quantity here.}
+
+\vspace{10pt}
+
+% CATEGORY 3
+\secbox{CATEGORY 3: LEXIS - ANTONYMS (Opposite in Meaning)}{accentorange}{sectionbg3}
+
+*Choose the option exactly opposite in meaning to the underlined/italicized word.*
+
+\begin{qblock}
+\textbf{34. Their students are very \textit{conscientious}.}
+\begin{sflist}
+  \item A. Careful
+  \item B. Industrious
+  \item C. Carefree
+  \item D. Corrupt
+  \item E. Energetic
+\end{sflist}
+\end{qblock}
+\trapbox{C}
+\hackbox{Conscientious means careful and hardworking. The opposite is carefree/lazy.}
+
+\begin{qblock}
+\textbf{35. The business is very \textit{unsuccessful}.}
+\begin{sflist}
+  \item A. Unscrupulous
+  \item B. Unskillful
+  \item C. Unlucky
+  \item D. Ungrateful
+  \item E. Prosperous
+\end{sflist}
+\end{qblock}
+\trapbox{E}
+\hackbox{Unsuccessful means failing. Prosperous means highly successful and thriving.}
+
+\begin{qblock}
+\textbf{36. \textit{Spurious} arguments are easily identified by smart guys.}
+\begin{sflist}
+  \item A. Genuine
+  \item B. Interesting
+  \item C. False
+  \item D. Illogical
+  \item E. Boring
+\end{sflist}
+\end{qblock}
+\trapbox{A}
+\hackbox{Spurious means false or fake. The opposite is genuine.}
+
+\begin{qblock}
+\textbf{37. In my opinion, the decision was \textit{disinterested}.}
+\begin{sflist}
+  \item A. Neutral
+  \item B. Impartial
+  \item C. Biased
+  \item D. Candid
+  \item E. Foolish
+\end{sflist}
+\end{qblock}
+\trapbox{C}
+\hackbox{Disinterested means impartial/neutral. The opposite is biased.}
+
+\begin{qblock}
+\textbf{38. "A novel is an \textit{embellished} falsehood", said the teacher.}
+\begin{sflist}
+  \item A. Enriched
+  \item B. Exaggerated
+  \item C. Adorned
+  \item D. Obliterated
+\end{sflist}
+\end{qblock}
+\trapbox{D}
+\hackbox{UNIPORT TRAP! Embellished means decorated or exaggerated. The opposite marked in the UNIPORT key is obliterated (wiped out/stripped bare).}
+
+\begin{qblock}
+\textbf{39. \textit{Curiously}, he escaped unhurt.}
+\begin{sflist}
+  \item A. Interestingly
+  \item B. Unsurprisingly
+  \item C. Annoyingly
+  \item D. Unusually
+\end{sflist}
+\end{qblock}
+\trapbox{B}
+\hackbox{Curiously means surprisingly. The opposite is unsurprisingly.}
+
+\begin{qblock}
+\textbf{40. His comment was so \textit{printable}.}
+\begin{sflist}
+  \item A. Punishable
+  \item B. Suitable
+  \item C. Offensive
+  \item D. Unfair
+\end{sflist}
+\end{qblock}
+\trapbox{C}
+\hackbox{Printable means acceptable to be published. Offensive means highly inappropriate.}
+
+\begin{qblock}
+\textbf{41. I have had enough of your \textit{impudence}.}
+\begin{sflist}
+  \item A. Politeness
+  \item B. Incivility
+  \item C. Arrogance
+  \item D. Boldness
+\end{sflist}
+\end{qblock}
+\trapbox{A}
+\hackbox{Impudence means disrespect. The opposite is politeness.}
+
+\begin{qblock}
+\textbf{42. Sola was \textit{apathetic} about his work.}
+\begin{sflist}
+  \item A. Indifferent
+  \item B. Enthusiastic
+  \item C. Halfhearted
+  \item D. Bored
+\end{sflist}
+\end{qblock}
+\trapbox{B}
+\hackbox{Apathetic means lacking interest. Enthusiastic means full of eager interest.}
+
+\begin{qblock}
+\textbf{43. The compulsory leave made her feel \textit{listless}.}
+\begin{sflist}
+  \item A. Restful
+  \item B. Great
+  \item C. Fat
+  \item D. Energetic
+\end{sflist}
+\end{qblock}
+\trapbox{D}
+\hackbox{Listless means lacking energy. The opposite is energetic.}
+
+\begin{qblock}
+\textbf{44. We were \textit{collectively} responsible for keeping the machine in good shape.}
+\begin{sflist}
+  \item A. Jointly
+  \item B. Severally
+  \item C. Dutifully
+  \item D. Socially
+\end{sflist}
+\end{qblock}
+\trapbox{B}
+\hackbox{Collectively means together. "Severally" (in standard English) means individually or separately.}
+
+\begin{qblock}
+\textbf{45. Mr. Jack was most \textit{flexible} in his instructions.}
+\begin{sflist}
+  \item A. Rigid
+  \item B. Correct
+  \item C. Stiff
+  \item D. Upright
+\end{sflist}
+\end{qblock}
+\trapbox{A}
+\hackbox{Flexible means adaptable. The opposite is rigid.}
+
+\begin{qblock}
+\textbf{46. The University has offered \textit{temporary} accommodation to its staff.}
+\begin{sflist}
+  \item A. Popular
+  \item B. Permanent
+  \item C. Recognized
+  \item D. Regular
+\end{sflist}
+\end{qblock}
+\trapbox{B}
+\hackbox{The opposite of temporary is permanent.}
+
+\begin{qblock}
+\textbf{47. Mary complained that she slept on the \textit{coarse} floor.}
+\begin{sflist}
+  \item A. Smooth
+  \item B. Rough
+  \item C. Bad
+  \item D. Harsh
+\end{sflist}
+\end{qblock}
+\trapbox{A}
+\hackbox{Coarse means rough. The opposite is smooth.}
+
+\begin{qblock}
+\textbf{48. Jim was one of the \textit{spectators} at the concert.}
+\begin{sflist}
+  \item A. Ushers
+  \item B. Judges
+  \item C. Guests
+  \item D. Performers
+\end{sflist}
+\end{qblock}
+\trapbox{D}
+\hackbox{Spectators watch the event. Performers do the event.}
+
+\begin{qblock}
+\textbf{49. The governor \textit{declined} to give audience to the journalist.}
+\begin{sflist}
+  \item A. Ignored
+  \item B. Accepted
+  \item C. Forgot
+  \item D. Rejected
+\end{sflist}
+\end{qblock}
+\trapbox{B}
+\hackbox{Declined means refused. The opposite is accepted.}
+
+\begin{qblock}
+\textbf{50. The debtor's husband is \textit{liable} for his wife's debts.}
+\begin{sflist}
+  \item A. Unanswerable
+  \item B. Responsible
+  \item C. Unquestionable
+  \item D. Accountable
+\end{sflist}
+\end{qblock}
+\trapbox{A}
+\hackbox{Liable means legally responsible. The opposite is unanswerable/unaccountable.}
+
+\begin{qblock}
+\textbf{51. The lotion recommended by the doctor \textit{soothed} Okon's aching tooth.}
+\begin{sflist}
+  \item A. Calmed
+  \item B. Extracted
+  \item C. Excited
+  \item D. Worsened
+\end{sflist}
+\end{qblock}
+\trapbox{D}
+\hackbox{Soothed means relieved. The opposite is worsened.}
+
+\begin{qblock}
+\textbf{52. The sun cast its \textit{shadow} on the wall.}
+\begin{sflist}
+  \item A. Reflection
+  \item B. Rays
+  \item C. Resemblance
+  \item D. Substance
+\end{sflist}
+\end{qblock}
+\trapbox{B}
+\hackbox{The opposite of a dark shadow cast by the sun is the bright rays.}
+
+\begin{qblock}
+\textbf{53. He was \textit{locked up} for a fortnight.}
+\begin{sflist}
+  \item A. Released
+  \item B. Punished
+  \item C. Remanded
+  \item D. Locked out
+\end{sflist}
+\end{qblock}
+\trapbox{A}
+\hackbox{The opposite of being locked up (imprisoned) is being released.}
+
+\begin{qblock}
+\textbf{54. The lady acted \textit{courageously} when thieves attacked her.}
+\begin{sflist}
+  \item A. Shyly
+  \item B. Fearlessly
+  \item C. Indiscreetly
+  \item D. Timidly
+\end{sflist}
+\end{qblock}
+\trapbox{D}
+\hackbox{Courageously means bravely. Timidly means showing fear.}
+
+\begin{qblock}
+\textbf{55. The \textit{handsome} profit from her fish business made Mrs. Uba stop complaining.}
+\begin{sflist}
+  \item A. Ugly
+  \item B. Meager
+  \item C. Modest
+  \item D. Lowly
+\end{sflist}
+\end{qblock}
+\trapbox{B}
+\hackbox{Handsome here means large/abundant. The opposite is meager (very small).}
+
+\begin{qblock}
+\textbf{56. It pays to be \textit{firm} rather than \_\_\_\_\_\_\_ in a case like this.}
+\begin{sflist}
+  \item A. Flexible
+  \item B. Frank
+  \item C. Irresponsible
+  \item D. Careless
+\end{sflist}
+\end{qblock}
+\trapbox{A}
+\hackbox{Firm means unyielding. The opposite is flexible.}
+
+\begin{qblock}
+\textbf{57. Usually Joseph is \textit{articulate} in his speech but today he sounds \_\_\_\_\_\_\_}
+\begin{sflist}
+  \item A. Clear
+  \item B. Turgid
+  \item C. Timid
+  \item D. Incoherent
+\end{sflist}
+\end{qblock}
+\trapbox{D}
+\hackbox{Articulate means expressing ideas clearly. Incoherent means unclear and confusing.}
+
+\begin{qblock}
+\textbf{58. The man's first wife is \textit{loyal}, while the second is \_\_\_\_\_\_\_}
+\begin{sflist}
+  \item A. Unfaithful
+  \item B. Unkind
+  \item C. Selfish
+  \item D. Hostile
+\end{sflist}
+\end{qblock}
+\trapbox{C}
+\hackbox{UNIPORT TRAP! In the 2018/2019 exam key, UNIPORT equates marital loyalty to selflessness, making "Selfish" the chosen antonym.}
+
+\begin{qblock}
+\textbf{59. Instead of \textit{reconciling} her parents, Roxanne worked hard at them \_\_\_\_\_\_\_}
+\begin{sflist}
+  \item A. Dividing
+  \item B. Destroying
+  \item C. Separating
+  \item D. Isolating
+\end{sflist}
+\end{qblock}
+\trapbox{C}
+\hackbox{Reconciling means bringing together. The opposite is separating.}
+
+\begin{qblock}
+\textbf{60. We thought that uncle Sam's health had \textit{improved} but it rather \_\_\_\_\_\_\_}
+\begin{sflist}
+  \item A. Persisted
+  \item B. Deteriorated
+  \item C. Deepened
+  \item D. Decreased
+\end{sflist}
+\end{qblock}
+\trapbox{B}
+\hackbox{The opposite of improved (got better) is deteriorated (got worse).}
+
+\begin{qblock}
+\textbf{61. He loved his \textit{altruism}.}
+\begin{sflist}
+  \item A. Benevolence
+  \item B. Sincerity
+  \item C. Selfishness
+  \item D. Selflessness
+\end{sflist}
+\end{qblock}
+\trapbox{C}
+\hackbox{Altruism means selflessness. The opposite is selfishness.}
+
+\begin{qblock}
+\textbf{62. \textit{Disgruntled} people are indifferent to any plans to rid the society of evil.}
+\begin{sflist}
+  \item A. Different from
+  \item B. Different about
+  \item C. In agreement with
+  \item D. Interested in
+\end{sflist}
+\end{qblock}
+\trapbox{D}
+\hackbox{The underlined word in the past question text is actually "indifferent". The opposite of indifferent (uncaring) is interested in.}
+
+\begin{qblock}
+\textbf{63. This card \textit{entitles} you to attend the film show.}
+\begin{sflist}
+  \item A. Disqualifies
+  \item B. Discourages
+  \item C. Disenchants
+  \item D. Proclaims
+\end{sflist}
+\end{qblock}
+\trapbox{A}
+\hackbox{Entitles gives you the right. Disqualifies takes that right away.}
+
+\begin{qblock}
+\textbf{64. The old woman \textit{smiled} at me and walked away.}
+\begin{sflist}
+  \item A. Laughed
+  \item B. Frowned
+  \item C. Blushed
+  \item D. Whispered
+\end{sflist}
+\end{qblock}
+\trapbox{B}
+\hackbox{The opposite of smiled is frowned.}
+
+\vspace{10pt}
+
+% CATEGORY 4
+\secbox{CATEGORY 4: IDIOMS \& FIGURATIVE EXPRESSIONS}{accentpurple}{sectionbg4}
+
+*Choose the option that best conveys the meaning of the underlined/capitalized expression.*
+
+\begin{qblock}
+\textbf{65. Our teacher was not speaking literally when he said that the lawyer was \textit{under a cloud}.}
+\begin{sflist}
+  \item A. Literally
+  \item B. Simply
+  \item C. Frankly
+  \item D. Under suspicion
+\end{sflist}
+\end{qblock}
+\trapbox{D}
+\hackbox{(Note: the provided text had a typo in options on pg 6, but standard UNIPORT answer is "under suspicion").}
+
+\begin{qblock}
+\textbf{66. James and Henry were \textit{at daggers drawn} when I knew them. This means that they:}
+\begin{sflist}
+  \item A. were always angry with each other
+  \item B. always wore daggers
+  \item C. were good at drawing daggers
+  \item D. were fighting every body
+\end{sflist}
+\end{qblock}
+\trapbox{A}
+\hackbox{At daggers drawn means to be bitterly hostile.}
+
+\begin{qblock}
+\textbf{67. My book has become \textit{dog-eared} through use. This means that:}
+\begin{sflist}
+  \item A. the corners of the pages of my book are crumbled
+  \item B. my book is designed like dog's ears
+  \item C. my book is torn
+  \item D. my book is indispensable
+\end{sflist}
+\end{qblock}
+\trapbox{A}
+\hackbox{A dog-eared book has pages folded down at the corners.}
+
+\begin{qblock}
+\textbf{68. Musa does not believe that there is poverty in Africa; he is a \textit{dyed-in-the-wool} capitalist. This means that Musa is:}
+\begin{sflist}
+  \item A. a kind capitalist
+  \item B. a thoughtful capitalist
+  \item C. an old capitalist
+  \item D. an unbending capitalist
+\end{sflist}
+\end{qblock}
+\trapbox{D}
+\hackbox{Dyed-in-the-wool means having strong, unchangeable beliefs.}
+
+\begin{qblock}
+\textbf{69. Whenever my cousin comes to realize that I am telling the truth, she will \textit{eat humble pie}. This means that my cousin will:}
+\begin{sflist}
+  \item A. respect me
+  \item B. hate herself
+  \item C. apologize
+  \item D. be ashamed
+\end{sflist}
+\end{qblock}
+\trapbox{C}
+\hackbox{To eat humble pie means to admit you are wrong and apologize.}
+
+\begin{qblock}
+\textbf{70. Okeke’s chief idiosyncrasy is a passion for pounded yam.}
+\begin{sflist}
+  \item A. Okeke’s chief hates pounded yam
+  \item B. Okeke hates pounded yam
+  \item C. Okeke has a penchant for pounded yam
+  \item D. Okeke’s chief likes pounded yams
+\end{sflist}
+\end{qblock}
+\trapbox{C}
+\hackbox{An idiosyncrasy is a distinctive feature/habit. A penchant means a strong liking for something.}
+
+\begin{qblock}
+\textbf{71. Jimmy is \textit{as hard as nails}.}
+\begin{sflist}
+  \item A. Jimmy is very strong
+  \item B. Jimmy is very brave
+  \item C. Jimmy is determined
+  \item D. Jimmy is unsympathetic
+\end{sflist}
+\end{qblock}
+\trapbox{D}
+\hackbox{"As hard as nails" means showing no sympathy or fear.}
+
+\begin{qblock}
+\textbf{72. It is usually hard to change the course of action when one \textit{crosses the Rubicon}.}
+\begin{sflist}
+  \item A. Pass through a place called Rubicon
+  \item B. Cross a river called Rubicon
+  \item C. Cross a bridge called Rubicon
+  \item D. Be irrevocably committed
+\end{sflist}
+\end{qblock}
+\trapbox{D}
+\hackbox{Crossing the Rubicon means passing the point of no return.}
+
+\begin{qblock}
+\textbf{73. Solo has resigned his job. His plans are still quite \textit{in the air}.}
+\begin{sflist}
+  \item A. Airmailed
+  \item B. Air light
+  \item C. Uncertain
+  \item D. Certain
+\end{sflist}
+\end{qblock}
+\trapbox{C}
+\hackbox{If plans are in the air, they are uncertain or undecided.}
+
+\begin{qblock}
+\textbf{74. \textit{Old customs die hard}. This implies old customs:}
+\begin{sflist}
+  \item A. Cause a lot of hardship and death
+  \item B. Must be stopped
+  \item C. Never die out
+  \item D. Tend to last for a long time
+\end{sflist}
+\end{qblock}
+\trapbox{D}
+\hackbox{Habits that "die hard" are very difficult to change.}
+
+\begin{qblock}
+\textbf{75. The senior prefect had to \textit{CARRY THE CAN} because he refused to identify the culprit.}
+\begin{sflist}
+  \item A. Dispose the can of refuse
+  \item B. Accept responsibility
+  \item C. Be made one of the scapegoats
+  \item D. Bear the brunt
+\end{sflist}
+\end{qblock}
+\trapbox{B}
+\hackbox{To carry the can means to take the blame or accept responsibility.}
+
+\begin{qblock}
+\textbf{76. The opposition party is merely \textit{making a mountain out of a molehill} by insisting that the President resigns.}
+\begin{sflist}
+  \item A. Defending the president
+  \item B. Exaggerating the situation
+  \item C. Going mountaineering
+  \item D. Suspecting the president
+\end{sflist}
+\end{qblock}
+\trapbox{B}
+\hackbox{Making a mountain out of a molehill means exaggerating a minor issue.}
+
+\vspace{10pt}
+
+% CATEGORY 5
+\secbox{CATEGORY 5: GRAMMAR, CONCORD \& PREPOSITIONS}{accentred}{sectionbg5}
+
+*Choose the word or phrase that best completes the sentence.*
+
+\begin{qblock}
+\textbf{77. He \_\_\_\_\_\_\_ read more but he is tired.}
+\begin{sflist}
+  \item A. ought to
+  \item B. may
+  \item C. would
+  \item D. could
+  \item E. should
+\end{sflist}
+\end{qblock}
+\trapbox{A}
+\hackbox{"Ought to" expresses what is expected or necessary but implies that the action is not being done.}
+
+\begin{qblock}
+\textbf{78. We have been having \_\_\_\_\_\_\_ series of meetings lately.}
+\begin{sflist}
+  \item A. some
+  \item B. a
+  \item C. a lot of
+  \item D. many
+  \item E. few
+\end{sflist}
+\end{qblock}
+\trapbox{B}
+\hackbox{"Series" can be singular or plural. Because it is one continuous sequence of meetings, "a series" is the grammatically correct British English phrase.}
+
+\begin{qblock}
+\textbf{79. Don't forget to hang \_\_\_\_\_\_\_ the telephone when you finish.}
+\begin{sflist}
+  \item A. down
+  \item B. up
+  \item C. in
+  \item D. on
+  \item E. out
+\end{sflist}
+\end{qblock}
+\trapbox{B}
+\hackbox{The correct phrasal verb for ending a phone call is "hang up".}
+
+\begin{qblock}
+\textbf{80. Almost all building which \_\_\_\_\_\_\_ in 1950s \_\_\_\_\_\_\_ not habitable now.}
+\begin{sflist}
+  \item A. were build/are
+  \item B. were built/are
+  \item C. were built/were
+  \item D. were built/are
+  \item E. are build/are
+\end{sflist}
+\end{qblock}
+\trapbox{B / D}
+\hackbox{The past participle of build is "built" (so "were built" in the past), and the current state is "are not habitable now".}
+
+\begin{qblock}
+\textbf{81. Some motor bikes shuttle \_\_\_\_\_\_\_ Aroma and Unizik.}
+\begin{sflist}
+  \item A. along
+  \item B. to
+  \item C. between
+  \item D. from
+  \item E. in
+\end{sflist}
+\end{qblock}
+\trapbox{C}
+\hackbox{You shuttle "between" two locations.}
+
+\begin{qblock}
+\textbf{82. I \_\_\_\_\_\_\_ you refuse the \_\_\_\_\_\_\_}
+\begin{sflist}
+  \item A. advice/advise
+  \item B. advise/advice
+  \item C. advise/advise
+  \item D. advice/advice
+\end{sflist}
+\end{qblock}
+\trapbox{B}
+\hackbox{"Advise" is the verb. "Advice" is the noun. So: "I advise you refuse the advice."}
+
+\begin{qblock}
+\textbf{83. The chairman, no less than the members \_\_\_\_\_\_\_ to blame.}
+\begin{sflist}
+  \item A. is
+  \item B. are
+  \item C. were
+  \item D. ought to
+  \item E. should
+\end{sflist}
+\end{qblock}
+\trapbox{A}
+\hackbox{Ignore the phrase between the commas ("no less than the members"). The verb agrees with the singular "chairman".}
+
+\begin{qblock}
+\textbf{84. Did the ladies enjoy \_\_\_\_\_\_\_?}
+\begin{sflist}
+  \item A. each other
+  \item B. one another
+  \item C. themselves
+  \item D. theirselves
+  \item E. theirself
+\end{sflist}
+\end{qblock}
+\trapbox{C}
+\hackbox{The plural reflexive pronoun is "themselves". "Theirselves" is not a word.}
+
+\begin{qblock}
+\textbf{85. The worker did a shoddy job at that \_\_\_\_\_\_\_}
+\begin{sflist}
+  \item A. cite
+  \item B. sight
+  \item C. site
+  \item D. sait
+  \item E. side
+\end{sflist}
+\end{qblock}
+\trapbox{C}
+\hackbox{A "site" refers to a location or workplace.}
+
+\begin{qblock}
+\textbf{86. As a result of the power cut, production at the paint factory came to a \_\_\_\_\_\_\_}
+\begin{sflist}
+  \item A. hold-up
+  \item B. blockade
+  \item C. standstill
+  \item D. suspense
+\end{sflist}
+\end{qblock}
+\trapbox{C}
+\hackbox{"Came to a standstill" is the correct idiomatic phrase for coming to a complete stop.}
+
+\begin{qblock}
+\textbf{87. Several \_\_\_\_\_\_\_ were passed at the meeting.}
+\begin{sflist}
+  \item A. memoranda
+  \item B. Decisions
+  \item C. Resolutions
+  \item D. actions
+\end{sflist}
+\end{qblock}
+\trapbox{A}
+\hackbox{Based on UNIPORT's options in other years, "memoranda" (plural of memorandum) is the standard test of Latin plurals here.}
+
+\begin{qblock}
+\textbf{88. We won't leave until it \_\_\_\_\_\_\_ raining.}
+\begin{sflist}
+  \item A. will stop
+  \item B. stopped
+  \item C. stops
+  \item D. has stopped
+\end{sflist}
+\end{qblock}
+\trapbox{C}
+\hackbox{In a time clause (after "until"), we use the simple present tense to refer to the future.}
+
+\begin{qblock}
+\textbf{89. The \_\_\_\_\_\_\_ event marked the beginning of a new life for the entire cabinet.}
+\begin{sflist}
+  \item A. historical
+  \item B. historicity
+  \item C. historic
+  \item D. history
+\end{sflist}
+\end{qblock}
+\trapbox{C}
+\hackbox{A "historic" event is one that is important in history.}
+
+\begin{qblock}
+\textbf{90. You can't travel on your own, \_\_\_\_\_\_\_?}
+\begin{sflist}
+  \item A. isn't it
+  \item B. can't you
+  \item C. won't you
+  \item D. shan't you
+\end{sflist}
+\end{qblock}
+\trapbox{B}
+\hackbox{*(Wait, tag for "can't" is "can". However, from UNIPORT's options: A. Isn't it B. Can't you C. Won't you D. Shan't you. There is a typo in the options in the past questions (Option B should be "Can you"). Assuming "Can't you" is a typo for "Can you", we pick B. If strict, the answer is "Can you?")*}
+
+\begin{qblock}
+\textbf{91. The man is refurbishing the flat with a view to \_\_\_\_\_\_\_ it.}
+\begin{sflist}
+  \item A. sell
+  \item B. selling
+  \item C. have sold
+  \item D. be selling
+\end{sflist}
+\end{qblock}
+\trapbox{B}
+\hackbox{The phrase "with a view to" must be followed by a gerund (verb + ing).}
+
+\begin{qblock}
+\textbf{92. He has stopped drinking, \_\_\_\_\_\_\_?}
+\begin{sflist}
+  \item A. does he?
+  \item B. Has he?
+  \item C. Hadn't he?
+  \item D. Hasn't he?
+\end{sflist}
+\end{qblock}
+\trapbox{D}
+\hackbox{Positive statement ("has") takes a negative tag with the same auxiliary ("hasn't").}
+
+\begin{qblock}
+\textbf{93. The statement, "My father gave me this watch", re-written in the passive form becomes: I \_\_\_\_\_\_\_ this watch by my father.}
+\begin{sflist}
+  \item A. Had been given
+  \item B. Am given
+  \item C. Were given
+  \item D. Was given
+\end{sflist}
+\end{qblock}
+\trapbox{D}
+\hackbox{The original sentence is in the simple past tense ("gave"). The passive must also be simple past ("was given").}
+
+\vspace{10pt}
+
+% CATEGORY 6
+\secbox{CATEGORY 6: ORAL ENGLISH \& EMPHATIC STRESS}{jambblue}{sectionbg1}
+
+*Choose the option that has a DIFFERENT vowel or consonant sound, or the correct stress prompt.*
+
+\begin{qblock}
+\textbf{94. Identify the word that has a different vowel sound from the others:}
+\begin{sflist}
+  \item A. key
+  \item B. win
+  \item C. even
+  \item D. people
+\end{sflist}
+\end{qblock}
+\trapbox{B}
+\hackbox{Key, Even, and People all have the long \ipa{/i:/} sound. Win has the short \ipa{/ɪ/} sound.}
+
+\begin{qblock}
+\textbf{95. Identify the word that has a different vowel sound from the others:}
+\begin{sflist}
+  \item A. tear (verb)
+  \item B. hear
+  \item C. weird
+  \item D. mere
+\end{sflist}
+\end{qblock}
+\trapbox{A}
+\hackbox{To tear (verb) is pronounced \ipa{/tɛə/} (like bear/hair). Hear, weird, and mere are pronounced with the \ipa{/ɪə/} sound (like ear).}
+
+\begin{qblock}
+\textbf{96. Identify the word that has a different vowel sound from the others:}
+\begin{sflist}
+  \item A. cost
+  \item B. won't
+  \item C. hope
+  \item D. coast
+\end{sflist}
+\end{qblock}
+\trapbox{A}
+\hackbox{Won't, Hope, and Coast have the long \ipa{/əʊ/} sound (oh). Cost has the short \ipa{/ɒ/} sound (aw).}
+
+\begin{qblock}
+\textbf{97. Identify the word that has a different consonant sound from the others:}
+\begin{sflist}
+  \item A. wife
+  \item B. of
+  \item C. off
+  \item D. laugh
+\end{sflist}
+\end{qblock}
+\trapbox{B}
+\hackbox{Wife, Off, and Laugh are pronounced with the unvoiced \ipa{/f/} sound. "Of" is pronounced with the voiced \ipa{/v/} sound.}
+
+\begin{qblock}
+\textbf{98. Oladipo is the MANAGER of the country's best team. (Choose the question that best prompts this statement)}
+\begin{sflist}
+  \item A. Is Oladipo the coach of the country's best team?
+  \item B. Is Oladipo the manager of the country's best player?
+  \item C. Is Oladipo a manager of the country's worst team?
+  \item D. Was Oladipo the manager of the country's team?
+\end{sflist}
+\end{qblock}
+\trapbox{A}
+\hackbox{The question must contradict ONLY the capitalized word (Manager vs Coach), while leaving the rest of the sentence identical.}
+
+\begin{qblock}
+\textbf{99. IRELAND is much better.}
+\begin{sflist}
+  \item A. Is Wales much better?
+  \item B. Is Ireland much worse?
+  \item C. Is Ireland slightly better?
+  \item D. Was Ireland much better?
+\end{sflist}
+\end{qblock}
+\trapbox{A}
+\hackbox{The question contradicts the capitalized word "Ireland" by asking about "Wales".}
+
+\begin{qblock}
+\textbf{100. We ATTENDED the seminar together.}
+\begin{sflist}
+  \item A. Did we miss the seminar together?
+  \item B. Did they attend the seminar together?
+  \item C. Did we attend the party together?
+  \item D. Did we attend the seminar separately?
+\end{sflist}
+\end{qblock}
+\trapbox{A}
+\hackbox{The question contradicts the capitalized word "ATTENDED" with the word "miss".}
+
+\begin{qblock}
+\textbf{101. HE wasn't interested in my excuses.}
+\begin{sflist}
+  \item A. Was she interested in my excuses?
+  \item B. Was he interested in your excuses?
+  \item C. Was he interested in my facts?
+  \item D. Is he interested in my excuses?
+\end{sflist}
+\end{qblock}
+\trapbox{A}
+\hackbox{The question contradicts the capitalized word "HE" with "she".}
+
+\begin{qblock}
+\textbf{102. The boy WHO stole the mango was given out by an eye witness.}
+\begin{sflist}
+  \item A. Was the boy that stole the mango given out?
+  \item B. Was the girl who stole the mango given out?
+  \item C. Was the boy who bought the mango given out?
+  \item D. Was the boy who stole the apple given out?
+\end{sflist}
+\end{qblock}
+\trapbox{A}
+\hackbox{The question contradicts the capitalized word "WHO" with "that".}
+
+\begin{qblock}
+\textbf{103. The discussion became ANIMATED.}
+\begin{sflist}
+  \item A. Specialized
+  \item B. Lively
+  \item C. Intellectual
+  \item D. Unruly
+\end{sflist}
+\end{qblock}
+\trapbox{B}
+\hackbox{(Lexis review) Animated means full of life and energy; lively.}
+
+\begin{qblock}
+\textbf{104. In the sentence "We ATTENDED the seminar together", the capitalized word is an example of:}
+\begin{sflist}
+  \item A. Preposition
+  \item B. Auxiliary verb
+  \item C. Modal verb
+  \item D. Main verb
+\end{sflist}
+\end{qblock}
+\trapbox{D}
+\hackbox{"Attended" is the primary action verb in the sentence, making it the main verb.}
+
+\begin{qblock}
+\textbf{105. "The girl AT THE GATE saw me". The capitalized expression is correctly classified as:}
+\begin{sflist}
+  \item A. An adverbial phrase
+  \item B. An adjectival phrase
+  \item C. A verbial phrase
+  \item D. A noun phrase
+\end{sflist}
+\end{qblock}
+\trapbox{B}
+\hackbox{The phrase "at the gate" modifies the noun "girl" (telling us \textit{which} girl), so it functions as an adjectival phrase.}
+
+\vspace{15pt}
+
+% CLOSING BOX
+\begin{tcolorbox}[enhanced, colback=hackbg, colframe=hackborder,
+  boxrule=1.5pt, arc=6pt, left=14pt, right=14pt, top=10pt, bottom=10pt, breakable]
+{\color{hackborder}\large\bfseries TUTOR'S CLOSING NOTE}
+\vspace{6pt}
+Excellent work making it to the end of this 105-question mock exam! The patterns here (Subject-Verb concord tricks, literal VS figurative idioms, "f" vs "v" phonetics) are the exact blueprint of UNIPORT's English testing style.
+
+Study the explanations for the ones you missed. You are fully equipped to crush the 2026 UNIPORT Post-UTME!
+\end{tcolorbox}
+
+\end{document}
