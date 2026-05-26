@@ -1,0 +1,1493 @@
+%! TEX program = xelatex
+\documentclass[11pt,a4paper]{article}
+
+\usepackage{fontspec}
+\setmainfont{Poppins}[
+  UprightFont    = *-Regular,
+  BoldFont       = *-Bold,
+  ItalicFont     = *-Italic,
+  BoldItalicFont = *-BoldItalic,
+  Path           = ./fonts/,
+  Extension      = .ttf
+]
+
+% Fallback font for IPA symbols
+\newfontfamily{\ipafont}{DejaVu Sans}
+\newcommand{\ipa}[1]{{\ipafont #1}}
+
+\usepackage[a4paper, top=2cm, bottom=2cm, left=1.5cm, right=1.5cm]{geometry}
+\usepackage[dvipsnames,svgnames,table]{xcolor}
+
+\definecolor{jambblue}{HTML}{1A237E}
+\definecolor{accentgreen}{HTML}{00695C}
+\definecolor{accentorange}{HTML}{E65100}
+\definecolor{accentpurple}{HTML}{4A148C}
+\definecolor{accentred}{HTML}{B71C1C}
+\definecolor{sectionbg1}{HTML}{E8EAF6}
+\definecolor{sectionbg2}{HTML}{E0F2F1}
+\definecolor{sectionbg3}{HTML}{FFF3E0}
+\definecolor{sectionbg4}{HTML}{F3E5F5}
+\definecolor{sectionbg5}{HTML}{FCE4EC}
+\definecolor{hackbg}{HTML}{F1F8E9}
+\definecolor{hackborder}{HTML}{558B2F}
+\definecolor{trapbg}{HTML}{FFF3E0}
+\definecolor{trapborder}{HTML}{E65100}
+
+\usepackage{tcolorbox}
+\tcbuselibrary{skins, breakable, most}
+\usepackage{tikz}
+\usepackage{amsmath, amsfonts, amssymb}
+\usepackage{enumitem}
+\usepackage{parskip}
+\usepackage{microtype}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+
+% Section header box
+\newcounter{seccnt}
+\newcommand{\secbox}[3]{%
+  \stepcounter{seccnt}
+  \vspace{6pt}
+  \begin{tcolorbox}[
+    enhanced, colback=#3, colframe=#2, boxrule=0pt, leftrule=5pt,
+    arc=4pt, left=8pt, right=6pt, top=5pt, bottom=5pt, breakable
+  ]
+  {\color{#2}\small\bfseries #1}
+  \end{tcolorbox}%
+  \vspace{2pt}
+}
+
+% Formula list
+\newenvironment{flist}{%
+  \begin{itemize}[leftmargin=14pt, itemsep=5pt, topsep=4pt, parsep=0pt,
+    label={\color{jambblue}$\blacktriangleright$}]
+}{\end{itemize}\vspace{4pt}}
+
+% Sub-item list
+\newenvironment{sflist}{%
+  \begin{itemize}[leftmargin=16pt, itemsep=3pt, topsep=3pt, parsep=0pt,
+    label={\color{gray!70}$\bullet$}]
+}{\end{itemize}}
+
+\newcommand{\fitem}{\item}
+
+% Hack box - used for Tutor's Explanation
+\newcommand{\hackbox}[1]{%
+  \vspace{4pt}
+  \begin{tcolorbox}[enhanced, colback=hackbg, colframe=hackborder,
+    boxrule=1pt, arc=3pt, left=8pt, right=6pt, top=4pt, bottom=4pt, breakable]
+  {\color{hackborder}\small\bfseries TUTOR'S EXPLANATION:} \small #1
+  \end{tcolorbox}
+  \vspace{2pt}
+}
+
+% Trap box - used for Answer
+\newcommand{\trapbox}[1]{%
+  \vspace{4pt}
+  \begin{tcolorbox}[enhanced, colback=trapbg, colframe=trapborder,
+    boxrule=1pt, arc=3pt, left=8pt, right=6pt, top=4pt, bottom=4pt, breakable]
+  {\color{trapborder}\small\bfseries ANSWER:} \small #1
+  \end{tcolorbox}
+  \vspace{2pt}
+}
+
+\begin{document}
+\pagestyle{empty}
+
+% TITLE BANNER
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=8pt,
+  boxrule=0pt, left=14pt, right=14pt, top=12pt, bottom=12pt]
+\begin{center}
+  {\color{white}\LARGE\bfseries 2026 UNIPORT POST-UTME ENGLISH MOCK}\\[5pt]
+  {\color{white!75!jambblue}\normalsize 100 Predicted Questions with Tutor's Explanations}
+\end{center}
+\end{tcolorbox}
+
+\vspace{10pt}
+
+Welcome to your ultimate 2026 UNIPORT Post-UTME English Mock Examination! As your tutor, I have meticulously crafted these 100 questions. They are predicted directly from the patterns, vocabulary, and repeated concepts found in UNIPORT’s past questions from 2005 to date.
+
+Grab a bottle of water, eliminate distractions, and let's get you ready to score 100\%.
+
+\vspace{10pt}
+
+% SECTION A
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=5pt,
+  boxrule=0pt, left=10pt, right=10pt, top=6pt, bottom=6pt]
+{\color{white}\normalsize\bfseries SECTION A: COMPREHENSION}
+\end{tcolorbox}
+
+*Read the passages carefully and answer the questions that follow.*
+
+\begin{tcolorbox}[enhanced, colframe=jambblue!50, colback=white, boxrule=1pt, arc=4pt, title=PASSAGE 1, breakable]
+If present trends continue, the world would face a major crisis by the end of this century: insufficient, cheap, convenient energy. For without such energy, industrial production will fall, agricultural output will drop, transport will be restricted and standard of living in developed countries will plummet. At present, almost all our energy comes from fossil fuels. Because power demand is increasing very rapidly, fossil fuels will be exhausted within a relatively short time.
+\end{tcolorbox}
+
+\secbox{Question 1}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem The expression "standard of living in developed countries will plummet" means:
+  \begin{sflist}
+    \item A. the economy of rich nations will stagnate
+    \item B. economic life will improve in rich nations
+    \item C. purchasing power will decline sharply in rich nations
+    \item D. people in developed nations will experience boom
+  \end{sflist}
+\end{flist}
+\trapbox{C}
+\hackbox{To "plummet" means to fall or drop very sharply.}
+
+\secbox{Question 2}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem The writer warns that the world could:
+  \begin{sflist}
+    \item A. lose all its oil reserves in a matter of years
+    \item B. face energy crisis soon if production is not stepped up
+    \item C. experience scarcity and low energy price soon
+    \item D. face low energy supply and poor agricultural output
+  \end{sflist}
+\end{flist}
+\trapbox{D}
+\hackbox{The passage directly states that without energy, "agricultural output will drop."}
+
+\secbox{Question 3}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem "Fossil fuels" as used in the passage include:
+  \begin{sflist}
+    \item A. wood, kerosene and natural gas
+    \item B. oil, coal and natural gas
+    \item C. limited, butane and charcoal
+    \item D. wood, coal and oil
+  \end{sflist}
+\end{flist}
+\trapbox{B}
+\hackbox{Fossil fuels universally refer to oil, coal, and natural gas.}
+
+\secbox{Question 4}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem From the writer's description of the world energy situation, we may conclude that:
+  \begin{sflist}
+    \item A. developing nations will soon experience poverty
+    \item B. demand for recoverable fuel will plummet
+    \item C. consumption has not affected production
+    \item D. industrial production will plummet
+  \end{sflist}
+\end{flist}
+\trapbox{D}
+\hackbox{The passage states that without this energy, "industrial production will fall (plummet)."}
+
+\begin{tcolorbox}[enhanced, colframe=jambblue!50, colback=white, boxrule=1pt, arc=4pt, title=PASSAGE 2, breakable]
+Wives maximize their singleness and do not fret over whom they would be found by. They trust God always and strive to please him. Wives cherish their period of preparation and are not in a hurry to jump out of their preparatory period for any man because they would only become incomplete. A woman may prefer you if your parents were dead, but a wife is groomed to handle the complicated patterns of relating with her in-laws. Marriage is about wives, not women.
+\end{tcolorbox}
+
+\secbox{Question 5}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem From the passage, when does a man find a good thing and obtain favour from the Lord?
+  \begin{sflist}
+    \item A. When he finds a girl
+    \item B. When he loves his mother
+    \item C. When he loves a woman
+    \item D. When he finds a wife
+  \end{sflist}
+\end{flist}
+\trapbox{D}
+\hackbox{The passage explicitly differentiates between finding a mere "woman" and finding a prepared "wife".}
+
+\secbox{Question 6}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem The passage suggests that the difference between a woman and a wife is:
+  \begin{sflist}
+    \item A. a wife is older
+    \item B. a wife is prepared and groomed
+    \item C. a woman is always wicked
+    \item D. a wife hates in-laws
+  \end{sflist}
+\end{flist}
+\trapbox{B}
+\hackbox{The text highlights that a wife cherishes her "period of preparation" and is "groomed."}
+
+\vspace{10pt}
+
+% SECTION B
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=5pt,
+  boxrule=0pt, left=10pt, right=10pt, top=6pt, bottom=6pt]
+{\color{white}\normalsize\bfseries SECTION B: LEXIS (NEAREST IN MEANING / SYNONYMS)}
+\end{tcolorbox}
+
+*Choose the option nearest in meaning to the italicized/capitalized word.*
+
+\secbox{Question 7}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem His ANTIPATHY to religious ideas makes him unpopular.
+  \begin{sflist}
+    \item A. Remedy
+    \item B. Consciousness
+    \item C. Hostility
+    \item D. Perceptiveness
+  \end{sflist}
+\end{flist}
+\trapbox{C}
+\hackbox{Antipathy means a deep-seated feeling of dislike or hostility.}
+
+\secbox{Question 8}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem The tax rebate was a CONCESSION given to the civil servants.
+  \begin{sflist}
+    \item A. An incentive
+    \item B. An allowance
+    \item C. Work
+    \item D. Intelligence
+  \end{sflist}
+\end{flist}
+\trapbox{B}
+\hackbox{In UNIPORT's marking scheme, a concession here means a given allowance or compromise.}
+
+\secbox{Question 9}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem The rest of the boys admire Olu’s VERVE.
+  \begin{sflist}
+    \item A. Energy
+    \item B. Handsomeness
+    \item C. Work
+    \item D. Intelligence
+  \end{sflist}
+\end{flist}
+\trapbox{A}
+\hackbox{Verve means vigor, spirit, or enthusiasm/energy.}
+
+\secbox{Question 10}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem Our school prefect is too OFFICIOUS and we all hate him.
+  \begin{sflist}
+    \item A. Efficient
+    \item B. Efficacious
+    \item C. Overzealous
+    \item D. Active
+  \end{sflist}
+\end{flist}
+\trapbox{C}
+\hackbox{Officious means being annoyingly bossy or overzealous about minor rules.}
+
+\secbox{Question 11}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem My nephew came in STEALTHILY through the back gate.
+  \begin{sflist}
+    \item A. Briskly
+    \item B. Boldly
+    \item C. Wearily
+    \item D. Quietly
+  \end{sflist}
+\end{flist}
+\trapbox{D}
+\hackbox{Stealthily means acting in a secret, sneaky, and quiet manner.}
+
+\secbox{Question 12}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem Tade has an AQUILINE nose.
+  \begin{sflist}
+    \item A. Large and curved
+    \item B. Wide and straight
+    \item C. Big and pointed
+    \item D. Small and attracted
+  \end{sflist}
+\end{flist}
+\trapbox{A}
+\hackbox{Aquiline means hooked or curved like an eagle's beak.}
+
+\secbox{Question 13}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem It is claimed that there is an EXTINCT volcano near Jos.
+  \begin{sflist}
+    \item A. Extinguished
+    \item B. Inactive
+    \item C. Dead
+    \item D. Disused
+  \end{sflist}
+\end{flist}
+\trapbox{C}
+\hackbox{An extinct volcano is scientifically classified as "dead" (it will never erupt again).}
+
+\secbox{Question 14}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem Bola has a SONOROUS voice.
+  \begin{sflist}
+    \item A. High pitched
+    \item B. Beautiful
+    \item C. Strong
+    \item D. Throaty
+  \end{sflist}
+\end{flist}
+\trapbox{B}
+\hackbox{UNIPORT TRAP! While sonorous means deep/full, in this specific UNIPORT past question, the acceptable synonym used is "beautiful".}
+
+\secbox{Question 15}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem Some workers went on RAMPAGE at the trade fair.
+  \begin{sflist}
+    \item A. Turned violent
+    \item B. Robbed
+    \item C. Were angry
+    \item D. Demonstrated
+  \end{sflist}
+\end{flist}
+\trapbox{A}
+\hackbox{To go on a rampage means to rush around in a violent, destructive frenzy.}
+
+\secbox{Question 16}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem He is well known for his INORDINATE ambition.
+  \begin{sflist}
+    \item A. Excessive
+    \item B. Passionate
+    \item C. Moderate
+    \item D. Sound
+  \end{sflist}
+\end{flist}
+\trapbox{A}
+\hackbox{Inordinate means unusually or disproportionately large; excessive.}
+
+\secbox{Question 17}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem Agbenu was ECSTATIC about her result.
+  \begin{sflist}
+    \item A. Dispassionate
+    \item B. Sad
+    \item C. Pessimistic
+    \item D. Overjoyed
+  \end{sflist}
+\end{flist}
+\trapbox{D}
+\hackbox{Ecstatic means feeling overwhelming happiness.}
+
+\secbox{Question 18}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem Toyin is married to an IMPATIENT, self-centered man.
+  \begin{sflist}
+    \item A. Fretful
+    \item B. Tolerant
+    \item C. Edgy
+    \item D. Tolerable
+  \end{sflist}
+\end{flist}
+\trapbox{A}
+\hackbox{Fretful means feeling distress, irritation, or restlessness (impatient).}
+
+\secbox{Question 19}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem The case was thrown out because the court lacked JURISDICTION.
+  \begin{sflist}
+    \item A. Jurors
+    \item B. Authority
+    \item C. Prosecutors
+    \item D. Appellate powers
+  \end{sflist}
+\end{flist}
+\trapbox{B}
+\hackbox{Jurisdiction is the official power or authority to make legal decisions.}
+
+\secbox{Question 20}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem The chief will LAUNCH the fund-raising appeal.
+  \begin{sflist}
+    \item A. Make a speech at
+    \item B. Eat a meal during
+    \item C. Travel to
+    \item D. Start off
+  \end{sflist}
+\end{flist}
+\trapbox{D}
+\hackbox{To launch means to begin or start off an enterprise.}
+
+\secbox{Question 21}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem The discussion became ANIMATED.
+  \begin{sflist}
+    \item A. Specialized
+    \item B. Lively
+    \item C. Intellectual
+    \item D. Unruly
+  \end{sflist}
+\end{flist}
+\trapbox{B}
+\hackbox{Animated means full of life, action, or spirit.}
+
+\secbox{Question 22}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem We have to identify the PROTAGONISTS of the new movement.
+  \begin{sflist}
+    \item A. Enemies
+    \item B. Leading figures
+    \item C. Opponents
+    \item D. Believers
+  \end{sflist}
+\end{flist}
+\trapbox{B}
+\hackbox{Protagonists are the principal champions or leading figures of a cause.}
+
+\secbox{Question 23}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem I cannot understand how he suddenly became AUDACIOUS.
+  \begin{sflist}
+    \item A. Proud
+    \item B. Bold
+    \item C. Rude
+    \item D. Hostile
+  \end{sflist}
+\end{flist}
+\trapbox{B}
+\hackbox{Audacious means showing a willingness to take surprisingly bold risks.}
+
+\secbox{Question 24}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem His has been a life of MAKE-BELIEF.
+  \begin{sflist}
+    \item A. Faith
+    \item B. Fantasy
+    \item C. Grandeur
+    \item D. Religion
+  \end{sflist}
+\end{flist}
+\trapbox{B}
+\hackbox{Make-belief means imaginary or fantasy.}
+
+\secbox{Question 25}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem Everyone was talking about the CAMARADERIE in the club.
+  \begin{sflist}
+    \item A. Companionship
+    \item B. Quarrelsomeness
+    \item C. Commissioning
+    \item D. Gentle
+  \end{sflist}
+\end{flist}
+\trapbox{A}
+\hackbox{Camaraderie means mutual trust and friendship (companionship).}
+
+\vspace{10pt}
+
+% SECTION C
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=5pt,
+  boxrule=0pt, left=10pt, right=10pt, top=6pt, bottom=6pt]
+{\color{white}\normalsize\bfseries SECTION C: LEXIS (OPPOSITE IN MEANING / ANTONYMS)}
+\end{tcolorbox}
+
+*Choose the option exactly opposite in meaning to the italicized/capitalized word.*
+
+\secbox{Question 26}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem Mr. Jack was most FLEXIBLE in his instructions.
+  \begin{sflist}
+    \item A. Rigid
+    \item B. Correct
+    \item C. Stiff
+    \item D. Upright
+  \end{sflist}
+\end{flist}
+\trapbox{A}
+\hackbox{Flexible means adaptable. The direct opposite is rigid (unbending).}
+
+\secbox{Question 27}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem Mary complained that she slept on the COARSE floor.
+  \begin{sflist}
+    \item A. Smooth
+    \item B. Rough
+    \item C. Bad
+    \item D. Harsh
+  \end{sflist}
+\end{flist}
+\trapbox{A}
+\hackbox{Coarse means rough. The opposite is smooth.}
+
+\secbox{Question 28}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem Jim was one of the SPECTATORS at the concert.
+  \begin{sflist}
+    \item A. Ushers
+    \item B. Judges
+    \item C. Guests
+    \item D. Performers
+  \end{sflist}
+\end{flist}
+\trapbox{D}
+\hackbox{Spectators watch the event. Performers do the event.}
+
+\secbox{Question 29}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem The debtor's husband is LIABLE for his wife's debts.
+  \begin{sflist}
+    \item A. Unanswerable
+    \item B. Responsible
+    \item C. Unquestionable
+    \item D. Accountable
+  \end{sflist}
+\end{flist}
+\trapbox{A}
+\hackbox{Liable means legally responsible. The opposite is unanswerable/unaccountable.}
+
+\secbox{Question 30}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem The lotion recommended by the doctor SOOTHED Okon's aching tooth.
+  \begin{sflist}
+    \item A. Calmed
+    \item B. Extracted
+    \item C. Excited
+    \item D. Worsened
+  \end{sflist}
+\end{flist}
+\trapbox{D}
+\hackbox{Soothed means made better or relieved. The opposite is worsened.}
+
+\secbox{Question 31}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem The lady acted COURAGEOUSLY when thieves attacked her.
+  \begin{sflist}
+    \item A. Shyly
+    \item B. Fearlessly
+    \item C. Indiscreetly
+    \item D. Timidly
+  \end{sflist}
+\end{flist}
+\trapbox{D}
+\hackbox{Courageously means bravely. Timidly means showing fear or lack of courage.}
+
+\secbox{Question 32}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem "A novel is an EMBELLISHED falsehood", said the teacher.
+  \begin{sflist}
+    \item A. Enriched
+    \item B. Exaggerated
+    \item C. Adorned
+    \item D. Obliterated
+  \end{sflist}
+\end{flist}
+\trapbox{D}
+\hackbox{UNIPORT TRAP! Embellished means decorated/added to. Obliterated means destroyed or wiped bare.}
+
+\secbox{Question 33}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem CURIOUSLY, he escaped unhurt.
+  \begin{sflist}
+    \item A. Interestingly
+    \item B. Unsurprisingly
+    \item C. Annoyingly
+    \item D. Unusually
+  \end{sflist}
+\end{flist}
+\trapbox{B}
+    \hackbox{Curiously here means surprisingly. The opposite is unsurprisingly.}
+
+\secbox{Question 34}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem His comment was so PRINTABLE.
+  \begin{sflist}
+    \item A. Punishable
+    \item B. Suitable
+    \item C. Offensive
+    \item D. Unfair
+  \end{sflist}
+\end{flist}
+\trapbox{C}
+\hackbox{Printable means acceptable for publication. Offensive means inappropriate or vulgar.}
+
+\secbox{Question 35}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem I have had enough of your IMPUDENCE.
+  \begin{sflist}
+    \item A. Politeness
+    \item B. Incivility
+    \item C. Arrogance
+    \item D. Boldness
+  \end{sflist}
+\end{flist}
+\trapbox{A}
+\hackbox{Impudence means disrespect. The opposite is politeness.}
+
+\secbox{Question 36}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem Sola was APATHETIC about his work.
+  \begin{sflist}
+    \item A. Indifferent
+    \item B. Enthusiastic
+    \item C. Halfhearted
+    \item D. Bored
+  \end{sflist}
+\end{flist}
+\trapbox{B}
+\hackbox{Apathetic means showing no interest. Enthusiastic means showing eager interest.}
+
+\secbox{Question 37}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem The compulsory leave made her feel LISTLESS.
+  \begin{sflist}
+    \item A. Restful
+    \item B. Great
+    \item C. Fat
+    \item D. Energetic
+  \end{sflist}
+\end{flist}
+\trapbox{D}
+\hackbox{Listless means lacking energy. The opposite is energetic.}
+
+\secbox{Question 38}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem We were COLLECTIVELY responsible for keeping the machine in good shape.
+  \begin{sflist}
+    \item A. Jointly
+    \item B. Severally
+    \item C. Dutifully
+    \item D. Socially
+  \end{sflist}
+\end{flist}
+\trapbox{B}
+\hackbox{Collectively means together. Severally (in standard/legal English) means individually or separately.}
+
+\secbox{Question 39}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem The HANDSOME profit from her fish business made Mrs. Uba stop complaining.
+  \begin{sflist}
+    \item A. Ugly
+    \item B. Meager
+    \item C. Modest
+    \item D. Lowly
+  \end{sflist}
+\end{flist}
+\trapbox{B}
+\hackbox{Handsome here means large/abundant. The opposite is meager (very small).}
+
+\secbox{Question 40}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem It pays to be FIRM rather than \_\_\_\_\_\_\_ in a case like this.
+  \begin{sflist}
+    \item A. Flexible
+    \item B. Frank
+    \item C. Irresponsible
+    \item D. Careless
+  \end{sflist}
+\end{flist}
+\trapbox{A}
+\hackbox{Firm means unyielding. The opposite is flexible.}
+
+\secbox{Question 41}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem Usually Joseph is ARTICULATE in his speech but today he sounds \_\_\_\_\_\_\_
+  \begin{sflist}
+    \item A. Clear
+    \item B. Turgid
+    \item C. Timid
+    \item D. Incoherent
+  \end{sflist}
+\end{flist}
+\trapbox{D}
+\hackbox{Articulate means expressing ideas clearly. Incoherent means unclear and confusing.}
+
+\secbox{Question 42}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem The man's first wife is LOYAL, while the second is \_\_\_\_\_\_\_
+  \begin{sflist}
+    \item A. Unfaithful
+    \item B. Unkind
+    \item C. Selfish
+    \item D. Hostile
+  \end{sflist}
+\end{flist}
+\trapbox{C}
+\hackbox{UNIPORT TRAP! In the 2018 past questions, UNIPORT's accepted antonym for loyal in this marital context was "Selfish" (lacking self-sacrifice).}
+
+\secbox{Question 43}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem We thought Uncle Sam's health had IMPROVED but it rather \_\_\_\_\_\_\_
+  \begin{sflist}
+    \item A. Persisted
+    \item B. Deteriorated
+    \item C. Deepened
+    \item D. Decreased
+  \end{sflist}
+\end{flist}
+\trapbox{B}
+\hackbox{The opposite of improved (got better) is deteriorated (got worse).}
+
+\secbox{Question 44}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem Disgruntled people are INDIFFERENT to any plans to rid the society of evil.
+  \begin{sflist}
+    \item A. Different from
+    \item B. Different about
+    \item C. In agreement with
+    \item D. Interested in
+  \end{sflist}
+\end{flist}
+\trapbox{D}
+\hackbox{Indifferent means uncaring. The opposite is being interested in.}
+
+\secbox{Question 45}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem This card ENTITLES you to attend the film show.
+  \begin{sflist}
+    \item A. Disqualifies
+    \item B. Discourages
+    \item C. Disenchants
+    \item D. Proclaims
+  \end{sflist}
+\end{flist}
+\trapbox{A}
+\hackbox{Entitles means gives you the right. Disqualifies takes that right away.}
+
+\vspace{10pt}
+
+% SECTION D
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=5pt,
+  boxrule=0pt, left=10pt, right=10pt, top=6pt, bottom=6pt]
+{\color{white}\normalsize\bfseries SECTION D: IDIOMS \& FIGURATIVE EXPRESSIONS}
+\end{tcolorbox}
+
+*Choose the option that best interprets the idiom in italics/capitals.*
+
+\secbox{Question 46}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem Our teacher was not speaking literally when he said that the lawyer was UNDER A CLOUD.
+  \begin{sflist}
+    \item A. Under a real cloud
+    \item B. Very happy
+    \item C. Under suspicion
+    \item D. Dead
+  \end{sflist}
+\end{flist}
+\trapbox{C}
+\hackbox{To be under a cloud means to be suspected of doing something wrong.}
+
+\secbox{Question 47}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem James and Henry were AT DAGGERS DRAWN when I knew them.
+  \begin{sflist}
+    \item A. Always angry with each other
+    \item B. Always wore daggers
+    \item C. Good at drawing
+    \item D. Fighting physically
+  \end{sflist}
+\end{flist}
+\trapbox{A}
+\hackbox{At daggers drawn means to be bitterly hostile towards each other.}
+
+\secbox{Question 48}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem My book has become DOG-EARED through use.
+  \begin{sflist}
+    \item A. Designed like dog's ears
+    \item B. The corners of the pages are crumbled
+    \item C. Torn
+    \item D. Indispensable
+  \end{sflist}
+\end{flist}
+\trapbox{B}
+\hackbox{A dog-eared book has pages folded down at the corners.}
+
+\secbox{Question 49}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem Musa is a DYED-IN-THE-WOOL capitalist.
+  \begin{sflist}
+    \item A. A kind capitalist
+    \item B. A thoughtful capitalist
+    \item C. An old capitalist
+    \item D. An unbending capitalist
+  \end{sflist}
+\end{flist}
+\trapbox{D}
+\hackbox{Dyed-in-the-wool means having strong, unchangeable beliefs.}
+
+\secbox{Question 50}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem Whenever my cousin comes to realize that I am telling the truth, she will EAT HUMBLE PIE.
+  \begin{sflist}
+    \item A. Respect me
+    \item B. Hate herself
+    \item C. Apologize
+    \item D. Be ashamed
+  \end{sflist}
+\end{flist}
+\trapbox{C}
+\hackbox{To eat humble pie means to admit you are wrong and apologize.}
+
+\secbox{Question 51}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem The senior prefect had to CARRY THE CAN because he refused to identify the culprit.
+  \begin{sflist}
+    \item A. Dispose the can of refuse
+    \item B. Accept responsibility
+    \item C. Be a scapegoat
+    \item D. Bear the brunt
+  \end{sflist}
+\end{flist}
+\trapbox{B}
+\hackbox{To carry the can means to take the blame or responsibility.}
+
+\secbox{Question 52}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem It is usually hard to change the course of action when one CROSSES THE RUBICON.
+  \begin{sflist}
+    \item A. Pass a place called Rubicon
+    \item B. Cross a river
+    \item C. Cross a bridge
+    \item D. Be irrevocably committed
+  \end{sflist}
+\end{flist}
+\trapbox{D}
+\hackbox{Crossing the Rubicon means passing the point of no return.}
+
+\secbox{Question 53}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem His plans are still quite IN THE AIR.
+  \begin{sflist}
+    \item A. Airmailed
+    \item B. Air light
+    \item C. Uncertain
+    \item D. Airborne
+  \end{sflist}
+\end{flist}
+\trapbox{C}
+\hackbox{If plans are in the air, they are not yet decided or finalized.}
+
+\secbox{Question 54}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem OLD CUSTOMS DIE HARD.
+  \begin{sflist}
+    \item A. Cause hardship
+    \item B. Must be stopped
+    \item C. Never die out
+    \item D. Tend to last for a long time
+  \end{sflist}
+\end{flist}
+\trapbox{D}
+\hackbox{Habits or customs that "die hard" are very difficult to change or stop.}
+
+\secbox{Question 55}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem As the wedding day approached, the bride began to develop COLD FEET.
+  \begin{sflist}
+    \item A. Fall sick
+    \item B. Feel cold
+    \item C. Be reluctant
+    \item D. Become aggressive
+  \end{sflist}
+\end{flist}
+\trapbox{C}
+\hackbox{Cold feet means a sudden loss of courage or reluctance to do something.}
+
+\secbox{Question 56}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem The clerk refused to ANSWER FOR the mistakes made by the manager.
+  \begin{sflist}
+    \item A. Reply
+    \item B. Give an answer
+    \item C. Accept responsibly
+    \item D. Account for
+  \end{sflist}
+\end{flist}
+\trapbox{D}
+\hackbox{To answer for something means to be held responsible or account for it.}
+
+\secbox{Question 57}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem The sudden death of the king PUT PAID TO the ambition of the minister.
+  \begin{sflist}
+    \item A. Contributed
+    \item B. Rewarded
+    \item C. Benefited
+    \item D. Terminated
+  \end{sflist}
+\end{flist}
+\trapbox{D}
+\hackbox{To put paid to something means to stop it abruptly or terminate it.}
+
+\secbox{Question 58}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem At the age of 80, Muse wished he could PUT THE CLOCK BACK.
+  \begin{sflist}
+    \item A. Stop the clock
+    \item B. Put down the clock
+    \item C. Go back in time
+    \item D. Have more time
+  \end{sflist}
+\end{flist}
+\trapbox{C}
+\hackbox{Putting the clock back is a figurative expression for returning to the past.}
+
+\secbox{Question 59}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem The Director left his secret file to the Secretary IN GOOD FAITH.
+  \begin{sflist}
+    \item A. With proof
+    \item B. In anxiety
+    \item C. In anticipation
+    \item D. In trust
+  \end{sflist}
+\end{flist}
+\trapbox{D}
+\hackbox{To do something in good faith means to do it with honest intentions and trust.}
+
+\secbox{Question 60}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem The man insisted on having NO STRINGS ATTACHED to the agreement.
+  \begin{sflist}
+    \item A. Financial obligations
+    \item B. Documents
+    \item C. Conditions
+    \item D. More obligations
+  \end{sflist}
+\end{flist}
+\trapbox{C}
+\hackbox{"No strings attached" means no special conditions or hidden clauses.}
+
+\vspace{10pt}
+
+% SECTION E
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=5pt,
+  boxrule=0pt, left=10pt, right=10pt, top=6pt, bottom=6pt]
+{\color{white}\normalsize\bfseries SECTION E: GRAMMAR, CONCORD \& PREPOSITIONS}
+\end{tcolorbox}
+
+*Choose the word or phrase that best completes the sentence.*
+
+\secbox{Question 61}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem The chairman, no less than the members \_\_\_\_\_\_\_ to blame.
+  \begin{sflist}
+    \item A. is
+    \item B. are
+    \item C. were
+    \item D. ought to
+  \end{sflist}
+\end{flist}
+\trapbox{A}
+\hackbox{Ignore the phrase between the commas ("no less than the members"). The verb agrees with the singular "chairman".}
+
+\secbox{Question 62}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem Every programming language and software package \_\_\_\_\_\_\_ limitations.
+  \begin{sflist}
+    \item A. have its
+    \item B. have their
+    \item C. has its
+    \item D. has their
+  \end{sflist}
+\end{flist}
+\trapbox{C}
+\hackbox{"Every" always takes a singular verb (has) and singular pronoun (its).}
+
+\secbox{Question 63}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem A number of students \_\_\_\_\_\_\_ missed the opportunity to reregister.
+  \begin{sflist}
+    \item A. is
+    \item B. have
+    \item C. has
+    \item D. do
+  \end{sflist}
+\end{flist}
+\trapbox{B}
+\hackbox{The phrase "A number of" always takes a plural verb (have).}
+
+\secbox{Question 64}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem The Secretary-General was shocked at the number of \_\_\_\_\_\_\_
+  \begin{sflist}
+    \item A. child's soldiers
+    \item B. childish soldiers
+    \item C. children soldiers
+    \item D. child soldiers
+  \end{sflist}
+\end{flist}
+\trapbox{D}
+\hackbox{The correct compound noun is "child soldiers", just like "boy scouts".}
+
+\secbox{Question 65}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem Did the ladies enjoy \_\_\_\_\_\_\_?
+  \begin{sflist}
+    \item A. each other
+    \item B. one another
+    \item C. themselves
+    \item D. theirselves
+  \end{sflist}
+\end{flist}
+\trapbox{C}
+\hackbox{Plural reflexive pronoun is "themselves". "Theirselves" is not a word.}
+
+\secbox{Question 66}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem We will have to set up a \_\_\_\_\_\_\_ panel to investigate this matter.
+  \begin{sflist}
+    \item A. seven men
+    \item B. seven-men
+    \item C. seven men
+    \item D. seven-man
+  \end{sflist}
+\end{flist}
+\trapbox{D}
+\hackbox{Hyphenated compound adjectives must remain singular (seven-man).}
+
+\secbox{Question 67}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem Cook had \_\_\_\_\_\_\_ oil and so could not prepare the soup.
+  \begin{sflist}
+    \item A. little
+    \item B. small
+    \item C. some
+    \item D. a little
+  \end{sflist}
+\end{flist}
+\trapbox{A}
+\hackbox{Because she "could not" prepare it, the amount is virtually zero. "Little" carries this negative meaning, whereas "a little" is positive.}
+
+\secbox{Question 68}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem Our teacher is \_\_\_\_\_\_\_ to make a mistake.
+  \begin{sflist}
+    \item A. too much intelligent
+    \item B. intelligent to much
+    \item C. much too intelligent
+    \item D. to intelligent much
+  \end{sflist}
+\end{flist}
+\trapbox{C}
+\hackbox{Use "much too" before an adjective (intelligent).}
+
+\secbox{Question 69}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem The statement, "My father gave me this watch", re-written in the passive form becomes: I \_\_\_\_\_\_\_ this watch by my father.
+  \begin{sflist}
+    \item A. had been given
+    \item B. am given
+    \item C. were given
+    \item D. was given
+  \end{sflist}
+\end{flist}
+\trapbox{D}
+\hackbox{The original sentence is in the simple past tense ("gave"). The passive must also be simple past ("was given").}
+
+\secbox{Question 70}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem He has stopped drinking, \_\_\_\_\_\_\_?
+  \begin{sflist}
+    \item A. does he?
+    \item B. has he?
+    \item C. hadn't he?
+    \item D. hasn't he?
+  \end{sflist}
+\end{flist}
+\trapbox{D}
+\hackbox{Positive statement ("has") takes a negative tag with the same auxiliary ("hasn't").}
+
+\secbox{Question 71}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem Lima doesn't like working in the dark, \_\_\_\_\_\_\_?
+  \begin{sflist}
+    \item A. did she
+    \item B. has she
+    \item C. will she
+    \item D. does she
+  \end{sflist}
+\end{flist}
+\trapbox{D}
+\hackbox{Negative statement ("doesn't") takes a positive tag ("does").}
+
+\secbox{Question 72}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem You can't travel on your own, \_\_\_\_\_\_\_?
+  \begin{sflist}
+    \item A. isn't it
+    \item B. can you
+    \item C. won't you
+    \item D. shan't you
+  \end{sflist}
+\end{flist}
+\trapbox{B}
+\hackbox{Negative statement ("can't") takes a positive tag ("can you").}
+
+\secbox{Question 73}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem Several \_\_\_\_\_\_\_ were passed at the meeting.
+  \begin{sflist}
+    \item A. memorandum
+    \item B. memorandums
+    \item C. memoranda
+    \item D. memorandas
+  \end{sflist}
+\end{flist}
+\trapbox{C}
+\hackbox{The plural of memorandum is memoranda.}
+
+\secbox{Question 74}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem The man is refurbishing the flat with a view to \_\_\_\_\_\_\_ it.
+  \begin{sflist}
+    \item A. sell
+    \item B. selling
+    \item C. have sold
+    \item D. be selling
+  \end{sflist}
+\end{flist}
+\trapbox{B}
+\hackbox{The phrase "with a view to" must be followed by a gerund (verb + ing).}
+
+\secbox{Question 75}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem Some motor bikes shuttle \_\_\_\_\_\_\_ Aroma and Unizik.
+  \begin{sflist}
+    \item A. along
+    \item B. to
+    \item C. between
+    \item D. from
+  \end{sflist}
+\end{flist}
+\trapbox{C}
+\hackbox{You shuttle "between" two locations.}
+
+\secbox{Question 76}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem I advise you to refuse the \_\_\_\_\_\_\_
+  \begin{sflist}
+    \item A. advice
+    \item B. advise
+    \item C. advices
+    \item D. advicing
+  \end{sflist}
+\end{flist}
+\trapbox{A}
+\hackbox{"Advise" is the verb. "Advice" is the noun.}
+
+\secbox{Question 77}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem The train \_\_\_\_\_\_\_ before I arrived.
+  \begin{sflist}
+    \item A. was leaving
+    \item B. has left
+    \item C. had left
+    \item D. would leave
+  \end{sflist}
+\end{flist}
+\trapbox{C}
+\hackbox{Past perfect tense. The train leaving happened *before* another past action (arrived).}
+
+\secbox{Question 78}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem I am writing to you for \_\_\_\_\_\_\_ reasons.
+  \begin{sflist}
+    \item A. concerned
+    \item B. several
+    \item C. plenty
+    \item D. a myriad of
+  \end{sflist}
+\end{flist}
+\trapbox{D}
+\hackbox{Standard English collocation is "a myriad of" or just "myriad".}
+
+\secbox{Question 79}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem As we sat \_\_\_\_\_\_\_ the silence, my eyes \_\_\_\_\_\_\_ the room.
+  \begin{sflist}
+    \item A. under / looked
+    \item B. over / surrounded
+    \item C. in / roamed
+    \item D. along / observed
+  \end{sflist}
+\end{flist}
+\trapbox{C}
+\hackbox{You sit "in" silence, and eyes "roam" a room.}
+
+\secbox{Question 80}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem Oduma had \_\_\_\_\_\_\_ enough money to pay the fines so he went to jail for distributing libelous \_\_\_\_\_\_\_
+  \begin{sflist}
+    \item A. no / brochures
+    \item B. not / circulars
+    \item C. no / publications
+    \item D. not / pamphlets
+  \end{sflist}
+\end{flist}
+\trapbox{D}
+\hackbox{Grammatically, you have "not enough" money. Libelous materials are commonly called "pamphlets".}
+
+\secbox{Question 81}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem The litigants finally opted \_\_\_\_\_\_\_ an out of court settlement.
+  \begin{sflist}
+    \item A. by
+    \item B. in
+    \item C. to
+    \item D. for
+  \end{sflist}
+\end{flist}
+\trapbox{D}
+\hackbox{You opt "for" something.}
+
+\secbox{Question 82}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem When two or more independent clauses are joined together by a coordinating conjunction, the sentence is a:
+  \begin{sflist}
+    \item A. Simple sentence
+    \item B. Compound sentence
+    \item C. Complex sentence
+    \item D. Compound-complex
+  \end{sflist}
+\end{flist}
+\trapbox{B}
+\hackbox{Definition of a compound sentence.}
+
+\secbox{Question 83}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem He listed HIMSELF in the directory. The capitalized word is a:
+  \begin{sflist}
+    \item A. Relative pronoun
+    \item B. Personal pronoun
+    \item C. Reciprocal pronoun
+    \item D. Reflexive pronoun
+  \end{sflist}
+\end{flist}
+\trapbox{D}
+\hackbox{Pronouns ending in -self or -selves are reflexive.}
+
+\secbox{Question 84}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem My father, who is standing by the wall, is a VERY good dancer. The capitalized word is an:
+  \begin{sflist}
+    \item A. Adverb
+    \item B. Conjunction
+    \item C. Adjective
+    \item D. Pronoun
+  \end{sflist}
+\end{flist}
+\trapbox{A}
+\hackbox{"Very" modifies the adjective "good", making it an adverb.}
+
+\secbox{Question 85}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem "The girl AT THE GATE saw me". The capitalized phrase is an:
+  \begin{sflist}
+    \item A. Adverbial phrase
+    \item B. Adjectival phrase
+    \item C. Verbial phrase
+    \item D. Noun phrase
+  \end{sflist}
+\end{flist}
+\trapbox{B}
+\hackbox{It describes the noun "girl", so it functions as an adjective.}
+
+\vspace{10pt}
+
+% SECTION F
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=5pt,
+  boxrule=0pt, left=10pt, right=10pt, top=6pt, bottom=6pt]
+{\color{white}\normalsize\bfseries SECTION F: ORAL ENGLISH \& EMPHATIC STRESS}
+\end{tcolorbox}
+
+*For 86-90, choose the option that has a DIFFERENT vowel or consonant sound.*
+
+\secbox{Question 86}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem Identify the word with a different vowel sound:
+  \begin{sflist}
+    \item A. Key
+    \item B. Win
+    \item C. Even
+    \item D. People
+  \end{sflist}
+\end{flist}
+\trapbox{B}
+\hackbox{Key, Even, and People have the long \ipa{/i:/} sound. Win has the short \ipa{/ɪ/} sound.}
+
+\secbox{Question 87}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem Identify the word with a different vowel sound:
+  \begin{sflist}
+    \item A. Cost
+    \item B. Won't
+    \item C. Hope
+    \item D. Coast
+  \end{sflist}
+\end{flist}
+\trapbox{A}
+\hackbox{Won't, Hope, and Coast have the long \ipa{/əʊ/} sound (oh). Cost has the short \ipa{/ɒ/} sound (aw).}
+
+\secbox{Question 88}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem Identify the word with a different consonant sound:
+  \begin{sflist}
+    \item A. Wife
+    \item B. Of
+    \item C. Off
+    \item D. Laugh
+  \end{sflist}
+\end{flist}
+\trapbox{B}
+\hackbox{Wife, Off, and Laugh are pronounced with the \ipa{/f/} sound. "Of" is pronounced with the \ipa{/v/} sound.}
+
+\secbox{Question 89}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem Identify the word with a different consonant sound:
+  \begin{sflist}
+    \item A. Chemistry
+    \item B. Chorus
+    \item C. Machine
+    \item D. Character
+  \end{sflist}
+\end{flist}
+\trapbox{C}
+\hackbox{Chemistry, Chorus, and Character have the \ipa{/k/} sound. Machine has the \ipa{/ʃ/} (sh) sound.}
+
+\secbox{Question 90}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem Identify the word containing a silent letter:
+  \begin{sflist}
+    \item A. Plumber
+    \item B. Number
+    \item C. Timber
+    \item D. Chamber
+  \end{sflist}
+\end{flist}
+\trapbox{A}
+\hackbox{The 'b' in plumber is silent (pronounced plum-er). It is pronounced in the others.}
+
+*For 91-95, choose the word that rhymes with the given word.*
+
+\secbox{Question 91}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem Tough
+  \begin{sflist}
+    \item A. Bough
+    \item B. Dough
+    \item C. Through
+    \item D. Cough
+  \end{sflist}
+\end{flist}
+\trapbox{A}
+\hackbox{Tough (tuff) rhymes with Bough (buff).}
+
+\secbox{Question 92}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem Wait
+  \begin{sflist}
+    \item A. Weight
+    \item B. Height
+    \item C. Flight
+    \item D. Sight
+  \end{sflist}
+\end{flist}
+\trapbox{A}
+\hackbox{Wait and Weight are homophones (sound exactly the same).}
+
+*For 93-95, choose the word with the correct stress pattern. (Stressed syllables are in CAPS).*
+
+\secbox{Question 93}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem Identify the correct stress for the noun "Record" (as in playing music).
+  \begin{sflist}
+    \item A. RE-cord
+    \item B. re-CORD
+  \end{sflist}
+\end{flist}
+\trapbox{A}
+\hackbox{Nouns usually have the stress on the first syllable.}
+
+\secbox{Question 94}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem Identify the correct stress for "Education".
+  \begin{sflist}
+    \item A. e-du-CA-tion
+    \item B. E-du-ca-tion
+    \item C. e-DU-ca-tion
+  \end{sflist}
+\end{flist}
+\trapbox{A}
+\hackbox{Words ending in -TION are stressed on the syllable immediately before the suffix.}
+
+\secbox{Question 95}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem Identify the correct stress for "Biology".
+  \begin{sflist}
+    \item A. bi-o-LO-gy
+    \item B. bi-O-lo-gy
+    \item C. BI-o-lo-gy
+  \end{sflist}
+\end{flist}
+\trapbox{B}
+\hackbox{Words ending in -GY are stressed on the third syllable from the end (Ante-penultimate).}
+
+*For 96-100, choose the question that best prompts the given statement.*
+
+\secbox{Question 96}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem Oladipo is the MANAGER of the country's best team.
+  \begin{sflist}
+    \item A. Is Oladipo the coach of the country's best team?
+    \item B. Is Oladipo the manager of the country's best player?
+    \item C. Is Oladipo a manager of the country's worst team?
+    \item D. Was Oladipo the manager of the country's team?
+  \end{sflist}
+\end{flist}
+\trapbox{A}
+\hackbox{The question must contradict ONLY the capitalized word (Manager vs Coach).}
+
+\secbox{Question 97}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem IRELAND is much better.
+  \begin{sflist}
+    \item A. Is Wales much better?
+    \item B. Is Ireland much worse?
+    \item C. Is Ireland slightly better?
+    \item D. Was Ireland much better?
+  \end{sflist}
+\end{flist}
+\trapbox{A}
+\hackbox{The question contradicts the capitalized word "Ireland" by asking about "Wales".}
+
+\secbox{Question 98}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem We ATTENDED the seminar together.
+  \begin{sflist}
+    \item A. Did we miss the seminar together?
+    \item B. Did they attend the seminar together?
+    \item C. Did we attend the party together?
+    \item D. Did we attend the seminar separately?
+  \end{sflist}
+\end{flist}
+\trapbox{A}
+\hackbox{The question contradicts "ATTENDED" with "miss".}
+
+\secbox{Question 99}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem HE wasn't interested in my excuses.
+  \begin{sflist}
+    \item A. Was she interested in my excuses?
+    \item B. Was he interested in your excuses?
+    \item C. Was he interested in my facts?
+    \item D. Is he interested in my excuses?
+  \end{sflist}
+\end{flist}
+\trapbox{A}
+\hackbox{The question contradicts "HE" with "she".}
+
+\secbox{Question 100}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem The boy WHO stole the mango was given out by an eye witness.
+  \begin{sflist}
+    \item A. Was the boy that stole the mango given out?
+    \item B. Was the girl who stole the mango given out?
+    \item C. Was the boy who bought the mango given out?
+    \item D. Was the boy who stole the apple given out?
+  \end{sflist}
+\end{flist}
+\trapbox{A}
+\hackbox{The question contradicts "WHO" with "that". All other details must remain exactly the same.}
+
+\vspace{15pt}
+
+% CLOSING BOX
+\begin{tcolorbox}[enhanced, colback=hackbg, colframe=hackborder,
+  boxrule=1.5pt, arc=6pt, left=14pt, right=14pt, top=10pt, bottom=10pt, breakable]
+{\color{hackborder}\large\bfseries TUTOR'S CLOSING NOTE}
+\vspace{6pt}
+If you can score above an 85 on this mock test without looking at the explanations, you are absolutely ready to conquer the Use of English section of the 2026 UNIPORT Post-UTME. Review your mistakes, read the cheat sheets one more time, and go make us proud!
+\end{tcolorbox}
+
+\end{document}
