@@ -1,0 +1,283 @@
+%! TEX program = xelatex
+\documentclass[11pt,a4paper]{article}
+
+\usepackage{fontspec}
+\setmainfont{Poppins}[
+  UprightFont    = *-Regular,
+  BoldFont       = *-Bold,
+  ItalicFont     = *-Italic,
+  BoldItalicFont = *-BoldItalic,
+  Path           = ./fonts/,
+  Extension      = .ttf
+]
+\usepackage{unicode-math}
+\usepackage[a4paper, top=2cm, bottom=2cm, left=1.8cm, right=1.8cm, columnsep=1.2cm]{geometry}
+\usepackage{multicol}
+\usepackage[dvipsnames,svgnames,table]{xcolor}
+
+\definecolor{jambblue}{HTML}{1A237E}
+\definecolor{accentgreen}{HTML}{00695C}
+\definecolor{accentorange}{HTML}{E65100}
+\definecolor{accentpurple}{HTML}{4A148C}
+\definecolor{accentred}{HTML}{B71C1C}
+\definecolor{sectionbg1}{HTML}{E8EAF6}
+\definecolor{sectionbg2}{HTML}{E0F2F1}
+\definecolor{sectionbg3}{HTML}{FFF3E0}
+\definecolor{sectionbg4}{HTML}{F3E5F5}
+\definecolor{sectionbg5}{HTML}{FCE4EC}
+\definecolor{hackbg}{HTML}{F1F8E9}
+\definecolor{hackborder}{HTML}{558B2F}
+\definecolor{trapbg}{HTML}{FFF3E0}
+\definecolor{trapborder}{HTML}{E65100}
+
+\usepackage{tcolorbox}
+\tcbuselibrary{skins, breakable, most}
+\usepackage{tikz}
+\usepackage{amsmath}
+\usepackage{enumitem}
+\usepackage{parskip}
+\usepackage{microtype}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+
+\newcounter{seccnt}
+\newcommand{\secbox}[3]{%
+  \stepcounter{seccnt}
+  \vspace{6pt}
+  \begin{tcolorbox}[
+    enhanced, colback=#3, colframe=#2, boxrule=0pt, leftrule=5pt,
+    arc=4pt, left=8pt, right=6pt, top=5pt, bottom=5pt, breakable
+  ]
+  {\color{#2}\small\bfseries #1}
+  \end{tcolorbox}%
+  \vspace{2pt}
+}
+
+\newenvironment{flist}{%
+  \begin{itemize}[leftmargin=14pt, itemsep=5pt, topsep=4pt, parsep=0pt,
+    label={\color{jambblue}$\blacktriangleright$}]
+}{\end{itemize}\vspace{4pt}}
+
+\newenvironment{sflist}{%
+  \begin{itemize}[leftmargin=16pt, itemsep=3pt, topsep=3pt, parsep=0pt,
+    label={\color{gray!70}$\bullet$}]
+}{\end{itemize}}
+
+\newcommand{\fitem}{\item}
+
+\newcommand{\hackbox}[1]{%
+  \vspace{4pt}
+  \begin{tcolorbox}[enhanced, colback=hackbg, colframe=hackborder,
+    boxrule=1pt, arc=3pt, left=8pt, right=6pt, top=4pt, bottom=4pt, breakable]
+  {\color{hackborder}\small\bfseries HACK:} \small #1
+  \end{tcolorbox}
+  \vspace{2pt}
+}
+
+\newcommand{\trapbox}[1]{%
+  \vspace{4pt}
+  \begin{tcolorbox}[enhanced, colback=trapbg, colframe=trapborder,
+    boxrule=1pt, arc=3pt, left=8pt, right=6pt, top=4pt, bottom=4pt, breakable]
+  {\color{trapborder}\small\bfseries TRAP:} \small #1
+  \end{tcolorbox}
+  \vspace{2pt}
+}
+
+\begin{document}
+\pagestyle{empty}
+
+% TITLE BANNER
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=8pt,
+  boxrule=0pt, left=14pt, right=14pt, top=12pt, bottom=12pt]
+\begin{center}
+  {\color{white}\LARGE\bfseries UNIPORT Health Science Chemistry Cheat Sheet}\\[5pt]
+  {\color{white!75!jambblue}\normalsize Detailed concepts, formulas, and recurring traps for the Post-UTME Scholar}
+\end{center}
+\end{tcolorbox}
+
+\vspace{10pt}
+
+\begin{tcolorbox}[enhanced, colback=hackbg, colframe=hackborder,
+  boxrule=1pt, arc=3pt, left=14pt, right=14pt, top=10pt, bottom=10pt]
+Welcome, future UNIPORT Health Science Scholar! As your dedicated UNIPORT Post-UTME mentor, I have carefully analyzed years of UNIPORT’s past questions specifically for Health Sciences, Medicine, and Sciences.
+
+UNIPORT loves to repeat concepts, twist familiar questions, and test your speed. To give you the ultimate edge, I have crafted this \textbf{Very, Very Detailed Chemistry Cheat Sheet}. It contains the exact formulas, concepts, and recurring traps UNIPORT examiners love to set.
+
+Grab a notebook, and let's dive in!
+\end{tcolorbox}
+
+\vspace{10pt}
+
+\begin{multicols}{2}
+
+%% ========================================================
+%% SECTION 1: PHYSICAL CHEMISTRY
+%% ========================================================
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=5pt,
+  boxrule=0pt, left=10pt, right=10pt, top=6pt, bottom=6pt]
+{\color{white}\normalsize\bfseries SECTION 1: PHYSICAL CHEMISTRY}
+\end{tcolorbox}
+
+\secbox{1.1 Gas Laws \& Stoichiometry}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem \textbf{General Gas Law:}
+    \[ \frac{P_1V_1}{T_1} = \frac{P_2V_2}{T_2} \]
+  \fitem \textbf{Ideal Gas Equation:}
+    \[ PV = nRT \]
+    \begin{sflist}
+      \item \textit{UNIPORT Fact:} The universal gas constant ($R$) for an ideal gas is \textbf{8.314 J K$^{-1}$ mol$^{-1}$}.
+    \end{sflist}
+  \fitem \textbf{Gay-Lussac’s Law of Combining Volumes:} Look out for questions asking about residual gases after sparking (e.g., $2H_2 + O_2 \rightarrow 2H_2O$). Only gases have volume; liquid water has zero volume in these calculations.
+    \begin{sflist}
+      \item \textit{Example:} If $8cm^3$ of $H_2$ reacts with $20cm^3$ of $O_2$, $8cm^3$ of $H_2$ requires exactly $4cm^3$ of $O_2$. Excess $O_2$ remaining = $20 - 4 = 16cm^3$.
+    \end{sflist}
+\end{flist}
+\hackbox{ALWAYS convert temperature to Kelvin ($K = ^\circ C + 273$) before calculating. Do not fall for the Celsius trap!}
+
+\secbox{1.2 Solutions, Concentration \& Molarity}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem \textbf{Molarity (M):} Moles of solute / Volume of solution ($dm^3$).
+  \fitem \textbf{Neutralization Formula:}
+    \[ \frac{C_A V_A}{C_B V_B} = \frac{n_A}{n_B} \]
+  \fitem \textbf{Percentage by Weight to Molarity Trap:} If UNIPORT gives you a percentage by weight (e.g., 20\% by weight of $H_2SO_4$, Molecular Weight = 98), you will need the density to find exact molarity.
+    \begin{sflist}
+      \item If density is roughly 1 (aqueous), $Molarity \approx \dfrac{\% \times 10 \times \text{density}}{\text{Molar Mass}}$.
+      \item \textit{Look closely at question 31 from the 2025/2026 paper for this concept!}
+    \end{sflist}
+\end{flist}
+
+\secbox{1.3 Thermodynamics}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem \textbf{Enthalpy ($\Delta H$):} Exothermic reactions have a \textbf{negative} $\Delta H$ (heat is released). Endothermic reactions have a \textbf{positive} $\Delta H$ (heat is absorbed).
+  \fitem \textbf{Gibbs Free Energy ($\Delta G$):}
+    \begin{sflist}
+      \item If $\Delta G = 0$, the reaction is at \textbf{equilibrium}.
+      \item If $\Delta G$ is negative, the reaction is spontaneous.
+    \end{sflist}
+  \fitem \textbf{Entropy ($\Delta S$):} Degree of disorder. Gases have the highest entropy (e.g., $HI$ gas has a higher entropy than solid/liquid halides).
+\end{flist}
+
+\secbox{1.4 Electrolysis \& Faraday’s Laws}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem \textbf{Formula:}
+    \[ m = \frac{I \times t \times M}{n \times F} \quad \text{or} \quad Q = It \]
+    \begin{sflist}
+      \item $m$ = mass deposited, $I$ = current (Amperes), $t$ = time (\textbf{must be in seconds!}), $n$ = charge on ion, $F$ = Faraday's constant ($96,500 \, C$).
+    \end{sflist}
+\end{flist}
+\trapbox{Remember to convert minutes or hours to seconds! Do not fall for the time trap.}
+
+%% ========================================================
+%% SECTION 2: ORGANIC CHEMISTRY
+%% ========================================================
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=5pt,
+  boxrule=0pt, left=10pt, right=10pt, top=6pt, bottom=6pt]
+{\color{white}\normalsize\bfseries SECTION 2: ORGANIC CHEMISTRY}
+\end{tcolorbox}
+
+\secbox{2.1 Hydrocarbons \& Identification Tests}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem \textbf{Alkanes:} Undergo \textbf{substitution} reactions (e.g., Ethane + Chlorine gas $\rightarrow$ 1,2-dichloroethane).
+  \fitem \textbf{Alkenes (Double bond):} Decolorize acidified Potassium Tetraoxomanganate(VII) ($KMnO_4$) and bromine water.
+  \fitem \textbf{Alkynes (Triple bond):} Complete hydrogenation of ethyne yields \textbf{ethane}.
+\end{flist}
+\trapbox{An organic compound decolorizes $KMnO_4$ but \textbf{fails to react} with ammoniacal Silver Nitrate ($AgNO_3$). What is it? \textbf{Answer: An Alkene.} (Only terminal alkynes react with ammoniacal $AgNO_3$ to form precipitates).}
+
+\secbox{2.2 Important Functional Groups \& Reactions}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem \textbf{Carbonyl Compounds (Aldehydes \& Ketones):} Their characteristic reaction is \textbf{Addition}.
+  \fitem \textbf{Esterification:} Ethanoic acid + Ethanol + Acid Catalyst $\rightarrow$ \textbf{Ethyl ethanoate} (an ester) + Water.
+  \fitem \textbf{Saponification (Soap Making):} Boiling fats/oils with $NaOH$.
+    \begin{sflist}
+      \item \textit{UNIPORT Favorite:} What is the role of Sodium Chloride ($NaCl$) in soap preparation? \textbf{Answer: It separates the soap from the glycerol} (a process called salting out).
+    \end{sflist}
+\end{flist}
+
+\secbox{2.3 Industrial Organic Chemistry}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem \textbf{Vulcanization of Rubber:} Heating rubber with Sulfur.
+    \begin{sflist}
+      \item \textit{Function of Sulfur:} It forms cross-links (chains) which \textbf{bind the rubber molecules together}, making it harder and more durable.
+    \end{sflist}
+  \fitem \textbf{Resonance:} Which common compound exhibits resonance? \textbf{Answer: Benzene ($C_6H_6$).}
+  \fitem \textbf{Isomerism:} The simplest alkane to exhibit structural isomerism is Butane ($C_4H_{10}$).
+\end{flist}
+
+%% ========================================================
+%% SECTION 3: INORGANIC CHEMISTRY
+%% ========================================================
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=5pt,
+  boxrule=0pt, left=10pt, right=10pt, top=6pt, bottom=6pt]
+{\color{white}\normalsize\bfseries SECTION 3: INORGANIC CHEMISTRY}
+\end{tcolorbox}
+
+\secbox{3.1 Gases \& Drying Agents}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem \textbf{Ammonia ($NH_3$):} Because it is a basic gas, you \textbf{CANNOT} dry it with Conc. $H_2SO_4$ or $CaCl_2$. The correct drying agent for Ammonia is \textbf{Calcium Oxide ($CaO$ / Quicklime)}.
+  \fitem \textbf{Pollutant Gases:} The most dangerous pollutant gas that binds to human hemoglobin is \textbf{Carbon (II) oxide ($CO$)}.
+\end{flist}
+
+\secbox{3.2 Acid, Base, and Salt Properties}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem \textbf{Hygroscopic / Deliquescent:} Compounds that absorb moisture from the atmosphere. Examples heavily tested: $H_2SO_4$, $NaOH$, and $MgCl_2$.
+  \fitem \textbf{Active component of Baking Powder:} Sodium hydrogen trioxocarbonate (IV) $\rightarrow$ \textbf{$NaHCO_3$}.
+  \fitem \textbf{Heating Marble ($CaCO_3$):} Heating marble yields a white solid ($CaO$). When water is added to $CaO$, it reacts vigorously to give an \textbf{alkaline solution} ($Ca(OH)_2$ or slaked lime).
+\end{flist}
+
+\secbox{3.3 Metals \& Extraction}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem \textbf{Blast Furnace:} Limestone ($CaCO_3$) is added to the blast furnace to \textbf{remove impurities} (it decomposes to $CaO$ which reacts with silica to form slag).
+  \fitem \textbf{Flame Tests (Memorize these!):}
+    \begin{sflist}
+      \item \textbf{Copper ($Cu$) = Blue-green} (\textit{Appeared in the 2025 CBT!})
+      \item Sodium ($Na$) = Yellow/Orange
+      \item Potassium ($K$) = Lilac
+      \item Calcium ($Ca$) = Brick red
+    \end{sflist}
+  \fitem \textbf{Pickling:} $H_2SO_4$ is used to remove rust from the surface of iron before electroplating. This is fundamentally a \textbf{neutralization/redox} process.
+\end{flist}
+
+%% ========================================================
+%% SECTION 4: NUCLEAR CHEMISTRY
+%% ========================================================
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=5pt,
+  boxrule=0pt, left=10pt, right=10pt, top=6pt, bottom=6pt]
+{\color{white}\normalsize\bfseries SECTION 4: NUCLEAR CHEMISTRY \& ATOMIC STRUCTURE}
+\end{tcolorbox}
+
+\secbox{4.1 Radiation \& Atomic Structure}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem \textbf{Alpha Particle ($\alpha$):} A helium nucleus. Written as \textbf{$^4_2He$}.
+  \fitem \textbf{Nuclear Fission Moderators:} Used to slow down fast-moving neutrons so the chain reaction can be controlled.
+    \begin{sflist}
+      \item \textit{UNIPORT Answer:} \textbf{Heavy water ($D_2O$)} or Graphite.
+    \end{sflist}
+  \fitem \textbf{Half-Life Calculations:}
+    \[ N_t = N_0 \left(\frac{1}{2}\right)^n \]
+    \begin{sflist}
+      \item \textit{Formula method:} $n$ = number of half-lives.
+      \item \textit{UNIPORT Example:} The half-life of an element is 9 days. What fraction remains after 36 days?
+      \item Step 1: How many half-lives? $36 / 9 = 4$ half-lives.
+      \item Step 2: Fraction remaining = $(\frac{1}{2})^4 = \mathbf{1/16}$.
+    \end{sflist}
+\end{flist}
+
+\end{multicols}
+
+\vspace{10pt}
+% CLOSING BOX
+\begin{tcolorbox}[enhanced, colback=hackbg, colframe=hackborder,
+  boxrule=1.5pt, arc=6pt, left=14pt, right=14pt, top=10pt, bottom=10pt]
+{\color{hackborder}\large\bfseries MENTOR'S PRO-TIPS FOR UNIPORT POST-UTME CBT}
+\vspace{6pt}
+\begin{enumerate}[leftmargin=20pt, itemsep=6pt, topsep=2pt]
+  \item \textbf{Time Management:} You have very limited time per question (often less than a minute). If a stoichiometry calculation looks too long, pick your best logical guess, flag it, and move to the theory questions.
+  \item \textbf{Watch the Units:} UNIPORT examiners love to mix $cm^3$ and $dm^3$. Remember that $1000cm^3 = 1dm^3$. Always harmonize your units before plugging them into formulas.
+  \item \textbf{Read the "EXCEPT" and "NOT" Questions Carefully:} E.g., "Which of the following is NOT a correct product..." Your brain will naturally jump to the first correct statement it reads. Force yourself to read all 4 options.
+  \item \textbf{Biology/Chemistry Overlap:} As a Health Science candidate, questions on Enzymes, Proteins, and Carbohydrates can appear in \textit{both} the Chemistry and Biology sections. Remember: Enzymes are highly specific, sensitive to pH and temperature, and are mostly proteins!
+\end{enumerate}
+\vspace{4pt}
+\hfill{\normalsize\color{accentgreen}\textbf{Breathe deep, memorize these core concepts, and trust your preparation. You are going to crush this exam. Good luck!}}
+\end{tcolorbox}
+
+\end{document}
