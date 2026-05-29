@@ -1,0 +1,789 @@
+%! TEX program = xelatex
+\documentclass[11pt,a4paper]{article}
+
+\usepackage{fontspec}
+\setmainfont{Poppins}[
+  UprightFont    = *-Regular,
+  BoldFont       = *-Bold,
+  ItalicFont     = *-Italic,
+  BoldItalicFont = *-BoldItalic,
+  Path           = ./fonts/,
+  Extension      = .ttf
+]
+\usepackage[a4paper, top=2cm, bottom=2cm, left=1.8cm, right=1.8cm, columnsep=1.2cm]{geometry}
+\usepackage{multicol}
+\usepackage[dvipsnames,svgnames,table]{xcolor}
+\usepackage[version=4]{mhchem}
+
+\definecolor{jambblue}{HTML}{1A237E}
+\definecolor{accentgreen}{HTML}{00695C}
+\definecolor{accentorange}{HTML}{E65100}
+\definecolor{accentpurple}{HTML}{4A148C}
+\definecolor{accentred}{HTML}{B71C1C}
+\definecolor{sectionbg1}{HTML}{E8EAF6}
+\definecolor{sectionbg2}{HTML}{E0F2F1}
+\definecolor{sectionbg3}{HTML}{FFF3E0}
+\definecolor{sectionbg4}{HTML}{F3E5F5}
+\definecolor{sectionbg5}{HTML}{FCE4EC}
+\definecolor{hackbg}{HTML}{F1F8E9}
+\definecolor{hackborder}{HTML}{558B2F}
+\definecolor{trapbg}{HTML}{FFF3E0}
+\definecolor{trapborder}{HTML}{E65100}
+\definecolor{answerbg}{HTML}{E8F5E9}
+\definecolor{answerborder}{HTML}{2E7D32}
+
+\usepackage{tcolorbox}
+\tcbuselibrary{skins, breakable, most}
+\usepackage{tikz}
+\usepackage{amsmath, amssymb}
+\usepackage{enumitem}
+\usepackage{parskip}
+\usepackage{microtype}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+
+% Answer inline box
+\newcommand{\ans}[2]{%
+  \vspace{3pt}
+  \begin{tcolorbox}[enhanced, colback=answerbg, colframe=answerborder,
+    boxrule=0.8pt, arc=3pt, left=7pt, right=6pt, top=3pt, bottom=3pt, breakable]
+  {\color{answerborder}\small\bfseries Answer: #1}\\[-1pt]
+  {\color{black!75}\small\itshape #2}
+  \end{tcolorbox}
+  \vspace{4pt}
+}
+
+% Question environment
+\newenvironment{qblock}{%
+  \vspace{4pt}
+  \small
+}{\vspace{2pt}}
+
+% Section banner (topic divider)
+\newcommand{\topicbanner}[1]{%
+  \vspace{8pt}
+  \begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=5pt,
+    boxrule=0pt, left=10pt, right=10pt, top=5pt, bottom=5pt]
+  {\color{white}\small\bfseries #1}
+  \end{tcolorbox}
+  \vspace{4pt}
+}
+
+% Hack box
+\newcommand{\hackbox}[1]{%
+  \vspace{4pt}
+  \begin{tcolorbox}[enhanced, colback=hackbg, colframe=hackborder,
+    boxrule=1pt, arc=3pt, left=8pt, right=6pt, top=4pt, bottom=4pt, breakable]
+  {\color{hackborder}\small\bfseries MENTOR HACK:} \small #1
+  \end{tcolorbox}
+  \vspace{2pt}
+}
+
+% Trap box
+\newcommand{\trapbox}[1]{%
+  \vspace{4pt}
+  \begin{tcolorbox}[enhanced, colback=trapbg, colframe=trapborder,
+    boxrule=1pt, arc=3pt, left=8pt, right=6pt, top=4pt, bottom=4pt, breakable]
+  {\color{trapborder}\small\bfseries EXAM TRAP:} \small #1
+  \end{tcolorbox}
+  \vspace{2pt}
+}
+
+\begin{document}
+\pagestyle{empty}
+
+% TITLE BANNER
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=8pt,
+  boxrule=0pt, left=14pt, right=14pt, top=12pt, bottom=12pt]
+\begin{center}
+  {\color{white}\LARGE\bfseries ULTIMATE PREDICTED 2026 CHEMISTRY PRACTICE TEST}\\[5pt]
+  {\color{white!80!jambblue}\normalsize Tailored for Health Science, Medicine, and Pure Science Candidates}
+\end{center}
+\end{tcolorbox}
+
+\vspace{5pt}
+\begin{tcolorbox}[enhanced, colback=sectionbg1, colframe=jambblue, boxrule=1pt, arc=4pt]
+\small As your UNIPORT Post-UTME mentor, I have designed this practice test specifically tailored for Health Science, Medicine, and Pure Science candidates. These 105 questions are heavily based on UNIPORT's past testing patterns, recurring traps, and the core syllabus areas (Physical, Inorganic, and Organic Chemistry). Grab a timer, test yourself, and read every single explanation---even if you get the answer right!
+\end{tcolorbox}
+
+\vspace{8pt}
+\begin{multicols}{2}
+
+\topicbanner{SECTION 1: ATOMIC STRUCTURE \& PERIODICITY}
+
+\begin{qblock}
+\textbf{1. Which of the following subatomic particles has the smallest mass?}\\
+A) Proton \quad B) Neutron \quad C) Electron \quad D) Alpha particle
+\end{qblock}
+\ans{C}{Electrons are the lightest subatomic particles. Protons and neutrons are about 1,836 times heavier than an electron.}
+
+\begin{qblock}
+\textbf{2. The maximum number of electrons that can be accommodated in the d-orbital is:}\\
+A) 2 \quad B) 6 \quad C) 10 \quad D) 14
+\end{qblock}
+\ans{C}{The s-orbital holds 2, p-orbital holds 6, d-orbital holds 10, and f-orbital holds 14 electrons.}
+
+\begin{qblock}
+\textbf{3. Which of the following denotes an alpha particle?}\\
+A) \ce{^1_0n} \quad B) \ce{^4_2He} \quad C) \ce{^0_{-1}e} \quad D) \ce{^1_1H}
+\end{qblock}
+\ans{B}{An alpha particle is a helium nucleus, consisting of 2 protons and 2 neutrons.}
+
+\begin{qblock}
+\textbf{4. The shape of an s-orbital is:}\\
+A) Dumb-bell \quad B) Spherical \quad C) Double dumb-bell \quad D) Circular
+\end{qblock}
+\ans{B}{The s-orbital is spherical, while the p-orbital is dumb-bell shaped.}
+
+\begin{qblock}
+\textbf{5. Isotopes of an element differ in their:}\\
+A) Number of protons \quad B) Atomic number \quad C) Number of electrons \quad D) Mass number
+\end{qblock}
+\ans{D}{Isotopes have the same number of protons (atomic number) but different numbers of neutrons, leading to different mass numbers.}
+
+\begin{qblock}
+\textbf{6. Which of the following has the highest ionization energy?}\\
+A) Alkali metals \quad B) Alkaline earth metals \quad C) Halogens \quad D) Noble gases
+\end{qblock}
+\ans{D}{Noble gases have a stable, full valence electron shell (octet), making it extremely difficult (requiring high energy) to remove an electron.}
+
+\begin{qblock}
+\textbf{7. The experiment that led to the determination of the charge on an electron is:}\\
+A) Rutherford’s gold foil \quad B) Millikan’s oil-drop \quad C) Thomson’s cathode ray \quad D) Bohr’s emission spectra
+\end{qblock}
+\ans{B}{R.A. Millikan determined the charge of an electron using the oil-drop experiment.}
+
+\begin{qblock}
+\textbf{8. An element with electron configuration 2, 8, 1 belongs to which group?}\\
+A) Group 1 \quad B) Group 2 \quad C) Group 3 \quad D) Group 8
+\end{qblock}
+\ans{A}{The valence electron (outermost shell) determines the group. Since it has 1 valence electron, it is an Alkali metal (Group 1).}
+
+\begin{qblock}
+\textbf{9. The time taken for half the radioactive nuclei in a sample to decay is called:}\\
+A) Mean life \quad B) Decay constant \quad C) Half-life \quad D) Radio-period
+\end{qblock}
+\ans{C}{Half-life is the fundamental measure of the rate of radioactive decay.}
+
+\begin{qblock}
+\textbf{10. If a radioactive element has a half-life of 4 days, what fraction remains after 16 days?}\\
+A) $1/4$ \quad B) $1/8$ \quad C) $1/16$ \quad D) $1/32$
+\end{qblock}
+\ans{C}{16 days / 4 days = 4 half-lives. Fraction remaining = $(1/2)^4 = 1/16$.}
+
+\hackbox{Radioactive decay questions are common in UNIPORT exams. Remember the formula: Fraction remaining = $(1/2)^n$, where $n$ is the number of half-lives.}
+
+\topicbanner{SECTION 2: CHEMICAL BONDING \& STRUCTURE}
+
+\begin{qblock}
+\textbf{11. The type of bond formed by the transfer of electrons from a metal to a non-metal is:}\\
+A) Covalent \quad B) Electrovalent (Ionic) \quad C) Dative \quad D) Metallic
+\end{qblock}
+\ans{B}{Electrovalent bonding involves complete transfer of electrons to form oppositely charged ions that attract each other.}
+
+\begin{qblock}
+\textbf{12. Which of the following compounds exhibits hydrogen bonding?}\\
+A) \ce{H2S} \quad B) \ce{CH4} \quad C) \ce{H2O} \quad D) \ce{HCl}
+\end{qblock}
+\ans{C}{Hydrogen bonding occurs when H is covalently bonded to a highly electronegative atom like F, O, or N.}
+
+\begin{qblock}
+\textbf{13. The shape of a water (\ce{H2O}) molecule is:}\\
+A) Linear \quad B) Tetrahedral \quad C) Bent (V-shaped) \quad D) Trigonal planar
+\end{qblock}
+\ans{C}{Due to the two lone pairs of electrons on oxygen repelling the bonding pairs, the shape bends to an angle of $104.5^{\circ}$.}
+
+\begin{qblock}
+\textbf{14. A coordinate covalent (dative) bond is formed when:}\\
+A) Electrons are shared equally \quad B) One atom donates both shared electrons \quad C) Electrons are transferred \quad D) A sea of electrons forms
+\end{qblock}
+\ans{B}{In a dative bond, the shared electron pair comes from only one of the participating atoms (e.g., formation of \ce{NH4+}).}
+
+\begin{qblock}
+\textbf{15. Which of the allotropes of carbon conducts electricity?}\\
+A) Diamond \quad B) Graphite \quad C) Coal \quad D) Fullerene
+\end{qblock}
+\ans{B}{Graphite conducts electricity because it has one delocalized (free) electron per carbon atom, unlike diamond where all electrons are localized.}
+
+\begin{qblock}
+\textbf{16. The forces of attraction holding halogen molecules together (e.g., \ce{I2}) are:}\\
+A) Hydrogen bonds \quad B) Ionic bonds \quad C) Van der Waals forces \quad D) Covalent bonds
+\end{qblock}
+\ans{C}{Intermolecular forces in non-polar molecules like halogens are weak Van der Waals forces.}
+
+\begin{qblock}
+\textbf{17. Diamond is very hard because the carbon atoms are:}\\
+A) $sp$ hybridized \quad B) $sp^2$ hybridized \quad C) $sp^3$ hybridized \quad D) unhybridized
+\end{qblock}
+\ans{C}{In diamond, each carbon is $sp^3$ hybridized and covalently bonded to four others in a rigid tetrahedral 3D network.}
+
+\begin{qblock}
+\textbf{18. Which of these molecules has a dipole moment of zero?}\\
+A) \ce{H2O} \quad B) \ce{NH3} \quad C) \ce{CO2} \quad D) \ce{HCl}
+\end{qblock}
+\ans{C}{\ce{CO2} is a linear molecule ($O=C=O$). The polarities of the two $C=O$ bonds cancel each other out.}
+
+\begin{qblock}
+\textbf{19. Which of the following exhibits resonance?}\\
+A) Ethane \quad B) Benzene \quad C) Methane \quad D) Ethanol
+\end{qblock}
+\ans{B}{Benzene (\ce{C6H6}) has delocalized pi-electrons, resulting in resonance structures that give it extra stability.}
+
+\begin{qblock}
+\textbf{20. The bond angle in a regular tetrahedral molecule like methane (\ce{CH4}) is:}\\
+A) $90^{\circ}$ \quad B) $104.5^{\circ}$ \quad C) $109.5^{\circ}$ \quad D) $120^{\circ}$
+\end{qblock}
+\ans{C}{$sp^3$ hybridization with no lone pairs results in a $109.5^{\circ}$ bond angle.}
+
+\trapbox{Don't confuse \ce{CH4} ($109.5^{\circ}$) with \ce{H2O} ($104.5^{\circ}$) or \ce{NH3} ($107^{\circ}$). Lone pairs reduce the bond angle due to increased repulsion.}
+
+\topicbanner{SECTION 3: GAS LAWS \& KINETIC THEORY}
+
+\begin{qblock}
+\textbf{21. Boyle’s Law states that at constant temperature, the volume of a gas is:}\\
+A) Directly proportional to pressure \quad B) Inversely proportional to pressure \quad C) Inversely proportional to temperature \quad D) Directly proportional to mass
+\end{qblock}
+\ans{B}{$V \propto 1/P$ at constant T.}
+
+\begin{qblock}
+\textbf{22. Which is the correct Ideal Gas Equation?}\\
+A) $PT = nRV$ \quad B) $PV = nRT$ \quad C) $P/V = nRT$ \quad D) $PV = RT/n$
+\end{qblock}
+\ans{B}{Pressure $\times$ Volume = moles $\times$ gas constant $\times$ Temperature (in Kelvin).}
+
+\begin{qblock}
+\textbf{23. Under which condition do real gases behave most like ideal gases?}\\
+A) High pressure, low temperature \quad B) High pressure, high temperature \quad C) Low pressure, high temperature \quad D) Low pressure, low temperature
+\end{qblock}
+\ans{C}{At low pressure, gas molecules are far apart (volume is negligible). At high temperature, intermolecular forces are easily overcome.}
+
+\begin{qblock}
+\textbf{24. What is the value of standard temperature and pressure (STP)?}\\
+A) $25^{\circ}$C and 1 atm \quad B) $0^{\circ}$C and 1 atm \quad C) 0 K and 1 atm \quad D) $273^{\circ}$C and 1 atm
+\end{qblock}
+\ans{B}{STP is exactly $0^{\circ}$C (273 K) and 1 atmosphere (760 mmHg).}
+
+\begin{qblock}
+\textbf{25. Graham’s Law states that the rate of diffusion of a gas is inversely proportional to:}\\
+A) Its mass \quad B) Its volume \quad C) The square root of its density \quad D) The square of its temperature
+\end{qblock}
+\ans{C}{$Rate \propto 1/\sqrt{\text{density}}$ (or molar mass). Lighter gases diffuse faster.}
+
+\begin{qblock}
+\textbf{26. How much faster does a Helium atom ($He=4$) travel than an Oxygen molecule (\ce{O2}=32)?}\\
+A) 2 times \quad B) 2.8 times \quad C) 4 times \quad D) 8 times
+\end{qblock}
+\ans{B}{$Rate_{He} / Rate_{O_2} = \sqrt{M_{O_2} / M_{He}} = \sqrt{32 / 4} = \sqrt{8} \approx 2.82$.}
+
+\begin{qblock}
+\textbf{27. 60 cm$^3$ of hydrogen are sparked with 20 cm$^3$ of oxygen at $100^{\circ}$C. What is the total volume of residual gases?}\\
+A) 60 cm$^3$ \quad B) 40 cm$^3$ \quad C) 70 cm$^3$ \quad D) 80 cm$^3$
+\end{qblock}
+\ans{A}{Equation: \ce{2H2 + O2 -> 2H2O}. 20 cm$^3$ of \ce{O2} reacts with 40 cm$^3$ of \ce{H2} to form 40 cm$^3$ of steam. Unreacted \ce{H2} = $60 - 40 = 20$ cm$^3$. Total residual gas = 40 (steam) + 20 (excess \ce{H2}) = 60 cm$^3$.}
+
+\begin{qblock}
+\textbf{28. If the volume of a fixed mass of gas is kept constant, the pressure is directly proportional to its absolute temperature. This is:}\\
+A) Boyle's Law \quad B) Charles's Law \quad C) Pressure Law (Gay-Lussac's) \quad D) Avogadro's Law
+\end{qblock}
+\ans{C}{$P \propto T$ at constant Volume.}
+
+\begin{qblock}
+\textbf{29. The kinetic theory of gases assumes that collisions between gas molecules are:}\\
+A) Inelastic \quad B) Perfectly elastic \quad C) Frictional \quad D) Reactive
+\end{qblock}
+\ans{B}{Perfectly elastic means there is no net loss of kinetic energy during collisions.}
+
+\begin{qblock}
+\textbf{30. Which of the following gases will diffuse fastest?}\\
+A) \ce{CO2} \quad B) \ce{NH3} \quad C) \ce{SO2} \quad D) \ce{Cl2}
+\end{qblock}
+\ans{B}{Calculate molar mass: \ce{CO2}(44), \ce{NH3}(17), \ce{SO2}(64), \ce{Cl2}(71). \ce{NH3} is the lightest, so it diffuses the fastest.}
+
+\topicbanner{SECTION 4: STOICHIOMETRY \& CALCULATIONS}
+
+\begin{qblock}
+\textbf{31. The number of molecules in 1 mole of a substance is:}\\
+A) $6.02 \times 10^{22}$ \quad B) $6.02 \times 10^{23}$ \quad C) $6.02 \times 10^{24}$ \quad D) $1.0 \times 10^{23}$
+\end{qblock}
+\ans{B}{This is Avogadro's constant.}
+
+\begin{qblock}
+\textbf{32. What is the molar mass of \ce{H2SO4} (H=1, S=32, O=16)?}\\
+A) 98 g/mol \quad B) 49 g/mol \quad C) 82 g/mol \quad D) 100 g/mol
+\end{qblock}
+\ans{A}{$(1 \times 2) + 32 + (16 \times 4) = 2 + 32 + 64 = 98$.}
+
+\begin{qblock}
+\textbf{33. How many moles are in 20 g of NaOH (Na=23, O=16, H=1)?}\\
+A) 0.1 mol \quad B) 0.5 mol \quad C) 1.0 mol \quad D) 2.0 mol
+\end{qblock}
+\ans{B}{Molar mass of NaOH = 40 g/mol. Moles = Mass / Molar mass = $20 / 40 = 0.5$ mol.}
+
+\begin{qblock}
+\textbf{34. The simplest formula showing the ratio of atoms in a compound is the:}\\
+A) Structural formula \quad B) Molecular formula \quad C) Empirical formula \quad D) Spatial formula
+\end{qblock}
+\ans{C}{Empirical formula is the simplest whole-number ratio. Molecular formula is the actual number of atoms.}
+
+\begin{qblock}
+\textbf{35. A solution contains 0.1 mol/dm$^3$ of \ce{Na2CO3}. What volume of 0.2 mol/dm$^3$ HCl is required to neutralize 25 cm$^3$ of it?}\\
+A) 12.5 cm$^3$ \quad B) 25.0 cm$^3$ \quad C) 50.0 cm$^3$ \quad D) 10.0 cm$^3$
+\end{qblock}
+\ans{B}{Equation: \ce{Na2CO3 + 2HCl -> 2NaCl + H2O + CO2}. $C_A V_A / C_B V_B = n_A / n_B$. $(0.2 \times V_A) / (0.1 \times 25) = 2 / 1$. $V_A = 25$ cm$^3$.}
+
+\begin{qblock}
+\textbf{36. Molarity is defined as:}\\
+A) Grams of solute per liter \quad B) Moles of solute per dm$^3$ of solution \quad C) Moles of solvent per kg \quad D) Volume per mass
+\end{qblock}
+\ans{B}{Molarity ($M$) = Moles / Volume (in dm$^3$ or Liters).}
+
+\begin{qblock}
+\textbf{37. What volume does 1 mole of an ideal gas occupy at STP?}\\
+A) 11.2 dm$^3$ \quad B) 22.4 dm$^3$ \quad C) 24.0 dm$^3$ \quad D) 100 dm$^3$
+\end{qblock}
+\ans{B}{The molar volume of any ideal gas at standard temperature and pressure is 22.4 dm$^3$.}
+
+\begin{qblock}
+\textbf{38. The percentage by mass of oxygen in water (\ce{H2O}) is:}\\
+A) 11.1\% \quad B) 33.3\% \quad C) 66.7\% \quad D) 88.9\%
+\end{qblock}
+\ans{D}{Molar mass = 18. Oxygen mass = 16. $(16 / 18) \times 100 \approx 88.89\%$.}
+
+\begin{qblock}
+\textbf{39. Find the number of sulphur atoms in 3.20 g of \ce{SO2} (S=32, O=16, $N_A = 6.02 \times 10^{23}$):}\\
+A) $3.01 \times 10^{22}$ \quad B) $6.02 \times 10^{22}$ \quad C) $3.01 \times 10^{23}$ \quad D) $6.02 \times 10^{23}$
+\end{qblock}
+\ans{A}{Molar mass \ce{SO2} = 64. Moles = $3.2/64 = 0.05$ mol. Atoms of S = $0.05 \times 6.02 \times 10^{23} = 3.01 \times 10^{22}$.}
+
+\begin{qblock}
+\textbf{40. A compound contains 40\% Carbon, 6.7\% Hydrogen and 53.3\% Oxygen. If molar mass is 180, what is its molecular formula?}\\
+A) \ce{CH2O} \quad B) \ce{C6H6O3} \quad C) \ce{C6H12O6} \quad D) \ce{C2H4O2}
+\end{qblock}
+\ans{C}{Empirical ratio is 1:2:1 $\rightarrow \ce{CH2O}$ (mass 30). $180/30 = 6$. Formula: \ce{C6H12O6}.}
+
+\topicbanner{SECTION 5: ACIDS, BASES \& SALTS}
+
+\begin{qblock}
+\textbf{41. An Arrhenius acid is a substance that:}\\
+A) Donates a proton \quad B) Accepts an electron pair \quad C) Produces hydrogen ions ($H^+$) in water \quad D) Feels soapy
+\end{qblock}
+\ans{C}{Arrhenius defined acids based strictly on producing $H^+$ ions in aqueous solution.}
+
+\begin{qblock}
+\textbf{42. Which of the following is a weak acid?}\\
+A) \ce{HCl} \quad B) \ce{H2SO4} \quad C) \ce{HNO3} \quad D) \ce{CH3COOH}
+\end{qblock}
+\ans{D}{Ethanoic acid only partially dissociates in water.}
+
+\begin{qblock}
+\textbf{43. The basicity of Tetraoxosulphate (VI) acid (\ce{H2SO4}) is:}\\
+A) 1 \quad B) 2 \quad C) 3 \quad D) 4
+\end{qblock}
+\ans{B}{Basicity is the number of replaceable hydrogen ions. \ce{H2SO4} has 2.}
+
+\begin{qblock}
+\textbf{44. What is the pH of a 0.001 M solution of HCl?}\\
+A) 1 \quad B) 2 \quad C) 3 \quad D) 4
+\end{qblock}
+\ans{C}{$pH = -\log[H^+]$. $-\log(10^{-3}) = 3$.}
+
+\begin{qblock}
+\textbf{45. A substance that absorbs moisture from the air and dissolves in it to form a solution is called:}\\
+A) Efflorescent \quad B) Hygroscopic \quad C) Deliquescent \quad D) Amphoteric
+\end{qblock}
+\ans{C}{Deliquescent substances absorb enough moisture to become liquid.}
+
+\begin{qblock}
+\textbf{46. One of the active components of baking powder is:}\\
+A) \ce{Na2CO3} \quad B) \ce{NaHCO3} \quad C) \ce{MgSO4} \quad D) \ce{NaCl}
+\end{qblock}
+\ans{B}{Sodium hydrogen trioxocarbonate(IV) releases \ce{CO2} when heated.}
+
+\begin{qblock}
+\textbf{47. Which of the following oxides is amphoteric?}\\
+A) \ce{Na2O} \quad B) \ce{CO2} \quad C) \ce{Al2O3} \quad D) \ce{CaO}
+\end{qblock}
+\ans{C}{Amphoteric oxides like \ce{Al2O3} react with both acids and bases.}
+
+\begin{qblock}
+\textbf{48. A buffer solution is one that:}\\
+A) Is completely neutral (pH 7) \quad B) Resists drastic changes in pH \quad C) Changes color easily \quad D) Conducts electricity heavily
+\end{qblock}
+\ans{B}{Buffers resist changes in pH when small amounts of acid/base are added.}
+
+\begin{qblock}
+\textbf{49. An example of a double salt is:}\\
+A) Sodium chloride \quad B) Potassium hexacyanoferrate(II) \quad C) Alum \quad D) Ammonium nitrate
+\end{qblock}
+\ans{C}{Alum yields three different types of ions.}
+
+\begin{qblock}
+\textbf{50. The appropriate indicator for a strong acid-weak base titration is:}\\
+A) Phenolphthalein \quad B) Methyl orange \quad C) Litmus \quad D) Universal indicator
+\end{qblock}
+\ans{B}{Methyl orange matches the acidic equivalence point of this titration.}
+
+\topicbanner{SECTION 6: THERMODYNAMICS \& KINETICS}
+
+\begin{qblock}
+\textbf{51. In an exothermic reaction, the change in enthalpy ($\Delta H$) is:}\\
+A) Positive \quad B) Negative \quad C) Zero \quad D) Infinite
+\end{qblock}
+\ans{B}{Heat is released to the surroundings.}
+
+\begin{qblock}
+\textbf{52. The minimum energy required for a chemical reaction to occur is:}\\
+A) Kinetic energy \quad B) Activation energy \quad C) Potential energy \quad D) Free energy
+\end{qblock}
+\ans{B}{Activation energy acts as an energy barrier.}
+
+\begin{qblock}
+\textbf{53. A catalyst speeds up a reaction by:}\\
+A) Increasing the temperature \quad B) Increasing product concentration \quad C) Lowering the activation energy \quad D) Making the reaction more exothermic
+\end{qblock}
+\ans{C}{Catalysts provide an alternative pathway with lower activation energy.}
+
+\begin{qblock}
+\textbf{54. Which condition will NOT increase the rate of a chemical reaction?}\\
+A) Increasing temperature \quad B) Grinding a solid \quad C) Adding a catalyst \quad D) Increasing the volume of the reaction vessel for gases
+\end{qblock}
+\ans{D}{Increasing volume decreases pressure and collision frequency.}
+
+\begin{qblock}
+\textbf{55. For a reaction to be spontaneous, the Gibbs Free Energy ($\Delta G$) must be:}\\
+A) Negative \quad B) Positive \quad C) Zero \quad D) Equal to $\Delta H$
+\end{qblock}
+\ans{A}{A negative $\Delta G$ indicates a spontaneous process.}
+
+\begin{qblock}
+\textbf{56. Entropy is a measure of:}\\
+A) Heat content \quad B) Work done \quad C) Degree of disorderliness \quad D) Reaction rate
+\end{qblock}
+\ans{C}{Entropy measures randomness or disorder.}
+
+\begin{qblock}
+\textbf{57. \ce{C2H4(g) + H2(g) -> C2H6(g)} $\Delta H = -130$ kJ. This reaction is:}\\
+A) Endothermic \quad B) Exothermic \quad C) Spontaneous at all temperatures \quad D) At equilibrium
+\end{qblock}
+\ans{B}{The negative $\Delta H$ indicates it is exothermic.}
+
+\begin{qblock}
+\textbf{58. According to collision theory, collisions must have sufficient energy and:}\\
+A) High speed \quad B) Correct spatial orientation \quad C) A catalyst present \quad D) High pressure
+\end{qblock}
+\ans{B}{Molecules must collide with enough energy and the correct orientation.}
+
+\begin{qblock}
+\textbf{59. If increasing the concentration of reactant A by 2x increases the rate by 4x, the reaction order with respect to A is:}\\
+A) Zero \quad B) First \quad C) Second \quad D) Third
+\end{qblock}
+\ans{C}{Rate $\propto [A]^2$. Since $2^2 = 4$, it is second order.}
+
+\begin{qblock}
+\textbf{60. The process by which a solid changes directly to a gas without becoming a liquid is:}\\
+A) Evaporation \quad B) Condensation \quad C) Sublimation \quad D) Melting
+\end{qblock}
+\ans{C}{Sublimation occurs in substances like Iodine and dry ice.}
+
+\topicbanner{SECTION 7: CHEMICAL EQUILIBRIUM}
+
+\begin{qblock}
+\textbf{61. Le Chatelier's Principle states that if a constraint is applied to a system at equilibrium, the system will:}\\
+A) Shift to amplify the constraint \quad B) Stop reacting entirely \quad C) Shift to annul (oppose) the constraint \quad D) Explode
+\end{qblock}
+\ans{C}{The system adjusts to counteract the change.}
+
+\begin{qblock}
+\textbf{62. In the reaction \ce{N2(g) + 3H2(g) <=> 2NH3(g)} $\Delta H = -92$ kJ, increasing the temperature will:}\\
+A) Favor the forward reaction \quad B) Favor the backward reaction \quad C) Have no effect \quad D) Produce more Ammonia
+\end{qblock}
+\ans{B}{Increasing temperature favors the endothermic (backward) direction.}
+
+\begin{qblock}
+\textbf{63. In the same reaction above, increasing the pressure will:}\\
+A) Shift equilibrium to the left \quad B) Shift equilibrium to the right \quad C) Not affect equilibrium \quad D) Decrease the rate of reaction
+\end{qblock}
+\ans{B}{Increasing pressure shifts to the side with fewer gas moles (right).}
+
+\begin{qblock}
+\textbf{64. What effect does a catalyst have on the equilibrium constant ($K_c$)?}\\
+A) Increases it \quad B) Decreases it \quad C) No effect \quad D) Makes it zero
+\end{qblock}
+\ans{C}{A catalyst speeds up both directions equally, not changing $K_c$.}
+
+\begin{qblock}
+\textbf{65. The solubility product ($K_{sp}$) applies only to:}\\
+A) Very soluble salts \quad B) Sparingly soluble salts \quad C) Strong acids \quad D) Noble gases
+\end{qblock}
+\ans{B}{$K_{sp}$ describes equilibrium in sparingly soluble ionic compounds.}
+
+\begin{qblock}
+\textbf{66. The industrial manufacture of ammonia is known as:}\\
+A) Contact process \quad B) Haber process \quad C) Solvay process \quad D) Bayer process
+\end{qblock}
+\ans{B}{The Haber process produces \ce{NH3} from \ce{N2} and \ce{H2}.}
+
+\begin{qblock}
+\textbf{67. The catalyst used in the Contact process (to manufacture \ce{H2SO4}) is:}\\
+A) Iron \quad B) Nickel \quad C) Vanadium (V) oxide (\ce{V2O5}) \quad D) Manganese (IV) oxide
+\end{qblock}
+\ans{C}{\ce{V2O5} is used to oxidize \ce{SO2} to \ce{SO3}.}
+
+\begin{qblock}
+\textbf{68. If $\Delta G$ of an equilibrium reaction is zero, the reaction:}\\
+A) Stops completely \quad B) Moves to the right \quad C) Is at equilibrium \quad D) Moves to the left
+\end{qblock}
+\ans{C}{$\Delta G = 0$ defines the state of equilibrium.}
+
+\begin{qblock}
+\textbf{69. Which of the following has NO effect on the position of an equilibrium?}\\
+A) Concentration \quad B) Temperature \quad C) Catalyst \quad D) Pressure
+\end{qblock}
+\ans{C}{A catalyst only affects the rate of reaching equilibrium.}
+
+\begin{qblock}
+\textbf{70. A reaction is reversible if:}\\
+A) Products can reform the reactants \quad B) It releases heat \quad C) It requires a catalyst \quad D) It is very slow
+\end{qblock}
+\ans{A}{Reversible reactions can go in both forward and backward directions.}
+
+\topicbanner{SECTION 8: ELECTROCHEMISTRY \& REDOX}
+
+\begin{qblock}
+\textbf{71. What is the oxidation state of Manganese (Mn) in \ce{KMnO4}?}\\
+A) +2 \quad B) +5 \quad C) +7 \quad D) +8
+\end{qblock}
+\ans{C}{$+1 + Mn - 8 = 0 \rightarrow Mn = +7$.}
+
+\hackbox{\ce{KMnO4} is a massive UNIPORT favorite. Always check if Mn is in its highest oxidation state (+7) when it acts as an oxidizing agent.}
+
+\begin{qblock}
+\textbf{72. Oxidation is defined as the:}\\
+A) Gain of electrons \quad B) Loss of electrons \quad C) Decrease in oxidation number \quad D) Addition of Hydrogen
+\end{qblock}
+\ans{B}{OIL RIG: Oxidation Is Loss, Reduction Is Gain of electrons.}
+
+\begin{qblock}
+\textbf{73. In an electrolytic cell, oxidation occurs at the:}\\
+A) Cathode \quad B) Anode \quad C) Salt bridge \quad D) Electrolyte
+\end{qblock}
+\ans{B}{AN OX: Anode Oxidation. RED CAT: Reduction Cathode.}
+
+\begin{qblock}
+\textbf{74. The mass of silver deposited when a current of 10 A is passed through a silver salt for 4830 s is (Ag=108, F=96500 C):}\\
+A) 10.8 g \quad B) 54.0 g \quad C) 27.0 g \quad D) 5.4 g
+\end{qblock}
+\ans{B}{$m = \frac{I \times t \times M}{n \times F} = \frac{10 \times 4830 \times 108}{1 \times 96500} = 54.0$ g.}
+
+\begin{qblock}
+\textbf{75. During the electrolysis of brine (conc. \ce{NaCl}), the gas discharged at the anode is:}\\
+A) Oxygen \quad B) Hydrogen \quad C) Chlorine \quad D) Sodium
+\end{qblock}
+\ans{C}{\ce{Cl-} is preferentially discharged over \ce{OH-} due to high concentration.}
+
+\begin{qblock}
+\textbf{76. A substance that causes another to be reduced and itself becomes oxidized is a:}\\
+A) Oxidizing agent \quad B) Reducing agent \quad C) Catalyst \quad D) Electrode
+\end{qblock}
+\ans{B}{Reducing agents donate electrons and get oxidized.}
+
+\begin{qblock}
+\textbf{77. Silver chloride turning grey when exposed to sunlight is an example of:}\\
+A) Photochemical reduction \quad B) Thermal decomposition \quad C) Neutralization \quad D) Oxidation
+\end{qblock}
+\ans{A}{\ce{Ag+} is reduced to metallic Silver by light energy.}
+
+\begin{qblock}
+\textbf{78. Which of the following acts as both an oxidizing and a reducing agent?}\\
+A) \ce{H2S} \quad B) \ce{SO2} \quad C) \ce{CO2} \quad D) \ce{HNO3}
+\end{qblock}
+\ans{B}{Sulfur in \ce{SO2} (+4) can be oxidized or reduced.}
+
+\begin{qblock}
+\textbf{79. The purpose of a salt bridge in a galvanic cell is to:}\\
+A) Produce electrons \quad B) Maintain electrical neutrality \quad C) Act as an electrode \quad D) Generate heat
+\end{qblock}
+\ans{B}{It allows ion flow to balance charge build-up.}
+
+\begin{qblock}
+\textbf{80. In the electrochemical series, a metal will displace any metal below it from its salt solution. True or false?}\\
+A) True \quad B) False \quad C) True, because it is electronegative \quad D) False, they do not react
+\end{qblock}
+\ans{A}{Higher metals are more reactive and easily oxidized.}
+
+\topicbanner{SECTION 9: INORGANIC CHEMISTRY}
+
+\begin{qblock}
+\textbf{81. The most abundant element in the Earth's crust is:}\\
+A) Iron \quad B) Silicon \quad C) Oxygen \quad D) Aluminum
+\end{qblock}
+\ans{C}{Oxygen makes up about 46\% of the crust by mass.}
+
+\begin{qblock}
+\textbf{82. The appropriate drying agent for Ammonia gas (\ce{NH3}) is:}\\
+A) Conc. \ce{H2SO4} \quad B) Fused \ce{CaCl2} \quad C) Calcium oxide (\ce{CaO}) \quad D) \ce{P2O5}
+\end{qblock}
+\ans{C}{\ce{CaO} is basic and suitable for drying basic Ammonia.}
+
+\trapbox{Ammonia reacts with acidic drying agents like \ce{H2SO4}. Always use a basic drying agent like \ce{CaO} for Ammonia.}
+
+\begin{qblock}
+\textbf{83. When a copper flame test is performed, the color exhibited is:}\\
+A) Brick-red \quad B) Lilac \quad C) Blue-green \quad D) Yellow
+\end{qblock}
+\ans{C}{Copper ions emit a blue-green flame.}
+
+\begin{qblock}
+\textbf{84. In the extraction of Iron, limestone is added to the blast furnace to:}\\
+A) Release \ce{CO2} \quad B) Remove impurities as slag \quad C) Increase the heat \quad D) Purify the ore
+\end{qblock}
+\ans{B}{Limestone reacts with silica impurities to form slag.}
+
+\begin{qblock}
+\textbf{85. Transition metals are known for all EXCEPT:}\\
+A) Variable oxidation states \quad B) Colored compounds \quad C) Catalytic properties \quad D) Low melting points
+\end{qblock}
+\ans{D}{Transition metals generally have high melting points.}
+
+\begin{qblock}
+\textbf{86. The bleaching action of Chlorine is by:}\\
+A) Reduction \quad B) Oxidation \quad C) Hydration \quad D) Sublimation
+\end{qblock}
+\ans{B}{Chlorine bleaches via oxidation (\ce{HOCl}).}
+
+\begin{qblock}
+\textbf{87. Which of the following is NOT a fraction of crude oil?}\\
+A) Bitumen \quad B) Kerosene \quad C) Margarine \quad D) Diesel
+\end{qblock}
+\ans{C}{Margarine is made by hydrogenating vegetable oils.}
+
+\begin{qblock}
+\textbf{88. Hardness of water is caused by the presence of dissolved:}\\
+A) Na and K ions \quad B) Ca and Mg ions \quad C) Cl and Br ions \quad D) Carbonate ions
+\end{qblock}
+\ans{B}{\ce{Ca^2+} and \ce{Mg^2+} ions cause water hardness.}
+
+\begin{qblock}
+\textbf{89. To remove temporary hardness of water, one simple method is:}\\
+A) Boiling \quad B) Adding Alum \quad C) Chlorination \quad D) Filtration
+\end{qblock}
+\ans{A}{Boiling decomposes soluble bicarbonates.}
+
+\begin{qblock}
+\textbf{90. Which gas smells like rotten eggs?}\\
+A) \ce{SO2} \quad B) \ce{NH3} \quad C) \ce{H2S} \quad D) \ce{Cl2}
+\end{qblock}
+\ans{C}{\ce{H2S} is notorious for its rotten egg smell.}
+
+\topicbanner{SECTION 10: ORGANIC CHEMISTRY}
+
+\begin{qblock}
+\textbf{91. The general formula for Alkanes is:}\\
+A) \ce{C_nH_{2n}} \quad B) \ce{C_nH_{2n-2}} \quad C) \ce{C_nH_{2n+2}} \quad D) \ce{C_nH_{2n+1}OH}
+\end{qblock}
+\ans{C}{Alkanes are saturated hydrocarbons.}
+
+\begin{qblock}
+\textbf{92. Which of the following decolorizes acidified \ce{KMnO4} but does not react with ammoniacal \ce{AgNO3}?}\\
+A) Ethane \quad B) Ethene \quad C) Ethyne \quad D) Ethanol
+\end{qblock}
+\ans{B}{Ethene is unsaturated but lacks terminal alkyne acidic hydrogens.}
+
+\begin{qblock}
+\textbf{93. The characteristic reaction of Alkanes is:}\\
+A) Addition \quad B) Substitution \quad C) Polymerization \quad D) Condensation
+\end{qblock}
+\ans{B}{Alkanes undergo substitution due to saturation.}
+
+\begin{qblock}
+\textbf{94. The reaction between an alkanol and an alkanoic acid to produce a sweet compound is:}\\
+A) Saponification \quad B) Fermentation \quad C) Esterification \quad D) Hydrolysis
+\end{qblock}
+\ans{C}{Esterification produces esters and water.}
+
+\begin{qblock}
+\textbf{95. Saponification is the process of making soap by boiling fats/oils with:}\\
+A) Acid \quad B) Sodium hydroxide (\ce{NaOH}) \quad C) Salt \quad D) Alcohol
+\end{qblock}
+\ans{B}{Alkaline hydrolysis of fats yields soap.}
+
+\begin{qblock}
+\textbf{96. What is the function of Sulfur in the vulcanization of rubber?}\\
+A) Catalyst \quad B) Forms cross-links \quad C) Breaks polymers \quad D) Melts rubber
+\end{qblock}
+\ans{B}{Sulfur creates cross-links between polymer chains.}
+
+\begin{qblock}
+\textbf{97. The biological conversion of sugars to alcohol in the presence of yeast is:}\\
+A) Distillation \quad B) Oxidation \quad C) Fermentation \quad D) Dehydration
+\end{qblock}
+\ans{C}{Fermentation uses zymase to breakdown glucose.}
+
+\begin{qblock}
+\textbf{98. Complete hydrogenation of ethyne (\ce{C2H2}) yields:}\\
+A) Methane \quad B) Ethene \quad C) Ethane \quad D) Propane
+\end{qblock}
+\ans{C}{Ethyne is hydrogenated to ethane.}
+
+\begin{qblock}
+\textbf{99. Which compound makes palm wine taste sour after exposure to air?}\\
+A) Ethanol \quad B) Ethanoic acid \quad C) Methanol \quad D) Methanoic acid
+\end{qblock}
+\ans{B}{Ethanol is oxidized to ethanoic acid (vinegar).}
+
+\begin{qblock}
+\textbf{100. Proteins are polymers of:}\\
+A) Sugars \quad B) Fatty acids \quad C) Amino acids \quad D) Nucleotides
+\end{qblock}
+\ans{C}{Amino acids link via peptide bonds to form proteins.}
+
+\topicbanner{BONUS / HIGH-YIELD MISCELLANEOUS}
+
+\begin{qblock}
+\textbf{101. The technique used for the separation of immiscible liquids is:}\\
+A) Distillation \quad B) Chromatography \quad C) Separating funnel \quad D) Fractional distillation
+\end{qblock}
+\ans{C}{A separating funnel drains the denser liquid.}
+
+\begin{qblock}
+\textbf{102. Which separation technique shows that black ink is a mixture?}\\
+A) Crystallization \quad B) Chromatography \quad C) Filtration \quad D) Sublimation
+\end{qblock}
+\ans{B}{Chromatography separates substances based on travel speed.}
+
+\begin{qblock}
+\textbf{103. If a gas occupies 30 dm$^3$ at STP, what volume will it occupy at $91^{\circ}$C and 380 mmHg?}\\
+A) 40 dm$^3$ \quad B) 60 dm$^3$ \quad C) 80 dm$^3$ \quad D) 100 dm$^3$
+\end{qblock}
+\ans{C}{Using $P_1V_1/T_1 = P_2V_2/T_2$ gives approximately 80 dm$^3$.}
+
+\begin{qblock}
+\textbf{104. Which of these compounds exhibits resonance?}\\
+A) Butyne \quad B) Benzene \quad C) Ethanol \quad D) Propene
+\end{qblock}
+\ans{B}{Benzene's delocalized pi-electrons give it resonance stability.}
+
+\begin{qblock}
+\textbf{105. What is the hybrid orbital formed when an s-orbital mixes with three p-orbitals?}\\
+A) $sp$ \quad B) $sp^2$ \quad C) $sp^3$ \quad D) $s^2p^3$
+\end{qblock}
+\ans{C}{One 's' plus three 'p's gives four $sp^3$ orbitals.}
+
+\end{multicols}
+
+\vspace{10pt}
+\begin{tcolorbox}[enhanced, colback=hackbg, colframe=hackborder,
+  boxrule=1.5pt, arc=6pt, left=14pt, right=14pt, top=10pt, bottom=10pt]
+{\color{hackborder}\large\bfseries MENTOR'S FINAL TIPS FOR UNIPORT CHEMISTRY}
+\vspace{6pt}
+\begin{enumerate}[leftmargin=20pt, itemsep=6pt, topsep=2pt]
+  \item \textbf{Master Stoichiometry:} UNIPORT loves calculations involving moles, mass, and molar volume. Practice these until they are second nature.
+  \item \textbf{Organic Chemistry:} Focus on functional groups and characteristic reactions like esterification and saponification.
+  \item \textbf{Periodic Table:} Know the trends (ionization energy, electronegativity) and group characteristics.
+  \item \textbf{Gas Laws:} Always convert temperature to Kelvin (+273) and watch your units for pressure and volume.
+\end{enumerate}
+\vspace{4pt}
+\hfill{\normalsize\color{accentgreen}\textbf{Study hard. Aim high. Success is yours!}}
+\end{tcolorbox}
+
+\end{document}
