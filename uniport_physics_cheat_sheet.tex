@@ -1,0 +1,433 @@
+%! TEX program = xelatex
+\documentclass[11pt,a4paper]{article}
+
+\usepackage{fontspec}
+\setmainfont{Poppins}[
+  UprightFont    = *-Regular,
+  BoldFont       = *-Bold,
+  ItalicFont     = *-Italic,
+  BoldItalicFont = *-BoldItalic,
+  Path           = ./fonts/,
+  Extension      = .ttf
+]
+\usepackage{unicode-math}
+\usepackage[a4paper, top=2cm, bottom=2cm, left=1.8cm, right=1.8cm, columnsep=1.2cm]{geometry}
+\usepackage{multicol}
+\usepackage[dvipsnames,svgnames,table]{xcolor}
+
+\definecolor{jambblue}{HTML}{1A237E}
+\definecolor{accentgreen}{HTML}{00695C}
+\definecolor{accentorange}{HTML}{E65100}
+\definecolor{accentpurple}{HTML}{4A148C}
+\definecolor{accentred}{HTML}{B71C1C}
+\definecolor{sectionbg1}{HTML}{E8EAF6}
+\definecolor{sectionbg2}{HTML}{E0F2F1}
+\definecolor{sectionbg3}{HTML}{FFF3E0}
+\definecolor{sectionbg4}{HTML}{F3E5F5}
+\definecolor{sectionbg5}{HTML}{FCE4EC}
+\definecolor{hackbg}{HTML}{F1F8E9}
+\definecolor{hackborder}{HTML}{558B2F}
+\definecolor{trapbg}{HTML}{FFF3E0}
+\definecolor{trapborder}{HTML}{E65100}
+
+\usepackage{tcolorbox}
+\tcbuselibrary{skins, breakable, most}
+\usepackage{tikz}
+\usepackage{amsmath}
+\usepackage{enumitem}
+\usepackage{parskip}
+\usepackage{microtype}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+
+\newcounter{seccnt}
+\newcommand{\secbox}[3]{%
+  \stepcounter{seccnt}
+  \vspace{6pt}
+  \begin{tcolorbox}[
+    enhanced, colback=#3, colframe=#2, boxrule=0pt, leftrule=5pt,
+    arc=4pt, left=8pt, right=6pt, top=5pt, bottom=5pt, breakable
+  ]
+  {\color{#2}\small\bfseries #1}
+  \end{tcolorbox}%
+  \vspace{2pt}
+}
+
+\newenvironment{flist}{%
+  \begin{itemize}[leftmargin=14pt, itemsep=5pt, topsep=4pt, parsep=0pt,
+    label={\color{jambblue}$\blacktriangleright$}]
+}{\end{itemize}\vspace{4pt}}
+
+\newenvironment{sflist}{%
+  \begin{itemize}[leftmargin=16pt, itemsep=3pt, topsep=3pt, parsep=0pt,
+    label={\color{gray!70}$\bullet$}]
+}{\end{itemize}}
+
+\newcommand{\fitem}{\item}
+
+\newcommand{\hackbox}[1]{%
+  \vspace{4pt}
+  \begin{tcolorbox}[enhanced, colback=hackbg, colframe=hackborder,
+    boxrule=1pt, arc=3pt, left=8pt, right=6pt, top=4pt, bottom=4pt, breakable]
+  {\color{hackborder}\small\bfseries HACK:} \small #1
+  \end{tcolorbox}
+  \vspace{2pt}
+}
+
+\newcommand{\trapbox}[1]{%
+  \vspace{4pt}
+  \begin{tcolorbox}[enhanced, colback=trapbg, colframe=trapborder,
+    boxrule=1pt, arc=3pt, left=8pt, right=6pt, top=4pt, bottom=4pt, breakable]
+  {\color{trapborder}\small\bfseries TRAP:} \small #1
+  \end{tcolorbox}
+  \vspace{2pt}
+}
+
+\begin{document}
+\pagestyle{empty}
+
+% TITLE BANNER
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=8pt,
+  boxrule=0pt, left=14pt, right=14pt, top=12pt, bottom=12pt]
+\begin{center}
+  {\color{white}\LARGE\bfseries Ultimate Physics Formula \& Calculation Cheat Sheet}\\[5pt]
+  {\color{white!75!jambblue}\normalsize Meticulously curated to ensure no calculation question in Post-UTME/JAMB catches you off guard}
+\end{center}
+\end{tcolorbox}
+
+\vspace{10pt}
+
+\begin{tcolorbox}[enhanced, colback=hackbg, colframe=hackborder,
+  boxrule=1pt, arc=3pt, left=14pt, right=14pt, top=10pt, bottom=10pt]
+Here is the \textbf{Ultimate, All-Encompassing Physics Formula \& Calculation Cheat Sheet}. I have meticulously curated this to ensure that \textbf{no calculation question} in your Post-UTME/JAMB exam will catch you off guard. If it involves a number, the formula to solve it is right here.
+
+Commit this to memory, meditate on it, and you will become a calculation machine.
+\end{tcolorbox}
+
+\vspace{10pt}
+
+\begin{multicols}{2}
+
+%% ========================================================
+%% SECTION 1: KINEMATICS & MOTION
+%% ========================================================
+\secbox{1. KINEMATICS \& MOTION (Moving Bodies)}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem \textbf{Equations of Uniformly Accelerated Motion:}
+    \begin{sflist}
+      \item $v = u + at$ (No $s$)
+      \item $s = ut + \frac{1}{2}at^2$ (No $v$)
+      \item $v^2 = u^2 + 2as$ (No $t$)
+      \item $s = (\frac{u+v}{2})t$ (No $a$)
+    \end{sflist}
+  \fitem \textbf{Distance covered in the $n^{th}$ second:}
+    \[ S_n = u + \frac{1}{2}a(2n - 1) \]
+  \fitem \textbf{Motion Under Gravity:} Replace $a$ with $g$ ($10 \text{ m/s}^2$).
+    \begin{sflist}
+      \item \textit{Going up:} $a = -g$ (Velocity decreases to 0 at max height).
+      \item \textit{Coming down:} $a = +g$.
+    \end{sflist}
+  \fitem \textbf{Projectiles:}
+    \begin{sflist}
+      \item Time to max height: $t = \frac{u \sin\theta}{g}$
+      \item Total Time of Flight: $T = \frac{2u \sin\theta}{g}$
+      \item Maximum Height: $H = \frac{u^2 \sin^2\theta}{2g}$
+      \item Horizontal Range: $R = \frac{u^2 \sin(2\theta)}{g}$
+      \item \textbf{Max Range:} at $\theta = 45^\circ$, $R_{max} = \frac{u^2}{g}$
+    \end{sflist}
+\end{flist}
+
+%% ========================================================
+%% SECTION 2: DYNAMICS
+%% ========================================================
+\secbox{2. DYNAMICS (Force, Momentum \& Energy)}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem \textbf{Newton's Second Law:} $F = ma$
+  \fitem \textbf{Momentum ($p$):} $p = mv$
+  \fitem \textbf{Impulse ($I$):} $I = F \times t = \Delta p = m(v - u)$
+  \fitem \textbf{Conservation of Momentum (Collisions):}
+    \begin{sflist}
+      \item \textit{Elastic:} $m_1u_1 + m_2u_2 = m_1v_1 + m_2v_2$
+      \item \textit{Inelastic:} $m_1u_1 + m_2u_2 = (m_1 + m_2)V_{common}$
+      \item \textit{Recoil of Gun:} $M_{gun}V_{gun} = - m_{bullet}v_{bullet}$
+    \end{sflist}
+  \fitem \textbf{Friction:}
+    \begin{sflist}
+      \item $F = \mu R$ ($\mu$: coeff of friction, $R$: normal reaction)
+      \item Horizontal: $R = mg \implies F = \mu mg$
+      \item Incline $\theta$: $R = mg \cos\theta$. Pull force = $mg \sin\theta$.
+      \item Angle of Repose: $\mu = \tan\theta$
+    \end{sflist}
+  \fitem \textbf{Work, Energy, and Power:}
+    \begin{sflist}
+      \item Work Done: $W = F \times d \cos\theta$
+      \item Kinetic Energy ($K.E.$): $K.E. = \frac{1}{2}mv^2 = \frac{p^2}{2m}$
+      \item Potential Energy ($P.E.$): $P.E. = mgh$
+      \item Power ($P$): $P = \frac{W}{t} = \frac{E}{t} = F \times v$
+    \end{sflist}
+\end{flist}
+
+%% ========================================================
+%% SECTION 3: MACHINES
+%% ========================================================
+\secbox{3. MACHINES}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem \textbf{Mechanical Advantage ($M.A.$):} $M.A. = \frac{\text{Load}}{\text{Effort}}$
+  \fitem \textbf{Velocity Ratio ($V.R.$):} $V.R. = \frac{\text{Dist. moved by Effort}}{\text{Dist. moved by Load}}$
+  \fitem \textbf{Efficiency ($\eta$):} $\eta = \frac{M.A.}{V.R.} \times 100\%$
+  \fitem \textbf{Specific V.R. Formulas:}
+    \begin{sflist}
+      \item \textit{Inclined Plane:} $V.R. = \frac{1}{\sin\theta} = \frac{\text{Length}}{\text{Height}}$
+      \item \textit{Pulleys:} $V.R. = \text{Number of pulleys}$
+      \item \textit{Wheel and Axle:} $V.R. = \frac{\text{Radius Wheel } (R)}{\text{Radius Axle } (r)}$
+      \item \textit{Screw Jack:} $V.R. = \frac{2\pi r}{\text{pitch}}$
+    \end{sflist}
+\end{flist}
+\hackbox{For an ideal machine, Efficiency = 100\%, so $M.A. = V.R.$}
+
+%% ========================================================
+%% SECTION 4: CIRCULAR MOTION, SHM & GRAVITATION
+%% ========================================================
+\secbox{4. CIRCULAR MOTION, SHM \& GRAVITATION}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem \textbf{Circular Motion:}
+    \begin{sflist}
+      \item Angular velocity ($\omega$): $\omega = \frac{\theta}{t} = 2\pi f = \frac{2\pi}{T}$
+      \item Linear velocity ($v$): $v = \omega r$
+      \item Centripetal Accel ($a_c$): $a_c = \frac{v^2}{r} = \omega^2 r$
+      \item Centripetal Force ($F_c$): $F_c = \frac{mv^2}{r} = m\omega^2r$
+    \end{sflist}
+  \fitem \textbf{Simple Harmonic Motion (SHM):}
+    \begin{sflist}
+      \item Acceleration ($a$): $a = -\omega^2 x$
+      \item Velocity ($v$): $v = \omega \sqrt{A^2 - x^2}$
+      \item Period of Simple Pendulum: $T = 2\pi \sqrt{\frac{L}{g}}$
+      \item Period of Mass on a Spring: $T = 2\pi \sqrt{\frac{m}{k}}$
+    \end{sflist}
+  \fitem \textbf{Newton's Law of Gravitation:}
+    \begin{sflist}
+      \item Force: $F = \frac{G m_1 m_2}{r^2}$
+      \item Planet gravity: $g = \frac{GM}{r^2}$
+      \item Escape Velocity: $v_e = \sqrt{2gr} = \sqrt{\frac{2GM}{r}}$
+      \item Orbital Velocity: $v_o = \sqrt{gr} = \sqrt{\frac{GM}{r}}$
+    \end{sflist}
+\end{flist}
+\hackbox{$v_{max}$ in SHM occurs at the center: $v_{max} = \omega A$. Acceleration is max at extremes and 0 at center.}
+\hackbox{$v_e = v_o\sqrt{2}$}
+
+%% ========================================================
+%% SECTION 5: ELASTICITY & HYDROSTATICS
+%% ========================================================
+\secbox{5. ELASTICITY \& HYDROSTATICS}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem \textbf{Elasticity:}
+    \begin{sflist}
+      \item Hooke's Law: $F = ke$
+      \item Stretching Work (P.E.): $W = \frac{1}{2}Fe = \frac{1}{2}ke^2$
+      \item Stress = $\frac{F}{A}$, Strain = $\frac{e}{L}$
+      \item Young's Modulus ($Y$): $Y = \frac{\text{Stress}}{\text{Strain}} = \frac{FL}{Ae}$
+    \end{sflist}
+  \fitem \textbf{Fluids \& Density:}
+    \begin{sflist}
+      \item Density ($\rho$): $\rho = \frac{m}{V}$, Pressure ($P$): $P = \frac{F}{A}$
+      \item Liquid Pressure: $P = \rho gh$ (Total: $P_{atm} + \rho gh$)
+      \item Upthrust $U = \rho_{liq} V_{sub} g$
+    \end{sflist}
+  \fitem \textbf{Relative Density (R.D.):}
+    \begin{sflist}
+      \item R.D. Solid = $\frac{\text{Weight in Air}}{\text{Loss of Weight in Water}}$
+      \item R.D. Liquid = $\frac{\text{Loss of solid in Liquid}}{\text{Loss of same solid in Water}}$
+    \end{sflist}
+\end{flist}
+
+%% ========================================================
+%% SECTION 6: THERMAL PHYSICS
+%% ========================================================
+\secbox{6. THERMAL PHYSICS (Heat)}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem \textbf{Temperature Scales:}
+    \begin{sflist}
+      \item Celsius to Kelvin: $K = ^\circ\text{C} + 273$
+      \item Fahrenheit to Celsius: $\frac{F - 32}{180} = \frac{C}{100}$
+      \item Faulty Thermometer: $\frac{X - X_{ice}}{X_{steam} - X_{ice}} = \frac{\theta_{true}}{100}$
+    \end{sflist}
+  \fitem \textbf{Thermal Expansion:}
+    \begin{sflist}
+      \item Linear ($\alpha$): $\Delta L = \alpha L_1 \Delta\theta$
+      \item Area ($\beta$): $\Delta A = \beta A_1 \Delta\theta$ ($\beta = 2\alpha$)
+      \item Volume ($\gamma$): $\Delta V = \gamma V_1 \Delta\theta$ ($\gamma = 3\alpha$)
+      \item Real Expansion: $\gamma_{real} = \gamma_{apparent} + \gamma_{vessel}$
+    \end{sflist}
+  \fitem \textbf{Heat Energy:}
+    \begin{sflist}
+      \item Specific Heat Capacity ($c$): $Q = mc\Delta\theta$
+      \item Heat Capacity ($C$): $Q = C\Delta\theta$ ($C = mc$)
+      \item Latent Heat: $Q = mL$
+      \item Electrical Heat: $E = Pt = IVt = I^2Rt = \frac{V^2t}{R}$
+    \end{sflist}
+  \fitem \textbf{Gas Laws:}
+    \begin{sflist}
+      \item General Gas Equation: $\frac{P_1V_1}{T_1} = \frac{P_2V_2}{T_2}$ (T in K)
+      \item Ideal Gas Law: $PV = nRT$
+    \end{sflist}
+\end{flist}
+
+%% ========================================================
+%% SECTION 7: WAVES & SOUND
+%% ========================================================
+\secbox{7. WAVES \& SOUND}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem \textbf{General Wave Equation:}
+    \begin{sflist}
+      \item $v = f\lambda$ and $T = \frac{1}{f}$
+      \item Phase difference: $\phi = \frac{2\pi}{\lambda}x$
+    \end{sflist}
+  \fitem \textbf{Stationary (Standing) Waves:}
+    \begin{sflist}
+      \item Adjacent nodes/antinodes = $\frac{\lambda}{2}$
+      \item Node to adjacent antinode = $\frac{\lambda}{4}$
+    \end{sflist}
+  \fitem \textbf{Strings \& Pipes:}
+    \begin{sflist}
+      \item Velocity in string: $v = \sqrt{\frac{T}{m/L}}$
+      \item Open Pipe/Strings: $f_0 = \frac{v}{2L}$. Harmonics: $f_0, 2f_0, 3f_0 \dots$
+      \item Closed Pipe: $f_0 = \frac{v}{4L}$. Harmonics: $f_0, 3f_0, 5f_0 \dots$
+    \end{sflist}
+  \fitem \textbf{Echo \& Beats:}
+    \begin{sflist}
+      \item Distance to cliff: $d = \frac{v \times t}{2}$
+      \item Beat frequency = $|f_1 - f_2|$
+    \end{sflist}
+\end{flist}
+
+%% ========================================================
+%% SECTION 8: OPTICS
+%% ========================================================
+\secbox{8. OPTICS (Light \& Lenses)}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem \textbf{Mirrors:}
+    \begin{sflist}
+      \item Images formed: $n = \frac{360}{\theta} - 1$
+      \item Deviation: $d = 180 - 2i$
+      \item Mirror rotation $\theta \implies$ Reflected ray rotation $2\theta$
+    \end{sflist}
+  \fitem \textbf{Refractive Index ($n$):}
+    \[ n = \frac{\sin i}{\sin r} = \frac{v_{air}}{v_{med}} = \frac{\lambda_{air}}{\lambda_{med}} = \frac{\text{Real Depth}}{\text{Apparent Depth}} \]
+  \fitem \textbf{Critical Angle ($c$):} $\sin c = \frac{1}{n}$
+  \fitem \textbf{Prism Min Deviation ($D_m$):} $n = \frac{\sin(\frac{A + D_m}{2})}{\sin(\frac{A}{2})}$
+  \fitem \textbf{Curved Mirrors \& Lenses:}
+    \begin{sflist}
+      \item Formula: $\frac{1}{f} = \frac{1}{u} + \frac{1}{v}$
+      \item Magnification: $m = \frac{h_i}{h_o} = \frac{v}{u}$
+      \item Power: $P = \frac{1}{f \text{ (m)}}$ (Diopters)
+    \end{sflist}
+\end{flist}
+\trapbox{Real-is-Positive: $f$ is $+$ for Convex Lens/Concave Mirror. $v$ is $+$ for real images.}
+\hackbox{Magnification shortcut: $m = \frac{v - f}{f}$ or $m = \frac{f}{u - f}$}
+
+%% ========================================================
+%% SECTION 9: ELECTROSTATICS
+%% ========================================================
+\secbox{9. ELECTROSTATICS \& CAPACITORS}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem \textbf{Coulomb's Law:} $F = \frac{k q_1 q_2}{r^2}$ ($k = 9 \times 10^9$)
+  \fitem \textbf{Electric Field Intensity ($E$):} $E = \frac{F}{q} = \frac{kq}{r^2} = \frac{V}{d}$
+  \fitem \textbf{Electric Potential ($V$):} $V = \frac{kq}{r}$. Work: $W = qV$
+  \fitem \textbf{Capacitance ($C$):} $C = \frac{Q}{V}$
+    \begin{sflist}
+      \item Parallel plate: $C = \frac{\epsilon_0 A}{d}$. Dielectric: $C = \frac{\epsilon_r \epsilon_0 A}{d}$
+      \item Energy: $E = \frac{1}{2}CV^2 = \frac{1}{2}QV = \frac{Q^2}{2C}$
+    \end{sflist}
+  \fitem \textbf{Capacitor Networks:}
+    \begin{sflist}
+      \item Series: $\frac{1}{C_{tot}} = \sum \frac{1}{C_i}$ ($Q$ same)
+      \item Parallel: $C_{tot} = \sum C_i$ ($V$ same)
+    \end{sflist}
+\end{flist}
+
+%% ========================================================
+%% SECTION 10: CURRENT ELECTRICITY
+%% ========================================================
+\secbox{10. CURRENT ELECTRICITY}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem \textbf{Ohm's Law:} $V = IR$
+  \fitem \textbf{Charge:} $Q = It$ ($n = \frac{Q}{e}$, $e = 1.6 \times 10^{-19}\text{C}$)
+  \fitem \textbf{Resistivity ($\rho$):} $R = \frac{\rho L}{A}$
+  \fitem \textbf{Resistor Networks:}
+    \begin{sflist}
+      \item Series: $R_{tot} = \sum R_i$
+      \item Parallel: $\frac{1}{R_{tot}} = \sum \frac{1}{R_i}$
+    \end{sflist}
+  \fitem \textbf{E.M.F and Internal Resistance ($r$):}
+    \begin{sflist}
+      \item $E = I(R + r)$
+      \item Series Cells: $E_{tot} = \sum E_i$, $r_{tot} = \sum r_i$
+      \item Parallel (Identical): $E_{tot} = E$, $r_{tot} = \frac{r}{n}$
+    \end{sflist}
+  \fitem \textbf{Galvanometer Conversions:}
+    \begin{sflist}
+      \item Ammeter (Shunt $S$): $S = \frac{I_g R_g}{I - I_g}$
+      \item Voltmeter (Multiplier $M$): $M = \frac{V}{I_g} - R_g$
+    \end{sflist}
+\end{flist}
+\trapbox{Stretched Wire: If stretched to $n \times$ length, $R_{new} = n^2 R_{old}$ due to area halving.}
+
+%% ========================================================
+%% SECTION 11: ELECTROMAGNETISM
+%% ========================================================
+\secbox{11. ELECTROMAGNETISM \& AC CIRCUITS}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem \textbf{Magnetic Force:}
+    \begin{sflist}
+      \item Charge: $F = qvB \sin\theta$. Circle: $r = \frac{mv}{qB}$
+      \item Conductor: $F = BIL \sin\theta$
+    \end{sflist}
+  \fitem \textbf{Induction:} $E = -N \frac{\Delta\Phi}{\Delta t}$
+  \fitem \textbf{Transformers:} $\frac{V_s}{V_p} = \frac{N_s}{N_p} = \frac{I_p}{I_s}$
+  \fitem \textbf{Alternating Current (AC):}
+    \begin{sflist}
+      \item $V_{rms} = \frac{V_{pk}}{\sqrt{2}}$, $I_{rms} = \frac{I_{pk}}{\sqrt{2}}$
+      \item $X_L = 2\pi fL$, $X_C = \frac{1}{2\pi fC}$
+      \item Impedance: $Z = \sqrt{R^2 + (X_L - X_C)^2}$
+      \item Resonance: $f_0 = \frac{1}{2\pi\sqrt{LC}}$
+    \end{sflist}
+\end{flist}
+
+%% ========================================================
+%% SECTION 12: MODERN PHYSICS
+%% ========================================================
+\secbox{12. MODERN PHYSICS}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem \textbf{Photon Energy:} $E = hf = \frac{hc}{\lambda}$
+  \fitem \textbf{Photoelectric Equation:} $hf = W_0 + K.E._{max}$
+    \begin{sflist}
+      \item $W_0 = hf_0$, $K.E._{max} = eV_s$
+    \end{sflist}
+  \fitem \textbf{De Broglie Wavelength:} $\lambda = \frac{h}{p} = \frac{h}{mv}$
+  \fitem \textbf{Mass-Energy:} $E = \Delta m c^2$
+  \fitem \textbf{Radioactivity:}
+    \begin{sflist}
+      \item $n = \frac{\text{Total Time}}{T_{1/2}}$
+      \item Amount Remaining = $N_0 \times (\frac{1}{2})^n$
+    \end{sflist}
+\end{flist}
+
+\end{multicols}
+
+\vspace{10pt}
+% CLOSING BOX
+\begin{tcolorbox}[enhanced, colback=hackbg, colframe=hackborder,
+  boxrule=1.5pt, arc=6pt, left=14pt, right=14pt, top=10pt, bottom=10pt]
+{\color{hackborder}\large\bfseries PRO-TIPS FOR SPEED CALCULATIONS}
+\vspace{6pt}
+\begin{enumerate}[leftmargin=20pt, itemsep=6pt, topsep=2pt]
+  \item \textbf{The $10^{-x}$ game:} Always convert prefixes before calculating: milli ($10^{-3}$), micro ($10^{-6}$), nano ($10^{-9}$), pico ($10^{-12}$), kilo ($10^3$), Mega ($10^6$).
+  \item \textbf{Pythagorean Triplets:} If a force is 3N East and 4N North, the resultant is 5N. Know your triplets (3-4-5, 5-12-13, 6-8-10) to save time on vector and impedance ($Z$) questions.
+  \item \textbf{Ratio questions:} If you see "V is proportional to T" and they ask for a new V, you do NOT need to find a constant. Just use $\frac{V_1}{T_1} = \frac{V_2}{T_2}$.
+  \item \textbf{"Stretched Wire" Trap:} If a question says a wire is \textit{drawn out} or \textit{stretched} to twice its length, its resistance becomes \textbf{4 times} its original (not 2 times), because its cross-sectional area halves simultaneously to conserve volume.
+\end{enumerate}
+\vspace{4pt}
+\hfill{\normalsize\color{accentgreen}\textbf{Breathe deep, memorize these core concepts, and trust your preparation. You are going to crush this!}}
+\end{tcolorbox}
+
+\end{document}
