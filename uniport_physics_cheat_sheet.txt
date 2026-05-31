@@ -1,0 +1,195 @@
+This comprehensive Physics revision and formula cheat sheet is designed specifically for students preparing for the Post-UTME Screening Exercise (Sciences, Medicine, and Engineering faculties), with a focus on topics and question types frequently tested at the University of Port Harcourt (UNIPORT).
+
+---
+
+## UNIT 1: MECHANICS
+
+### 1. Linear Motion & Equations of Motion
+For constant acceleration $a$:
+*   **Velocity-Time Relations:**
+    $$v = u + at$$
+    $$v^2 = u^2 + 2as$$
+    $$s = ut + \frac{1}{2}at^2$$
+    $$s = \left(\frac{u + v}{2}\right)t$$
+*   **Vertical Motion under Gravity ($g \approx 9.8 \text{ m/s}^2$ or $10 \text{ m/s}^2$):**
+    *   Going upward: $a = -g$
+    *   Going downward: $a = +g$
+    *   Time to reach maximum height: $t_{\text{up}} = \frac{u}{g}$
+    *   Total time of flight (returning to starting level): $T = \frac{2u}{g}$
+
+### 2. Work, Energy, and Power
+*   **Work Done ($W$):** Measured in Joules (J).
+    $$W = F \cdot s \cdot \cos\theta$$
+    *(where $\theta$ is the angle between the force $F$ and displacement $s$)*
+*   **Work Done by Friction:**
+    $$W_f = F_f \cdot s = \mu R \cdot s = \mu m g s$$
+    *(where $\mu$ is the coefficient of friction and $R = mg$ is the normal reaction)*
+*   **Kinetic Energy ($K.E.$):**
+    $$K.E. = \frac{1}{2}mv^2$$
+*   **Potential Energy ($P.E.$):**
+    $$P.E. = mgh$$
+*   **Power ($P$):** Measured in Watts (W).
+    $$P = \frac{\text{Work done}}{\text{time}} = F \cdot v$$
+    *(Conversion: $1 \text{ HP} \approx 746 \text{ W}$ or $\frac{3}{4} \text{ kW}$)*
+
+### 3. Machines & Mechanical Advantage
+*   **Mechanical Advantage ($M.A.$):**
+    $$M.A. = \frac{\text{Load}}{\text{Effort}}$$
+*   **Velocity Ratio ($V.R.$):**
+    $$V.R. = \frac{\text{Distance moved by Effort}}{\text{Distance moved by Load}}$$
+*   **Efficiency ($\eta$):**
+    $$\eta = \frac{M.A.}{V.R.} \times 100\% = \frac{\text{Work Output}}{\text{Work Input}} \times 100\%$$
+*   **Inclined Plane:**
+    $$V.R. = \frac{1}{\sin\theta} = \frac{\text{Length of plane }(L)}{\text{Height of plane }(h)}$$
+
+### 4. Circular Motion & Gravitation
+*   **Centripetal Force ($F_c$):**
+    $$F_c = \frac{mv^2}{r} = m\omega^2 r = m(2\pi f)^2 r$$
+*   **Newton’s Law of Universal Gravitation:**
+    $$F = \frac{G m_1 m_2}{r^2}$$
+    *(where $G \approx 6.67 \times 10^{-11} \text{ N}\cdot\text{m}^2/\text{kg}^2$)*
+
+### 5. Hydrostatics & Properties of Matter
+*   **Hydrostatic Pressure ($P$):**
+    $$P = P_{\text{atm}} + \rho g h$$
+    *(where $\rho$ is the fluid density, $g$ is acceleration due to gravity, and $h$ is depth)*
+*   **Archimedes' Principle & Relative Density ($R.D.$):**
+    $$\text{Upthrust } (U) = \text{Weight of fluid displaced} = \rho_{\text{fluid}} \cdot V_{\text{submerged}} \cdot g$$
+    $$\text{Relative Density of a Solid} = \frac{\text{Weight in air}}{\text{Loss of weight in water}} = \frac{W_{\text{air}}}{W_{\text{air}} - W_{\text{water}}}$$
+    $$\text{Relative Density of a Liquid} = \frac{\text{Loss of weight in liquid}}{\text{Loss of weight in water}} = \frac{W_{\text{air}} - W_{\text{liquid}}}{W_{\text{air}} - W_{\text{water}}}$$
+*   **Hooke’s Law (Elasticity):**
+    $$F = k e$$
+    *(where $k$ is the stiffness/spring constant, and $e$ is extension)*
+    $$\text{New Length} = \text{Original Length } (L_0) + \text{Extension } (e)$$
+*   **Surface Tension:** Important for understanding why lightweight objects (like a clean, dry steel needle) can float on the surface of water despite being denser than water. Adding detergent or kerosene reduces the surface tension of water, causing the floating object to sink.
+
+---
+
+## UNIT 2: THERMAL PHYSICS
+
+### 1. Gas Laws
+*   **Boyle’s Law (Constant $T$):** $P_1 V_1 = P_2 V_2$
+*   **Charles’s Law (Constant $P$):** $\frac{V_1}{T_1} = \frac{V_2}{T_2}$
+*   **Gay-Lussac’s / Pressure Law (Constant $V$):** $\frac{P_1}{T_1} = \frac{P_2}{T_2}$
+*   **General / Combined Gas Equation:**
+    $$\frac{P_1 V_1}{T_1} = \frac{P_2 V_2}{T_2}$$
+    ***Note:** Always convert temperature to Kelvin ($K = ^\circ\text{C} + 273$). Standard temperature and pressure (s.t.p.) parameters: $T_1 = 273 \text{ K}$, $P_1 = 760 \text{ mmHg}$ or $1.01 \times 10^5 \text{ N/m}^2$.*
+
+### 2. Thermometry
+To calibrate or convert between an arbitrary scale ($X$) and standard scale (e.g., Celsius or Kelvin):
+$$\frac{X_{\text{reading}} - LFP_X}{UFP_X - LFP_X} = \frac{T_{\text{reading}} - LFP_T}{UFP_T - LFP_T}$$
+*(where $LFP$ is the Lower Fixed Point/Ice point and $UFP$ is the Upper Fixed Point/Steam point)*
+
+### 3. Heat Capacities & Thermal Expansion
+*   **Heat Energy ($Q$):**
+    $$Q = m c \Delta\theta \quad \text{(using Specific Heat Capacity, } c\text{)}$$
+    $$Q = C \Delta\theta \quad \text{(using Heat Capacity, } C = mc\text{)}$$
+*   **Linear Thermal Expansion:**
+    $$L_t = L_0(1 + \alpha\Delta\theta) \implies \Delta L = \alpha L_0 \Delta\theta$$
+    *(where $\alpha$ is the coefficient of linear expansion)*
+*   **Thermal Conductivity / Rate of Heat Flow:**
+    $$\frac{Q}{t} = \frac{k A \Delta T}{d}$$
+    *(where $k$ is thermal conductivity, $A$ is cross-sectional area, $d$ is thickness/length, and $\frac{\Delta T}{d}$ is the temperature gradient)*
+
+---
+
+## UNIT 3: WAVES & OPTICS
+
+### 1. Wave Fundamentals
+*   **Wave Equation:**
+    $$v = f \lambda = \frac{\lambda}{T}$$
+*   **Stationary (Standing) Waves:**
+    *   Distance between adjacent nodes (or adjacent antinodes): $\frac{\lambda}{2}$
+    *   Distance between an adjacent node and antinode: $\frac{\lambda}{4}$
+
+### 2. Sound & Resonance
+*   **Harmonics of a Stretched String / Open Pipe:**
+    $$f_n = \frac{n v}{2L} \quad (n = 1, 2, 3 \dots)$$
+*   **Harmonics of a Closed Pipe:**
+    $$f_n = \frac{n v}{4L} \quad (n = 1, 3, 5 \dots \text{ odd harmonics only})$$
+*   **Resonance Column (Closed Tube):**
+    Resonance occurs at lengths: $L_1 = \frac{\lambda}{4}$, $L_2 = \frac{3\lambda}{4}$, $L_3 = \frac{5\lambda}{4}$.
+*   **Speed of Sound in a Solid Bar:**
+    $$v = \sqrt{\frac{Y}{\rho}}$$
+    *(where $Y$ is Young’s Modulus and $\rho$ is density)*
+
+### 3. Geometrical Optics
+*   **Reflection & Refraction:**
+    *   **Snell’s Law:** $n = \frac{\sin i}{\sin r} = \frac{v_1}{v_2} = \frac{\lambda_1}{\lambda_2}$
+    *   **Real and Apparent Depth:** $n = \frac{\text{Real Depth}}{\text{Apparent Depth}}$
+*   **Critical Angle ($c$):**
+    $$\sin c = \frac{1}{n}$$
+*   **Mirror and Lens Formula:**
+    $$\frac{1}{f} = \frac{1}{u} + \frac{1}{v}$$
+    *   *Real-is-Positive Sign Convention:*
+        *   Convex Lens / Concave Mirror: $f$ is positive.
+        *   Concave Lens / Convex Mirror: $f$ is negative.
+        *   Real Image: $v$ is positive.
+        *   Virtual Image: $v$ is negative.
+*   **Magnification ($m$):**
+    $$m = \frac{h_i}{h_o} = \left|\frac{v}{u}\right|$$
+*   **Lens Power ($P$):** Measured in Dioptres (D).
+    $$P = \frac{1}{f \text{ (in meters)}}$$
+
+### 4. Wave Optics & Instruments
+*   **Dispersion:** Splitting of white light into constituent colors (VIBGYOR) due to different wavelengths refracting at different angles. **Violet** has the shortest wavelength and deviates the most; **Red** has the longest wavelength and deviates the least.
+*   **Pinhole Camera:**
+    *   Increasing the size of the pinhole results in a **brighter but blurred** image (due to multiple overlapping image points).
+    *   Magnification: $m = \frac{v}{u} = \frac{\text{Image distance}}{\text{Object distance}}$.
+
+---
+
+## UNIT 4: ELECTRICITY & ELECTROMAGNETISM
+
+### 1. Electrostatic Fields
+*   **Electric Force ($F$):** $F = qE$
+*   **Electric Field Intensity ($E$):** $E = \frac{V}{d}$
+*   **Vector vs. Scalar Quantities:**
+    *   *Vectors:* Electric Field Intensity ($\vec{E}$), Magnetic Field ($\vec{B}$).
+    *   *Scalars:* Electric Charge ($q$), Potential Difference ($V$), Capacitance ($C$), Resistance ($R$).
+
+### 2. Current Electricity
+*   **Ohm's Law:** $V = IR$
+*   **Resistivity:**
+    $$R = \frac{\rho L}{A}$$
+    *   If a wire is stretched to double its length ($L' = 2L$) and its area is halved ($A' = A/2$), the new resistance becomes: $R' = 4R$.
+*   **Electrical Power ($P$):**
+    $$P = IV = I^2 R = \frac{V^2}{R}$$
+*   **Resistors and Capacitors Networks:**
+
+| Component | Series Combination | Parallel Combination |
+| :--- | :--- | :--- |
+| **Resistors** | $R_T = R_1 + R_2 + R_3 \dots$ | $\frac{1}{R_T} = \frac{1}{R_1} + \frac{1}{R_2} \dots$ |
+| **Capacitors** | $\frac{1}{C_T} = \frac{1}{C_1} + \frac{1}{C_2} \dots$ | $C_T = C_1 + C_2 + C_3 \dots$ |
+
+***Note:** The equivalent resistance of resistors connected in parallel is always **less than** the smallest individual resistance in the network.*
+
+### 3. AC Circuits & Electromagnetism
+*   **Reactances:**
+    *   **Inductive Reactance ($X_L$):** $X_L = 2\pi f L$
+    *   **Capacitive Reactance ($X_C$):** $X_C = \frac{1}{2\pi f C}$
+*   **Alternating Current Relations:**
+    $$I_{\text{rms}} = \frac{I_0}{\sqrt{2}} \approx 0.707 I_0$$
+    $$V_{\text{rms}} = \frac{V_0}{\sqrt{2}} \approx 0.707 V_0$$
+*   **Transformers:**
+    *   To reduce energy loss due to Eddy currents, the soft iron core of a transformer is **laminated**.
+    *   Relation: $\frac{V_p}{V_s} = \frac{N_p}{N_s} = \frac{I_s}{I_p}$
+
+---
+
+## UNIT 5: MODERN PHYSICS
+
+### 1. Radioactivity & Decay
+*   **Half-Life ($T_{1/2}$):** The time required for half the unstable nuclei in a sample to decay.
+    $$\text{Fraction Remaining } \left(\frac{N}{N_0}\right) = \left(\frac{1}{2}\right)^n$$
+    $$\text{Number of Half-lives } (n) = \frac{\text{Total Time } (t)}{\text{Half-life } (T_{1/2})}$$
+
+### 2. Quantum & Atomic Physics
+*   **Einstein's Mass-Energy Equivalence:**
+    $$E = m c^2$$
+    *(where $c = 3.0 \times 10^8 \text{ m/s}$)*
+*   **Photoelectric Equation:**
+    $$K.E._{\text{max}} = hf - W_0$$
+    *(where $h \approx 6.63 \times 10^{-34} \text{ J}\cdot\text{s}$, $f$ is frequency, and $W_0$ is the work function of the metal surface)*
+*   **Thermionic Emission:** The process by which free electrons escape from the surface of a metal when heat energy is supplied.
+*   **Discharge Tubes:** Conduct electricity through gases at **very low pressure** and high voltage.

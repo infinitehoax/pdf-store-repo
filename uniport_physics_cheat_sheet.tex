@@ -1,0 +1,317 @@
+%! TEX program = xelatex
+\documentclass[11pt,a4paper]{article}
+
+\usepackage{fontspec}
+\setmainfont{Poppins}[
+  UprightFont    = *-Regular,
+  BoldFont       = *-Bold,
+  ItalicFont     = *-Italic,
+  BoldItalicFont = *-BoldItalic,
+  Path           = ./fonts/,
+  Extension      = .ttf
+]
+\usepackage{unicode-math}
+\usepackage[a4paper, top=2cm, bottom=2cm, left=1.8cm, right=1.8cm, columnsep=1.2cm]{geometry}
+\usepackage{multicol}
+\usepackage[dvipsnames,svgnames,table]{xcolor}
+
+\definecolor{jambblue}{HTML}{1A237E}
+\definecolor{accentgreen}{HTML}{00695C}
+\definecolor{accentorange}{HTML}{E65100}
+\definecolor{accentpurple}{HTML}{4A148C}
+\definecolor{accentred}{HTML}{B71C1C}
+\definecolor{sectionbg1}{HTML}{E8EAF6}
+\definecolor{sectionbg2}{HTML}{E0F2F1}
+\definecolor{sectionbg3}{HTML}{FFF3E0}
+\definecolor{sectionbg4}{HTML}{F3E5F5}
+\definecolor{sectionbg5}{HTML}{FCE4EC}
+\definecolor{hackbg}{HTML}{F1F8E9}
+\definecolor{hackborder}{HTML}{558B2F}
+\definecolor{trapbg}{HTML}{FFF3E0}
+\definecolor{trapborder}{HTML}{E65100}
+
+\usepackage{tcolorbox}
+\tcbuselibrary{skins, breakable, most}
+\usepackage{tikz}
+\usepackage{amsmath, amssymb}
+\usepackage{enumitem}
+\usepackage{parskip}
+\usepackage{microtype}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+
+% Section header box
+\newcounter{seccnt}
+\newcommand{\secbox}[3]{%
+  \stepcounter{seccnt}
+  \vspace{6pt}
+  \begin{tcolorbox}[
+    enhanced, colback=#3, colframe=#2, boxrule=0pt, leftrule=5pt,
+    arc=4pt, left=8pt, right=6pt, top=5pt, bottom=5pt,
+  ]
+  {\color{#2}\small\bfseries #1}
+  \end{tcolorbox}%
+  \vspace{2pt}
+}
+
+% Formula list
+\newenvironment{flist}{%
+  \begin{itemize}[leftmargin=14pt, itemsep=5pt, topsep=4pt, parsep=0pt,
+    label={\color{jambblue}$\blacktriangleright$}]
+}{\end{itemize}\vspace{4pt}}
+
+% Sub-item list
+\newenvironment{sflist}{%
+  \begin{itemize}[leftmargin=16pt, itemsep=3pt, topsep=3pt, parsep=0pt,
+    label={\color{gray!70}$\bullet$}]
+}{\end{itemize}}
+
+\newcommand{\fitem}{\item}
+
+% Hack box
+\newcommand{\hackbox}[1]{%
+  \vspace{4pt}
+  \begin{tcolorbox}[enhanced, colback=hackbg, colframe=hackborder,
+    boxrule=1pt, arc=3pt, left=8pt, right=6pt, top=4pt, bottom=4pt]
+  {\color{hackborder}\small\bfseries HACK:} \small #1
+  \end{tcolorbox}
+  \vspace{2pt}
+}
+
+% Trap box
+\newcommand{\trapbox}[1]{%
+  \vspace{4pt}
+  \begin{tcolorbox}[enhanced, colback=trapbg, colframe=trapborder,
+    boxrule=1pt, arc=3pt, left=8pt, right=6pt, top=4pt, bottom=4pt]
+  {\color{trapborder}\small\bfseries TRAP:} \small #1
+  \end{tcolorbox}
+  \vspace{2pt}
+}
+
+\begin{document}
+\pagestyle{empty}
+
+% TITLE BANNER
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=8pt,
+  boxrule=0pt, left=14pt, right=14pt, top=12pt, bottom=12pt]
+\begin{center}
+  {\color{white}\LARGE\bfseries PHYSICS REVISION \& FORMULA CHEAT SHEET}\\[5pt]
+  {\color{white!75!jambblue}\normalsize Prepared for UNIPORT Post-UTME Screening Exercise}
+\end{center}
+\end{tcolorbox}
+
+\vspace{5pt}
+{\small This comprehensive Physics revision and formula cheat sheet is designed specifically for students preparing for the Post-UTME Screening Exercise (Sciences, Medicine, and Engineering faculties), with a focus on topics and question types frequently tested at the University of Port Harcourt (UNIPORT).}
+
+\vspace{10pt}
+\begin{multicols}{2}
+
+% UNIT 1: MECHANICS
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=5pt,
+  boxrule=0pt, left=10pt, right=10pt, top=6pt, bottom=6pt]
+{\color{white}\normalsize\bfseries UNIT 1: MECHANICS}
+\end{tcolorbox}
+
+\secbox{1. Linear Motion \& Equations}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem \textbf{Constant acceleration $a$:}
+    \[ v = u + at \]
+    \[ v^2 = u^2 + 2as \]
+    \[ s = ut + \frac{1}{2}at^2 \]
+    \[ s = \left(\frac{u + v}{2}\right)t \]
+  \fitem \textbf{Vertical Motion under Gravity:}
+    \begin{sflist}
+      \item Upward: $a = -g$
+      \item Downward: $a = +g$
+      \item Time to max height: $t_{\text{up}} = \dfrac{u}{g}$
+      \item Total time of flight: $T = \dfrac{2u}{g}$
+    \end{sflist}
+\end{flist}
+
+\secbox{2. Work, Energy, and Power}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem \textbf{Work Done ($W$):} $W = F \cdot s \cdot \cos\theta$
+  \fitem \textbf{Work Done by Friction:}
+    \[ W_f = F_f \cdot s = \mu R \cdot s = \mu m g s \]
+  \fitem \textbf{Kinetic Energy ($K.E.$):} $K.E. = \dfrac{1}{2}mv^2$
+  \fitem \textbf{Potential Energy ($P.E.$):} $P.E. = mgh$
+  \fitem \textbf{Power ($P$):} $P = \dfrac{\text{Work}}{\text{time}} = F \cdot v$
+\end{flist}
+\hackbox{1 HP $\approx$ 746 W or $\frac{3}{4}$ kW.}
+
+\secbox{3. Machines \& Mechanical Advantage}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem \textbf{Mechanical Advantage:} $M.A. = \dfrac{\text{Load}}{\text{Effort}}$
+  \fitem \textbf{Velocity Ratio:} $V.R. = \dfrac{d_{\text{effort}}}{d_{\text{load}}}$
+  \fitem \textbf{Efficiency ($\eta$):}
+    \[ \eta = \frac{M.A.}{V.R.} \times 100\% = \frac{\text{Work Output}}{\text{Work Input}} \times 100\% \]
+  \fitem \textbf{Inclined Plane:}
+    \[ V.R. = \frac{1}{\sin\theta} = \frac{\text{Length }(L)}{\text{Height }(h)} \]
+\end{flist}
+
+\secbox{4. Circular Motion \& Gravitation}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem \textbf{Centripetal Force ($F_c$):}
+    \[ F_c = \frac{mv^2}{r} = m\omega^2 r = m(2\pi f)^2 r \]
+  \fitem \textbf{Newton’s Law of Gravitation:}
+    \[ F = \frac{G m_1 m_2}{r^2} \]
+\end{flist}
+\hackbox{$G \approx 6.67 \times 10^{-11} \text{ N}\cdot\text{m}^2/\text{kg}^2$}
+
+\secbox{5. Hydrostatics \& Matter}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem \textbf{Hydrostatic Pressure ($P$):} $P = P_{\text{atm}} + \rho g h$
+  \fitem \textbf{Archimedes' Principle:}
+    \[ U = \text{Weight of displaced fluid} = \rho_{\text{fl}} \cdot V_{\text{sb}} \cdot g \]
+  \fitem \textbf{Relative Density ($R.D.$):}
+    \begin{sflist}
+      \item Solid: $\frac{W_{\text{air}}}{W_{\text{air}} - W_{\text{water}}}$
+      \item Liquid: $\frac{W_{\text{air}} - W_{\text{liquid}}}{W_{\text{air}} - W_{\text{water}}}$
+    \end{sflist}
+  \fitem \textbf{Hooke’s Law:} $F = k e$
+  \fitem \textbf{Surface Tension:} Reduced by adding detergent or kerosene.
+\end{flist}
+
+% UNIT 2: THERMAL PHYSICS
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=5pt,
+  boxrule=0pt, left=10pt, right=10pt, top=6pt, bottom=6pt]
+{\color{white}\normalsize\bfseries UNIT 2: THERMAL PHYSICS}
+\end{tcolorbox}
+
+\secbox{1. Gas Laws}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem \textbf{Boyle’s Law ($T$ const):} $P_1 V_1 = P_2 V_2$
+  \fitem \textbf{Charles’s Law ($P$ const):} $\dfrac{V_1}{T_1} = \dfrac{V_2}{T_2}$
+  \fitem \textbf{Pressure Law ($V$ const):} $\dfrac{P_1}{T_1} = \dfrac{P_2}{T_2}$
+  \fitem \textbf{Combined Gas Equation:}
+    \[ \frac{P_1 V_1}{T_1} = \frac{P_2 V_2}{T_2} \]
+\end{flist}
+\trapbox{Always convert temperature to Kelvin ($K = ^\circ\text{C} + 273$).}
+
+\secbox{2. Thermometry}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem \textbf{Scale Conversion:}
+    \[ \frac{X_{\text{rd}} - LFP_X}{UFP_X - LFP_X} = \frac{T_{\text{rd}} - LFP_T}{UFP_T - LFP_T} \]
+\end{flist}
+
+\secbox{3. Heat \& Expansion}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem \textbf{Heat Energy ($Q$):} $Q = mc\Delta\theta = C\Delta\theta$
+  \fitem \textbf{Linear Expansion:} $L_t = L_0(1 + \alpha\Delta\theta)$
+  \fitem \textbf{Heat Flow Rate:} $\dfrac{Q}{t} = \dfrac{kA\Delta T}{d}$
+\end{flist}
+
+% UNIT 3: WAVES \& OPTICS
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=5pt,
+  boxrule=0pt, left=10pt, right=10pt, top=6pt, bottom=6pt]
+{\color{white}\normalsize\bfseries UNIT 3: WAVES \& OPTICS}
+\end{tcolorbox}
+
+\secbox{1. Wave Fundamentals}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem \textbf{Wave Equation:} $v = f \lambda = \dfrac{\lambda}{T}$
+  \fitem \textbf{Stationary Waves:}
+    \begin{sflist}
+      \item Node to Node: $\lambda/2$
+      \item Node to Antinode: $\lambda/4$
+    \end{sflist}
+\end{flist}
+
+\secbox{2. Sound \& Resonance}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem \textbf{Stretched String / Open Pipe:} $f_n = \dfrac{nv}{2L}$
+  \fitem \textbf{Closed Pipe:} $f_n = \dfrac{nv}{4L}$ ($n$ is odd)
+  \fitem \textbf{Resonance (Closed Tube):} $L_1 = \dfrac{\lambda}{4}, L_2 = \dfrac{3\lambda}{4}$
+  \fitem \textbf{Speed in Solid Bar:} $v = \sqrt{\dfrac{Y}{\rho}}$
+\end{flist}
+
+\secbox{3. Geometrical Optics}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem \textbf{Snell’s Law:} $n = \dfrac{\sin i}{\sin r} = \dfrac{v_1}{v_2} = \dfrac{\lambda_1}{\lambda_2}$
+  \fitem \textbf{Refractive Index:} $n = \dfrac{\text{Real Depth}}{\text{Apparent Depth}}$
+  \fitem \textbf{Critical Angle:} $\sin c = \dfrac{1}{n}$
+  \fitem \textbf{Mirror/Lens Formula:} $\dfrac{1}{f} = \dfrac{1}{u} + \dfrac{1}{v}$
+  \fitem \textbf{Magnification:} $m = \dfrac{h_i}{h_o} = \left|\dfrac{v}{u}\right|$
+  \fitem \textbf{Lens Power:} $P = \dfrac{1}{f \text{ (m)}}$
+\end{flist}
+\trapbox{Real-is-positive: $f$ is positive for convex lens/concave mirror.}
+
+\secbox{4. Wave Optics}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem \textbf{Dispersion:} Violet deviates most (short $\lambda$), Red deviates least (long $\lambda$).
+  \fitem \textbf{Pinhole Camera:} Larger hole $\to$ brighter but blurred image.
+\end{flist}
+
+% UNIT 4: ELECTRICITY
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=5pt,
+  boxrule=0pt, left=10pt, right=10pt, top=6pt, bottom=6pt]
+{\color{white}\normalsize\bfseries UNIT 4: ELECTRICITY}
+\end{tcolorbox}
+
+\secbox{1. Electrostatic Fields}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem \textbf{Electric Force:} $F = qE$
+  \fitem \textbf{Field Intensity:} $E = \dfrac{V}{d}$
+  \fitem \textbf{Vectors:} $\vec{E}$, $\vec{B}$. \textbf{Scalars:} $q, V, C, R$.
+\end{flist}
+
+\secbox{2. Current Electricity}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem \textbf{Ohm's Law:} $V = IR$
+  \fitem \textbf{Resistivity:} $R = \dfrac{\rho L}{A}$
+  \fitem \textbf{Electrical Power:} $P = IV = I^2 R = \dfrac{V^2}{R}$
+  \fitem \textbf{Networks:}
+    \begin{sflist}
+      \item $R$ Series: $R_T = \sum R_i$
+      \item $R$ Parallel: $1/R_T = \sum 1/R_i$
+      \item $C$ Series: $1/C_T = \sum 1/C_i$
+      \item $C$ Parallel: $C_T = \sum C_i$
+    \end{sflist}
+\end{flist}
+\hackbox{Parallel $R_T$ is always less than the smallest individual $R$.}
+
+\secbox{3. AC \& Electromagnetism}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem \textbf{Reactance:} $X_L = 2\pi f L$, $X_C = \dfrac{1}{2\pi f C}$
+  \fitem \textbf{RMS Values:} $V_{\text{rms}} = V_0/\sqrt{2} \approx 0.707 V_0$
+  \fitem \textbf{Transformers:} $\dfrac{V_p}{V_s} = \dfrac{N_p}{N_s} = \dfrac{I_s}{I_p}$
+\end{flist}
+\hackbox{Laminate soft iron core to reduce Eddy currents.}
+
+% UNIT 5: MODERN PHYSICS
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=5pt,
+  boxrule=0pt, left=10pt, right=10pt, top=6pt, bottom=6pt]
+{\color{white}\normalsize\bfseries UNIT 5: MODERN PHYSICS}
+\end{tcolorbox}
+
+\secbox{1. Radioactivity}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem \textbf{Half-Life ($T_{1/2}$):}
+    \[ \frac{N}{N_0} = \left(\frac{1}{2}\right)^n, \quad n = \frac{t}{T_{1/2}} \]
+\end{flist}
+
+\secbox{2. Quantum \& Atomic}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem \textbf{Mass-Energy:} $E = mc^2$
+  \fitem \textbf{Photoelectric:} $K.E._{\text{max}} = hf - W_0$
+  \fitem \textbf{Thermionic Emission:} Electrons escape metal via heat.
+  \fitem \textbf{Discharge Tubes:} Electricity through gases at \textbf{low pressure}.
+\end{flist}
+
+\end{multicols}
+
+\vspace{5pt}
+\begin{tcolorbox}[enhanced, colback=hackbg, colframe=hackborder,
+  boxrule=1.5pt, arc=6pt, left=14pt, right=14pt, top=10pt, bottom=10pt]
+{\color{hackborder}\large\bfseries Final Tips for UNIPORT Post-UTME}
+\vspace{6pt}
+\begin{enumerate}[leftmargin=20pt, itemsep=6pt, topsep=2pt]
+  \item \textbf{Units Matter:} Always check if units are in SI (meters, kilograms, seconds) before calculating.
+  \item \textbf{Constants:} Memorize basic constants like $g$, $c$, and common refractive indices.
+  \item \textbf{Time Management:} Speed and accuracy are key. Don't spend too long on one calculation.
+\end{enumerate}
+\vspace{4pt}
+\hfill{\normalsize\color{accentgreen}\textbf{Success is where preparation meets opportunity!}}
+\end{tcolorbox}
+
+\end{document}
