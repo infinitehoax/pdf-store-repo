@@ -1,0 +1,1459 @@
+%! TEX program = xelatex
+\documentclass[11pt,a4paper]{article}
+
+\usepackage{fontspec}
+\setmainfont{Poppins}[
+  UprightFont    = *-Regular,
+  BoldFont       = *-Bold,
+  ItalicFont     = *-Italic,
+  BoldItalicFont = *-BoldItalic,
+  Path           = ./fonts/,
+  Extension      = .ttf
+]
+\usepackage[a4paper, top=2cm, bottom=2cm, left=1.5cm, right=1.5cm, columnsep=1cm]{geometry}
+\usepackage{multicol}
+\usepackage[dvipsnames,svgnames,table]{xcolor}
+
+\definecolor{jambblue}{HTML}{1A237E}
+\definecolor{accentgreen}{HTML}{00695C}
+\definecolor{accentorange}{HTML}{E65100}
+\definecolor{accentpurple}{HTML}{4A148C}
+\definecolor{accentred}{HTML}{B71C1C}
+\definecolor{sectionbg1}{HTML}{E8EAF6}
+\definecolor{sectionbg2}{HTML}{E0F2F1}
+\definecolor{sectionbg3}{HTML}{FFF3E0}
+\definecolor{sectionbg4}{HTML}{F3E5F5}
+\definecolor{sectionbg5}{HTML}{FCE4EC}
+\definecolor{hackbg}{HTML}{F1F8E9}
+\definecolor{hackborder}{HTML}{558B2F}
+\definecolor{trapbg}{HTML}{FFF3E0}
+\definecolor{trapborder}{HTML}{E65100}
+
+\usepackage{tcolorbox}
+\tcbuselibrary{skins, breakable, most}
+\usepackage{amsmath, amsfonts, amssymb}
+\usepackage{enumitem}
+\usepackage{parskip}
+\usepackage{microtype}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+
+% Section header box
+\newcounter{seccnt}
+\newcommand{\secbox}[3]{%
+  \stepcounter{seccnt}
+  \vspace{6pt}
+  \begin{tcolorbox}[
+    enhanced, colback=#3, colframe=#2, boxrule=0pt, leftrule=5pt,
+    arc=4pt, left=8pt, right=6pt, top=5pt, bottom=5pt, breakable
+  ]
+  {\color{#2}\small\bfseries #1}
+  \end{tcolorbox}%
+  \vspace{2pt}
+}
+
+% Formula list
+\newenvironment{flist}{%
+  \begin{itemize}[leftmargin=14pt, itemsep=5pt, topsep=4pt, parsep=0pt,
+    label={\color{jambblue}$\blacktriangleright$}]
+}{\end{itemize}\vspace{4pt}}
+
+% Sub-item list
+\newenvironment{sflist}{%
+  \begin{itemize}[leftmargin=16pt, itemsep=3pt, topsep=3pt, parsep=0pt,
+    label={\color{gray!70}$\bullet$}]
+}{\end{itemize}}
+
+\newcommand{\fitem}{\item}
+
+% Hack box
+\newcommand{\hackbox}[1]{%
+  \vspace{4pt}
+  \begin{tcolorbox}[enhanced, colback=hackbg, colframe=hackborder,
+    boxrule=1pt, arc=3pt, left=8pt, right=6pt, top=4pt, bottom=4pt, breakable]
+  {\color{hackborder}\small\bfseries EXPLANATION:} \small #1
+  \end{tcolorbox}
+  \vspace{2pt}
+}
+
+% Trap box
+\newcommand{\trapbox}[1]{%
+  \vspace{4pt}
+  \begin{tcolorbox}[enhanced, colback=trapbg, colframe=trapborder,
+    boxrule=1pt, arc=3pt, left=8pt, right=6pt, top=4pt, bottom=4pt, breakable]
+  {\color{trapborder}\small\bfseries ANSWER:} \small #1
+  \end{tcolorbox}
+  \vspace{2pt}
+}
+
+\begin{document}
+\pagestyle{empty}
+
+% TITLE BANNER
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=8pt,
+  boxrule=0pt, left=14pt, right=14pt, top=12pt, bottom=12pt]
+\begin{center}
+  {\color{white}\LARGE\bfseries UNIPORT POST-UTME PHYSICS}\\[5pt]
+  {\color{white!75!jambblue}\normalsize 100+ Predicted Past Questions \& Detailed Solutions}
+\end{center}
+\end{tcolorbox}
+
+\vspace{10pt}
+\begin{multicols}{2}
+\secbox{Question 1}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem When the size of the hole of a pin-hole camera is increased, the result is
+  \begin{sflist}
+    \item A. a blurred image
+    \item B. magnified image
+    \item C. correction for chromatic aberration
+    \item D. sharper focus of the image
+  \end{sflist}
+\end{flist}
+\trapbox{A. a blurred image}
+\hackbox{A larger hole acts like multiple pinholes combined, producing overlapping images that blur the final picture.}
+
+\secbox{Question 2}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem The mechanical advantage of an inclined plane depends on:
+  \begin{sflist}
+    \item A. its length
+    \item B. its height
+    \item C. the product of its height and length
+    \item D. the ratio of its length to its height
+  \end{sflist}
+\end{flist}
+\trapbox{D. the ratio of its length to its height}
+\hackbox{For an inclined plane, Mechanical Advantage (MA) or Velocity Ratio (VR) $= 1/\sin\theta = \text{Length of the plane} / \text{Height of the plane}$.}
+
+\secbox{Question 3}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem On dispersing white light with spectrometer, the component with the shortest wavelength is
+  \begin{sflist}
+    \item A. orange
+    \item B. green
+    \item C. violet
+    \item D. red
+  \end{sflist}
+\end{flist}
+\trapbox{C. violet}
+\hackbox{In the visible light spectrum (ROYGBIV), red has the longest wavelength and violet has the shortest.}
+
+\secbox{Question 4}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem One of these is a vector
+  \begin{sflist}
+    \item A. electric charge
+    \item B. electric field
+    \item C. electric potential difference
+    \item D. electric capacitance
+  \end{sflist}
+\end{flist}
+\trapbox{B. electric field}
+\hackbox{Electric field (intensity) has both magnitude and direction. Charge, potential difference, and capacitance are scalar quantities.}
+
+\secbox{Question 5}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem Surface tension is important in
+  \begin{sflist}
+    \item A. the floating of a ship in water
+    \item B. the floating of a dry needle in water
+    \item C. the floating of a balloon in air
+    \item D. the diffusion of a sugar solution across a membrane
+  \end{sflist}
+\end{flist}
+\trapbox{B. the floating of a dry needle in water}
+\hackbox{A ship floats due to Archimedes' principle (buoyancy), but a small dry steel needle floats due to the "skin" created by the surface tension of water.}
+
+\secbox{Question 6}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem Thermionic emission is the process by which
+  \begin{sflist}
+    \item A. $\alpha$-rays are produced
+    \item B. x-rays are produced
+    \item C. $\gamma$-rays are produced
+    \item D. electrons leave hot element
+  \end{sflist}
+\end{flist}
+\trapbox{D. electrons leave hot element}
+\hackbox{Thermionic emission refers to the release of electrons from a metal's surface when it is heated to a high temperature.}
+
+\secbox{Question 7}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem Conveyor belt have rough surface in order to
+  \begin{sflist}
+    \item A. make them carry load
+    \item B. make them strong
+    \item C. protect them when loads are on them
+    \item D. make them slip less
+  \end{sflist}
+\end{flist}
+\trapbox{D. make them slip less}
+\hackbox{Rough surfaces increase friction. Higher friction prevents the belt from slipping on the rollers or the loads from sliding off the belt.}
+
+\secbox{Question 8}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem Most of the gas in a discharge tube is pumped out so that electricity is conducted at
+  \begin{sflist}
+    \item A. high pressure
+    \item B. low pressure
+    \item C. low voltage
+    \item D. steady voltage
+  \end{sflist}
+\end{flist}
+\trapbox{B. low pressure}
+\hackbox{Gases are typically excellent insulators. They only conduct electricity effectively in a discharge tube when the pressure is significantly lowered (alongside applying a high voltage).}
+
+\secbox{Question 9}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem The ground is cold at night because
+  \begin{sflist}
+    \item A. sun no longer shines
+    \item B. atmosphere reflects the sun's energy at night
+    \item C. atmosphere absorbs the sun's energy at night
+    \item D. earth radiates heat to the atmosphere at night
+  \end{sflist}
+\end{flist}
+\trapbox{D. earth radiates heat to the atmosphere at night}
+\hackbox{Without the incoming radiation from the sun, the Earth continuously emits (radiates) infrared heat out into the atmosphere and space, causing the ground to cool.}
+
+\secbox{Question 10}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem If the refractive index of a medium in air is 2.0. what is the critical angle for this medium?
+  \begin{sflist}
+    \item A. 30$^{\circ}$
+    \item B. 42$^{\circ}$
+    \item C. 45$^{\circ}$
+    \item D. 50$^{\circ}$
+  \end{sflist}
+\end{flist}
+\trapbox{A. 30$^{\circ}$}
+\hackbox{$\sin(c) = 1/n$. Therefore, $\sin(c) = 1/2.0 = 0.5$. The angle whose sine is 0.5 is $30^{\circ}$.}
+
+\secbox{Question 11}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem A ball is thrown vertically upwards from the ground with an initial velocity of 50m/s. what is the total time spent by the ball in the air.
+  \begin{sflist}
+    \item A. 2.5s
+    \item B. 5.0s
+    \item C. 10.0s
+    \item D. 15.0s
+  \end{sflist}
+\end{flist}
+\trapbox{C. 10.0s}
+\hackbox{Time to reach maximum height $t = u/g = 50/10 = 5.0\text{ s}$. Total time of flight = $2t = 2 \times 5.0 = 10.0\text{ s}$.}
+
+\secbox{Question 12}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem A body of mass 60g appears to have a mass of 39g when totally immersed in oil and appears to have a mass 36g when totally immersed in water. Calculate the relative density of oil.
+  \begin{sflist}
+    \item A. 8/7
+    \item B. 13/12
+    \item C. 12/13
+    \item D. 7/8
+  \end{sflist}
+\end{flist}
+\trapbox{D. 7/8}
+\hackbox{Relative Density of Liquid = (Apparent loss in liquid) / (Apparent loss in water) $= (60 - 39) / (60 - 36) = 21 / 24 = 7 / 8$.}
+
+\secbox{Question 13}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem Two resistors $R_1$ and $R_2$ are connected in parallel, $R_2$ being greater than $R_1$. The combined resistance is
+  \begin{sflist}
+    \item A. less than $R_1$
+    \item B. greater than $R_2$
+    \item C. the sum of $R_1$ and $R_2$
+    \item D. the difference of $R_1$ and $R_2$
+  \end{sflist}
+\end{flist}
+\trapbox{A. less than $R_1$}
+\hackbox{In a parallel circuit, the equivalent resistance is ALWAYS strictly less than the smallest individual resistance present in the combination.}
+
+\secbox{Question 14}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem Two capacitances of 6$\mu$F and 8$\mu$F are connected in series. What additional capacitance must be connected in series with this combination to give a total of 3$\mu$F?
+  \begin{sflist}
+    \item A. 3$\mu$F
+    \item B. 16$\mu$F
+    \item C. 24$\mu$F
+    \item D. 30$\mu$F
+  \end{sflist}
+\end{flist}
+\trapbox{C. 24$\mu$F}
+\hackbox{For series capacitors: $1/C_T = 1/C_1 + 1/C_2 + 1/C_3$. $1/3 = 1/6 + 1/8 + 1/x \implies 1/x = 1/3 - 1/6 - 1/8 = 1/24$. Thus, $x = 24\mu$F.}
+
+\secbox{Question 15}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem The upper and lower fixed points of thermometer T are 90 and 10 respectively. Determine the temperature on the Kelvin scale when the reading on T is 30.
+  \begin{sflist}
+    \item A. 25K
+    \item B. 298K
+    \item C. 80K
+    \item D. 303K
+  \end{sflist}
+\end{flist}
+\trapbox{B. 298K}
+\hackbox{Interpolation: $(30 - 10) / (90 - 10) = C / 100 \implies 20 / 80 = C / 100 \implies C = 25^{\circ}$C. Kelvin: $25 + 273 = 298$ K.}
+
+\secbox{Question 16}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem If a copper has a heat capacity of 80J/$^{\circ}$C and specific heat capacity of 400J/kgK. Calculate its mass.
+  \begin{sflist}
+    \item A. 0.20kg
+    \item B. 320kg
+    \item C. 20.0kg
+    \item D. 0.02kg
+  \end{sflist}
+\end{flist}
+\trapbox{A. 0.20kg}
+\hackbox{Heat capacity $H = m \times c \implies m = H / c = 80 / 400 = 0.20$ kg.}
+
+\secbox{Question 17}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem An object of height 12.0cm is placed 24cm from a pinhole camera, if the image distance from the pinhole is 10.0cm, calculate the image height.
+  \begin{sflist}
+    \item A. 12.0cm
+    \item B. 5.0cm
+    \item C. 120.0cm
+    \item D. 120.0m
+  \end{sflist}
+\end{flist}
+\trapbox{B. 5.0cm}
+\hackbox{Magnification $m = v / u = \text{Image height} / \text{Object height} \implies 10 / 24 = I / 12 \implies I = 5.0$ cm.}
+
+\secbox{Question 18}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem Calculate the minimum value of the refractive index of a 45$^{\circ}$ prism which is used to turn a beam of light by total internal reflection through 90$^{\circ}$.
+  \begin{sflist}
+    \item A. 1
+    \item B. 1.50
+    \item C. 1.41
+    \item D. 1.20
+  \end{sflist}
+\end{flist}
+\trapbox{C. 1.41}
+\hackbox{$n = 1/\sin(c) \implies n = 1/\sin(45^{\circ}) = 1/0.7071 \approx 1.41$.}
+
+\secbox{Question 19}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem A wave of frequency 75Hz form a stationary pattern in a medium where the distance between adjacent nodes is 2.0cm. What is the velocity of the wave?
+  \begin{sflist}
+    \item A. 3m/s
+    \item B. 30m/s
+    \item C. 300m/s
+    \item D. 0.3m/s
+  \end{sflist}
+\end{flist}
+\trapbox{A. 3m/s}
+\hackbox{Node distance = $\lambda/2 = 2.0\text{ cm} \implies \lambda = 4.0\text{ cm} = 0.04$ m. $v = f\lambda = 75 \times 0.04 = 3$ m/s.}
+
+\secbox{Question 20}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem A body falls freely under gravity ($g = 9.8$m/s$^2$) from a height of 10m on top of a platform. Its velocity on reaching the platform is
+  \begin{sflist}
+    \item A. 7848m/s
+    \item B. 14m/s
+    \item C. 78m/s
+    \item D. 27.78m/s
+  \end{sflist}
+\end{flist}
+\trapbox{B. 14m/s}
+\hackbox{$v^2 = u^2 + 2gs = 0 + 2(9.8)(10) = 196 \implies v = 14$ m/s.}
+
+\secbox{Question 21}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem A hydrometer is an instrument used for measuring the
+  \begin{sflist}
+    \item A. depth of water in a vessel
+    \item B. relative density of a liquid by method of flotation
+    \item C. relative density of a liquid by finding the apparent loss in weight
+    \item D. relative humidity of the atmosphere
+  \end{sflist}
+\end{flist}
+\trapbox{B. relative density of a liquid by method of flotation}
+\hackbox{Hydrometers use the principle of flotation (buoyancy) to determine relative density.}
+
+\secbox{Question 22}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem A bead traveling on a straight wire is brought to rest at 0.2m by friction. If the mass of the bead is 0.01kg and the coefficient of friction between the bead and the wire is 0.1. Determine the work done by friction.
+  \begin{sflist}
+    \item A. $2 \times 10^{-4}$ J
+    \item B. $2 \times 10^{-3}$ J
+    \item C. $2 \times 10^{1}$ J
+    \item D. $2 \times 10^{2}$ J
+  \end{sflist}
+\end{flist}
+\trapbox{B. $2 \times 10^{-3}$ J}
+\hackbox{$F = \mu mg = 0.1(0.01)(10) = 0.01$ N. $W = Fd = 0.01(0.2) = 0.002 = 2 \times 10^{-3}$ J.}
+
+\secbox{Question 23}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem A machine whose efficiency is 60\% has a velocity ratio of 5. if a force of 500N is applied to lift a load of P(N), what is the magnitude of P?
+  \begin{sflist}
+    \item A. 750N
+    \item B. 4166N
+    \item C. 500N
+    \item D. 1500N
+  \end{sflist}
+\end{flist}
+\trapbox{D. 1500N}
+\hackbox{Eff = $MA/VR \implies 0.6 = MA/5 \implies MA = 3$. $MA = L/E \implies 3 = P/500 \implies P = 1500$ N.}
+
+\secbox{Question 24}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem A mass of gas at 7$^{\circ}$C and 70cm of mercury has a volume of 1200cm$^3$. determine its volume at 27$^{\circ}$C and a pressure at 75cm of mercury
+  \begin{sflist}
+    \item A. 1200cm$^3$
+    \item B. 1378cm$^3$
+    \item C. 4320cm$^3$
+    \item D. 4629cm$^3$
+  \end{sflist}
+\end{flist}
+\trapbox{A. 1200cm$^3$}
+\hackbox{$P_1V_1/T_1 = P_2V_2/T_2 \implies (70 \times 1200)/280 = (75 \times V_2)/300 \implies V_2 = 1200$ cm$^3$.}
+
+\secbox{Question 25}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem A motor tyre is inflated to pressure of $2.0 \times 10^5$ N/m$^2$ when the temperature of air is 27$^{\circ}$C. What will be the pressure at 87$^{\circ}$C assuming the volume does not change?
+  \begin{sflist}
+    \item A. $2.6 \times 10^{-5}$ N/m$^2$
+    \item B. $2.4 \times 10^5$ N/m$^2$
+    \item C. $2.2 \times 10^{-5}$ N/m$^2$
+    \item D. $1.3 \times 10^{-5}$ N/m$^2$
+  \end{sflist}
+\end{flist}
+\trapbox{B. $2.4 \times 10^5$ N/m$^2$}
+\hackbox{$P_1/T_1 = P_2/T_2 \implies (2.0 \times 10^5)/300 = P_2/360 \implies P_2 = 2.4 \times 10^5$ N/m$^2$.}
+
+\secbox{Question 26}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem A beam of light is incident from air to water at an angle of 30$^{\circ}$ to the normal. Find the angle of refraction if the refractive index of water is 4/3.
+  \begin{sflist}
+    \item A. 15$^{\circ}$
+    \item B. 18$^{\circ}$
+    \item C. 22$^{\circ}$
+    \item D. 240$^{\circ}$
+  \end{sflist}
+\end{flist}
+\trapbox{C. 22$^{\circ}$}
+\hackbox{$n = \sin(i)/\sin(r) \implies 4/3 = 0.5/\sin(r) \implies \sin(r) = 0.375 \implies r \approx 22^{\circ}$.}
+
+\secbox{Question 27}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem The wavelength of signal from a radio transmitter is 1500m and the frequency is 200 KHz. What is the velocity of the propagation?
+  \begin{sflist}
+    \item A. $3 \times 10^8$ m/s
+    \item B. $7 \times 10^3$ m/s
+    \item C. $3 \times 10^4$ m/s
+    \item D. 7 m/s
+  \end{sflist}
+\end{flist}
+\trapbox{A. $3 \times 10^8$ m/s}
+\hackbox{$v = f\lambda = 200,000 \times 1500 = 3 \times 10^8$ m/s.}
+
+\secbox{Question 28}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem A boy on looking into a mirror discovers that his face appeared to have grown bigger. The boy must have been looking at a
+  \begin{sflist}
+    \item A. convex mirror with his face at the focus
+    \item B. concave mirror with his face between the focus and the mirror
+    \item C. convex mirror with his face between the focus and the mirror
+    \item D. concave mirror with his face at the focus
+  \end{sflist}
+\end{flist}
+\trapbox{B. concave mirror with his face between the focus and the mirror}
+\hackbox{Concave mirrors produce magnified virtual images when objects are within the focal length.}
+
+\secbox{Question 29}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem Find the frequencies of the first three harmonics of a piano string of length 5m, if the velocity of the string is 120m/s.
+  \begin{sflist}
+    \item A. 12Hz, 24Hz, 36Hz
+    \item B. 180Hz, 360Hz, 540Hz
+    \item C. 80Hz, 160Hz, 240Hz
+    \item D. 360Hz, 180Hz, 90Hz
+  \end{sflist}
+\end{flist}
+\trapbox{A. 12Hz, 24Hz, 36Hz}
+\hackbox{$f_1 = v/2L = 120/10 = 12$ Hz. Harmonics are $12, 24, 36$ Hz.}
+
+\secbox{Question 30}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem The resistance of a piece of wire of length 20cm and cross-sectional area $8 \times 10^{-5}$ m$^2$ and resistivity $4 \times 10^{-7}$ $\Omega$m is
+  \begin{sflist}
+    \item A. 1.0 $\Omega$
+    \item B. 10.0 $\Omega$
+    \item C. 400.0 $\Omega$
+    \item D. $1.0 \times 10^{-3}$ $\Omega$
+  \end{sflist}
+\end{flist}
+\trapbox{D. $1.0 \times 10^{-3}$ $\Omega$}
+\hackbox{$R = \rho L / A = (4 \times 10^{-7} \times 0.2) / (8 \times 10^{-5}) = 1.0 \times 10^{-3} \Omega$.}
+
+\secbox{Question 31}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem An electric device is rated 2000W, 250V. The current fuse rating of the device is
+  \begin{sflist}
+    \item A. 8A
+    \item B. 9A
+    \item C. 7A
+    \item D. 6A
+  \end{sflist}
+\end{flist}
+\trapbox{A. 8A}
+\hackbox{$P = IV \implies I = P/V = 2000/250 = 8$ A.}
+
+\secbox{Question 32}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem Determine the inductive reactance when a 30.0mH inductor with negligible resistance is connected to a 1.3KHz oscillator.
+  \begin{sflist}
+    \item A. 39.0 $\Omega$
+    \item B. 122.5 $\Omega$
+    \item C. 245.0 $\Omega$
+    \item D. 39K $\Omega$
+  \end{sflist}
+\end{flist}
+\trapbox{C. 245.0 $\Omega$}
+\hackbox{$X_L = 2\pi f L = 2(3.142)(1300)(0.03) \approx 245 \Omega$.}
+
+\secbox{Question 33}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem The half-life of a radioactive element is 9days. Calculate the fraction that remains after 36days?
+  \begin{sflist}
+    \item A. 1/32
+    \item B. 1/16
+    \item C. 1/4
+    \item D. 15/32
+  \end{sflist}
+\end{flist}
+\trapbox{B. 1/16}
+\hackbox{$n = 36/9 = 4$. Remainder $= (1/2)^4 = 1/16$.}
+
+\secbox{Question 34}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem The graphite rods surrounding the uranium fuel rods in a nuclear reactor are used to
+  \begin{sflist}
+    \item A. absorb the neutrons and hence halt the nuclear process
+    \item B. create the neutrons and hence slow down the nuclear process
+    \item C. slow down the neutrons and hence slow down the nuclear process
+    \item D. speed up the neutrons and hence speed up the nuclear process
+  \end{sflist}
+\end{flist}
+\trapbox{C. slow down the neutrons and hence slow down the nuclear process}
+\hackbox{Graphite acts as a moderator to slow down fast neutrons.}
+
+\secbox{Question 35}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem A sealed flask contains 600cm$^3$ of air at 27$^{\circ}$C. It is heated to 35$^{\circ}$C at a constant pressure. The new volume of air is.
+  \begin{sflist}
+    \item A. 508cm$^3$
+    \item B. 516cm$^3$
+    \item C. 608cm$^3$
+    \item D. 603cm$^3$
+    \item E. 616cm$^3$
+  \end{sflist}
+\end{flist}
+\trapbox{E. 616cm$^3$}
+\hackbox{$V_1/T_1 = V_2/T_2 \implies 600/300 = V_2/308 \implies V_2 = 616$ cm$^3$.}
+
+\secbox{Question 36}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem A real image three times the size of an object is formed 24cm from a converging mirror. What is the focal length of the mirror?
+  \begin{sflist}
+    \item A. 6cm
+    \item B. 8cm
+    \item C. 12cm
+    \item D. 16cm
+  \end{sflist}
+\end{flist}
+\trapbox{A. 6cm}
+\hackbox{$m = v/u = 3 \implies u = 8$ cm. $1/f = 1/8 + 1/24 = 4/24 \implies f = 6$ cm.}
+
+\secbox{Question 37}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem An electrical device is rated 1500W and its resistance is 375$\Omega$. The current it will draw is
+  \begin{sflist}
+    \item A. 0.10A
+    \item B. 4.00A
+    \item C. 0.40A
+    \item D. 77.50A
+    \item E. 2.00A
+  \end{sflist}
+\end{flist}
+\trapbox{E. 2.00A}
+\hackbox{$P = I^2R \implies 1500 = I^2(375) \implies I^2 = 4 \implies I = 2$ A.}
+
+\secbox{Question 38}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem Three inductors of inductances 5mH, 10mH and 20mH are connected in series. The effective inductance is:
+  \begin{sflist}
+    \item A. 2.90mH
+    \item B. 0.35mH
+    \item C. 3.5mH
+    \item D. 35.00mH
+  \end{sflist}
+\end{flist}
+\trapbox{D. 35.00mH}
+\hackbox{$L_T = 5 + 10 + 20 = 35$ mH.}
+
+\secbox{Question 39}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem The amount of energy released when 0.5kg of uranium is burnt completely is
+  \begin{sflist}
+    \item A. $4.5 \times 10^{16}$ J
+    \item B. $1.5 \times 10^{16}$ J
+    \item C. $1.5 \times 10^8$ J
+    \item D. $4.5 \times 10^{18}$ J
+  \end{sflist}
+\end{flist}
+\trapbox{A. $4.5 \times 10^{16}$ J}
+\hackbox{$E = mc^2 = 0.5(3 \times 10^8)^2 = 4.5 \times 10^{16}$ J.}
+
+\secbox{Question 40}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem A convex lens of focal length 10.0cm is used to form a real image which is half the size of the object. How far from the object is the image?
+  \begin{sflist}
+    \item A. 45cm
+    \item B. 30cm
+    \item C. 15cm
+    \item D. 20cm
+  \end{sflist}
+\end{flist}
+\trapbox{A. 45cm}
+\hackbox{$m = 0.5 \implies u=30, v=15$. Distance $= u+v = 45$ cm.}
+
+\secbox{Question 41}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem A diverging lens of focal length 20cm forms an image half the size of the object. What is the object distance?
+  \begin{sflist}
+    \item A. 11.11cm
+    \item B. 100cm
+    \item C. 20cm
+    \item D. 8.71cm
+  \end{sflist}
+\end{flist}
+\trapbox{C. 20cm}
+\hackbox{$1/f = 1/u + 1/v \implies -1/20 = 1/u - 2/u = -1/u \implies u = 20$ cm.}
+
+\secbox{Question 42}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem An object of height 3.00cm is placed 10cm in front of a biconvex lens of focal length 15cm. the image of the object is
+  \begin{sflist}
+    \item A. real and 3.00cm tall
+    \item B. virtual and 3.00cm tall
+    \item C. virtual and 9.00cm tall
+    \item D. real and 9.00cm tall
+  \end{sflist}
+\end{flist}
+\trapbox{C. virtual and 9.00cm tall}
+\hackbox{$1/v = 1/15 - 1/10 = -1/30 \implies v=-30$ (virtual). $m=3, h_i = 9$ cm.}
+
+\secbox{Question 43}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem The most suitable type of mirror used for the construction of a searchlight is the
+  \begin{sflist}
+    \item A. concave mirror
+    \item B. spherical mirror
+    \item C. convex mirror
+    \item D. parabolic mirror
+  \end{sflist}
+\end{flist}
+\trapbox{D. parabolic mirror}
+\hackbox{Parabolic mirrors avoid spherical aberration.}
+
+\secbox{Question 44}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem Light waves and ripples of water are similar because both
+  \begin{sflist}
+    \item A. are longitudinal waves
+    \item B. can be diffracted and refracted
+    \item C. have the same velocity
+    \item D. have the same frequency
+  \end{sflist}
+\end{flist}
+\trapbox{B. can be diffracted and refracted}
+\hackbox{Universal wave properties.}
+
+\secbox{Question 45}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem A diverging lens forms an image of an object placed 10cm in front of it, at a point 6.5cm from the lens. What is the focal length of the lens?
+  \begin{sflist}
+    \item A. -18.6cm
+    \item B. 16.5cm
+    \item C. +3.9cm
+    \item D. 21.2cm
+  \end{sflist}
+\end{flist}
+\trapbox{A. -18.6cm}
+\hackbox{$1/f = 1/10 - 1/6.5 \approx -0.0538 \implies f \approx -18.6$ cm.}
+
+\secbox{Question 46}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem Which colour of white light deviates most from the original path when light is incident on a piece of glass?
+  \begin{sflist}
+    \item A. red
+    \item B. blue
+    \item C. yellow
+    \item D. orange
+  \end{sflist}
+\end{flist}
+\trapbox{B. blue}
+\hackbox{Shorter wavelengths (blue/violet) refract more.}
+
+\secbox{Question 47}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem Which of the following statement correctly defines temperature?
+  \begin{sflist}
+    \item A. temperature causes hotness
+    \item B. the total energy of a body is measured in temperature
+    \item C. temperature is the property of the body which determines whether it is in thermal equilibrium with another body
+    \item D. thermometers measure temperature
+  \end{sflist}
+\end{flist}
+\trapbox{C. temperature is the property ... in thermal equilibrium}
+\hackbox{Zeroth Law of Thermodynamics.}
+
+\secbox{Question 48}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem A pin is placed at the bottom of a beaker 80mm high and completely filled with petrol, when viewed from the top, the pin appears to be at a depth of 60mm, what is the refractive index of the petrol?
+  \begin{sflist}
+    \item A. 1.80
+    \item B. 1.50
+    \item C. 1.33
+    \item D. 1.5
+  \end{sflist}
+\end{flist}
+\trapbox{C. 1.33}
+\hackbox{$n = \text{Real depth} / \text{Apparent depth} = 80/60 = 1.33$.}
+
+\secbox{Question 49}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem A converging lens can be used as a magnifying glass if the object is placed
+  \begin{sflist}
+    \item A. at F
+    \item B. between F and the pole
+    \item C. at the pole
+    \item D. at 2F
+  \end{sflist}
+\end{flist}
+\trapbox{B. between F and the pole}
+\hackbox{Within focal length, a magnified virtual image is formed.}
+
+\secbox{Question 50}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem A converging lens of focal length F, forms a real image whose size is the same as that of the object. The object distance is equal to
+  \begin{sflist}
+    \item A. 4F
+    \item B. 2F
+    \item C. F
+    \item D. F/2
+  \end{sflist}
+\end{flist}
+\trapbox{B. 2F}
+\hackbox{At $2F$, the image is real, inverted, and same size.}
+
+\secbox{Question 51}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem When the generation of dc is required from an ac generator, the slip-rings are replaced by a commutator which is made up of
+  \begin{sflist}
+    \item A. a split ring
+    \item B. two split-rings
+    \item C. two copper brushes
+    \item D. two insulating coils
+  \end{sflist}
+\end{flist}
+\trapbox{A. a split ring}
+\hackbox{A split-ring commutator produces DC.}
+
+\secbox{Question 52}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem In semiconductors the Hall Effect can be used to identify
+  \begin{sflist}
+    \item A. transistor
+    \item B. the carrier either electrons or holes
+    \item C. charge densities and concentrations
+    \item D. the generation of emf
+  \end{sflist}
+\end{flist}
+\trapbox{B. the carrier either electrons or holes}
+\hackbox{The Hall voltage sign depends on the carrier type.}
+
+\secbox{Question 53}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem In transformers the primary and secondary coil are wound on a
+  \begin{sflist}
+    \item A. laminated hard iron core
+    \item B. permanent magnet
+    \item C. laminated soft iron core
+    \item D. insulated magnet
+  \end{sflist}
+\end{flist}
+\trapbox{C. laminated soft iron core}
+\hackbox{Soft iron focuses magnetic flux; laminations reduce eddy currents.}
+
+\secbox{Question 54}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem 2 spheres of masses 5kg and 10kg are 0.3m apart. Calculate the force of attraction between them [$G = 6.67 \times 10^{-11}$ Nm$^2$kg$^{-2}$]
+  \begin{sflist}
+    \item A. $3.50 \times 10^{-10}$ N
+    \item B. $3.71 \times 10^{-8}$ N
+    \item C. $3.57 \times 10^{-2}$ N
+    \item D. $4.00 \times 10^{-2}$ N
+  \end{sflist}
+\end{flist}
+\trapbox{B. $3.71 \times 10^{-8}$ N}
+\hackbox{$F = G m_1 m_2 / r^2 = 6.67 \times 10^{-11} (50) / 0.09 \approx 3.71 \times 10^{-8}$ N.}
+
+\secbox{Question 55}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem A 2000W heater is used to heat a metal object of mass 5kg initially at 10$^{\circ}$C. If a temperature rise of 30$^{\circ}$C is obtained after 10min (600s), the heat capacity of the material is
+  \begin{sflist}
+    \item A. $1.2 \times 10^4$ J/$^{\circ}$C
+    \item B. $6.0 \times 10^4$ J/$^{\circ}$C
+    \item C. $8.0 \times 10^4$ J/$^{\circ}$C
+    \item D. $4.0 \times 10^4$ J/$^{\circ}$C
+  \end{sflist}
+\end{flist}
+\trapbox{D. $4.0 \times 10^4$ J/$^{\circ}$C}
+\hackbox{$Q = Pt = 2000(600) = 1.2 \times 10^6$ J. $C = Q/\Delta T = 1.2 \times 10^6 / 30 = 4 \times 10^4$ J/$^{\circ}$C.}
+
+\secbox{Question 56}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem A boy drags a bag of rice along a smooth horizontal floor with a force of 2N applied at angle of 60$^{\circ}$ to the floor. The work done after a distance of 3m is
+  \begin{sflist}
+    \item A. 3J
+    \item B. 4J
+    \item C. 5J
+    \item D. 6J
+  \end{sflist}
+\end{flist}
+\trapbox{A. 3J}
+\hackbox{$W = Fd\cos\theta = 2(3)(0.5) = 3$ J.}
+
+\secbox{Question 57}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem A car of mass 1500kg goes round a circular curve of radius 50m at a speed of 40m/s. the magnitude of the centripetal force on the car is
+  \begin{sflist}
+    \item A. $4.8 \times 10^4$ N
+    \item B. $4.8 \times 10^3$ N
+    \item C. $1.2 \times 10^3$ N
+    \item D. $1.2 \times 10^4$ N
+  \end{sflist}
+\end{flist}
+\trapbox{A. $4.8 \times 10^4$ N}
+\hackbox{$F_c = mv^2/r = 1500(1600)/50 = 48,000$ N.}
+
+\secbox{Question 58}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem A converging lens of 15cm focal-length forms an image of an object placed 9cm from it. What is its position and magnification?
+  \begin{sflist}
+    \item A. -22.5cm and 2.5
+    \item B. -6cm and 1/3
+    \item C. -6cm and -2/3
+    \item D. -6cm and 2/3
+  \end{sflist}
+\end{flist}
+\trapbox{A. -22.5cm and 2.5}
+\hackbox{$1/v = 1/15 - 1/9 = -2/45 \implies v=-22.5$ cm. $m = 22.5/9 = 2.5$.}
+
+\secbox{Question 59}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem A gramophone record takes 5s to reach its constant angular velocity of 4$\pi$rad/s from the rest. Find its constant angular acceleration.
+  \begin{sflist}
+    \item A. 0.4$\pi$rad/s$^2$
+    \item B. 0.8$\pi$rad/s$^2$
+    \item C. 1.3$\pi$rad/s$^2$
+    \item D. 20.0$\pi$rad/s$^2$
+  \end{sflist}
+\end{flist}
+\trapbox{B. 0.8$\pi$rad/s$^2$}
+\hackbox{$\alpha = (\omega_f - \omega_i)/t = 4\pi/5 = 0.8\pi$ rad/s$^2$.}
+
+\secbox{Question 60}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem A machine has a velocity ratio of 4. If it requires 800N to overcome a load of 1600N, what is the efficiency of the machine?
+  \begin{sflist}
+    \item A. 60\%
+    \item B. 50\%
+    \item C. 40\%
+    \item D. 2\%
+  \end{sflist}
+\end{flist}
+\trapbox{B. 50\%}
+\hackbox{$MA = 1600/800 = 2$. Eff $= (2/4) \times 100 = 50\%$.}
+
+\secbox{Question 61}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem A piece of iron weighs 250N in air and 200N in a liquid of density 1000kg/m$^3$. The volume of the iron is.
+  \begin{sflist}
+    \item A. $5.0 \times 10^{-3}$ m$^3$
+    \item B. $4.5 \times 10^{-3}$ m$^3$
+    \item C. $2.5 \times 10^{-3}$ m$^3$
+    \item D. $2.0 \times 10^{-3}$ m$^3$
+  \end{sflist}
+\end{flist}
+\trapbox{A. $5.0 \times 10^{-3}$ m$^3$}
+\hackbox{Upthrust $= 50$ N. $V = U/\rho g = 50/(1000 \times 10) = 5 \times 10^{-3}$ m$^3$.}
+
+\secbox{Question 62}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem A ray of light is incident on an equilateral triangular glass prism of refractive index 3/2. Calculate the angle through which the ray is minimally deviated in the prism.
+  \begin{sflist}
+    \item A. 37.2$^{\circ}$
+    \item B. 48.6$^{\circ}$
+    \item C. 30.0$^{\circ}$
+    \item D. 42.0$^{\circ}$
+  \end{sflist}
+\end{flist}
+\trapbox{A. 37.2$^{\circ}$}
+\hackbox{$n = \sin((A+D)/2)/\sin(A/2) \implies 1.5 = \sin(30+D/2)/0.5 \implies \sin(30+D/2)=0.75 \implies D=37.2^{\circ}$.}
+
+\secbox{Question 63}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem A reservoir 500m deep is filled with a fluid of density 850kg/m$^3$. If the atmospheric pressure is $1.05 \times 10^5$ N/m$^2$, the pressure at the bottom of the reservoir is [$g = 10$m/s$^2$]
+  \begin{sflist}
+    \item A. $4.72 \times 10^6$ N/m$^2$
+    \item B. $4.36 \times 10^6$ N/m$^2$
+    \item C. $4.28 \times 10^6$ N/m$^2$
+    \item D. $4.25 \times 10^6$ N/m$^2$
+  \end{sflist}
+\end{flist}
+\trapbox{B. $4.36 \times 10^6$ N/m$^2$}
+\hackbox{$P = P_a + \rho gh = 1.05 \times 10^5 + 850(10)(500) = 4.36 \times 10^6$ N/m$^2$.}
+
+\secbox{Question 64}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem A string of length 4m is extended by 0.02m when a load of 0.4kg is suspended at its end. What will be the length of the string when the applied force is 15N? [$g = 10$m/s$^2$]
+  \begin{sflist}
+    \item A. 4.075m
+    \item B. 4.08m
+    \item C. 5.05m
+    \item D. 6.08m
+  \end{sflist}
+\end{flist}
+\trapbox{A. 4.075m}
+\hackbox{$F=ke \implies 4/0.02 = 15/e_2 \implies e_2 = 0.075$ m. Length $= 4.075$ m.}
+
+\secbox{Question 65}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem A tuning fork of frequency 340Hz is vibrated just above cylindrical tube of height 1.2m. if water is slowly poured into the tube, at what maximum height will resonance occur? [speed of sound $= 340$m/s]
+  \begin{sflist}
+    \item A. 0.45m
+    \item B. 0.95m
+    \item C. 0.60m
+    \item D. 0.50m
+  \end{sflist}
+\end{flist}
+\trapbox{B. 0.95m}
+\hackbox{$\lambda = 1$ m. Air column $= 0.25$ m. Water height $= 1.2 - 0.25 = 0.95$ m.}
+
+\secbox{Question 66}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem A wire of 5$\Omega$ resistance is drawn out so that its new length is twice the original length. If the resistivity remains the same and the area is halved, the new resistance is
+  \begin{sflist}
+    \item A. 20$\Omega$
+    \item B. 5$\Omega$
+    \item C. 40$\Omega$
+    \item D. 10$\Omega$
+  \end{sflist}
+\end{flist}
+\trapbox{A. 20$\Omega$}
+\hackbox{$R \propto L/A \implies R' = (2L)/(A/2) \implies R' = 4R = 20 \Omega$.}
+
+\secbox{Question 67}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem An electron of charge $1.6 \times 10^{-19}$ C is accelerated between 2 metal plates. If the kinetic energy is $4.8 \times 10^{-17}$ J, the potential difference is
+  \begin{sflist}
+    \item A. 300V
+    \item B. 30V
+    \item C. 400V
+    \item D. 40V
+  \end{sflist}
+\end{flist}
+\trapbox{A. 300V}
+\hackbox{$V = KE/q = 4.8 \times 10^{-17} / 1.6 \times 10^{-19} = 300$ V.}
+
+\secbox{Question 68}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem An object is placed 20cm in front of a concave mirror whose focal length is 10cm. where and how is the image formed?
+  \begin{sflist}
+    \item A. centre of curvature and inverted
+    \item B. 20cm behind the mirror and inverted
+    \item C. 20cm in front of the mirror and upright
+    \item D. 20cm in front of the mirror and virtual
+  \end{sflist}
+\end{flist}
+\trapbox{A. centre of curvature and inverted}
+\hackbox{At $C$ ($2f$), image is real, inverted, and same size at $C$.}
+
+\secbox{Question 69}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem Caesium has a work function of $3 \times 10^{-19}$ J. the max energy of liberated electrons when it is illuminated by light of frequency $6.7 \times 10^{14}$ Hz is [$h = 6.63 \times 10^{-34}$ Js]
+  \begin{sflist}
+    \item A. $1.44 \times 10^{-19}$ J
+    \item B. $3.00 \times 10^{-19}$ J
+    \item C. $4.42 \times 10^{-19}$ J
+    \item D. $7.42 \times 10^{-19}$ J
+  \end{sflist}
+\end{flist}
+\trapbox{A. $1.44 \times 10^{-19}$ J}
+\hackbox{$KE = hf - W = 4.44 \times 10^{-19} - 3 \times 10^{-19} = 1.44 \times 10^{-19}$ J.}
+
+\secbox{Question 70}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem Given that Young's modulus for aluminium is $7.0 \times 10^{10}$ N/m$^2$ and density is $2.7 \times 10^3$ kg/m$^3$. Find the speed of sound produced in a solid bar.
+  \begin{sflist}
+    \item A. $3.6 \times 10^3$ m/s
+    \item B. $5.1 \times 10^3$ m/s
+    \item C. $2.8 \times 10^3$ m/s
+    \item D. $4.2 \times 10^3$ m/s
+  \end{sflist}
+\end{flist}
+\trapbox{B. $5.1 \times 10^3$ m/s}
+\hackbox{$v = \sqrt{Y/\rho} = \sqrt{7 \times 10^{10} / 2700} \approx 5100$ m/s.}
+
+\secbox{Question 71}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem If $1.2 \times 10^6$ J of heat energy is given off in 1s from a vessel maintained at a temperature gradient of 30 m$^{-1}$, the surface area is [$k = 400$W/mK]
+  \begin{sflist}
+    \item A. $1.0 \times 10^3$ m$^2$
+    \item B. $1.0 \times 10^2$ m$^2$
+    \item C. $9.0 \times 10^4$ m$^2$
+    \item D. $9.0 \times 10^2$ m$^2$
+  \end{sflist}
+\end{flist}
+\trapbox{B. $1.0 \times 10^2$ m$^2$}
+\hackbox{$Q/t = kA(\Delta T/d) \implies 1.2 \times 10^6 = 400(A)(30) \implies A = 100$ m$^2$.}
+
+\secbox{Question 72}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem Light ray is incident on air-glass interface at 30$^{\circ}$ to the normal. Given that $n = 1.45$, what refraction angle will the ray make?
+  \begin{sflist}
+    \item A. 20.41$^{\circ}$
+    \item B. 20.17$^{\circ}$
+    \item C. 25.00$^{\circ}$
+    \item D. 18.97$^{\circ}$
+  \end{sflist}
+\end{flist}
+\trapbox{B. 20.17$^{\circ}$}
+\hackbox{$1.45 = \sin(30)/\sin(r) \implies \sin(r) = 0.3448 \implies r = 20.17^{\circ}$.}
+
+\secbox{Question 73}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem On a rainy day of 20$^{\circ}$C, the length of a steel track is 20m. what will be its length on a hot day with temperature of 40$^{\circ}$C. [$\alpha = 11 \times 10^{-6}$ K$^{-1}$]
+  \begin{sflist}
+    \item A. 20.009m
+    \item B. 20.002m
+    \item C. 20.013m
+    \item D. 20.0044m
+  \end{sflist}
+\end{flist}
+\trapbox{D. 20.0044m}
+\hackbox{$\Delta L = \alpha L\Delta T = 11 \times 10^{-6}(20)(20) = 0.0044$ m.}
+
+\secbox{Question 74}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem One of the following phenomena must occur whenever white light is dispersed.
+  \begin{sflist}
+    \item A. Interference
+    \item B. Polarization
+    \item C. Refraction
+    \item D. Diffraction
+  \end{sflist}
+\end{flist}
+\trapbox{C. Refraction}
+\hackbox{Dispersion in a prism is caused by differential refraction of wavelengths.}
+
+\secbox{Question 75}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem The count rate of a radioactive material is 800/min. if the half-life is 4 days, what would the count rate be 16 days later?
+  \begin{sflist}
+    \item A. 50/min
+    \item B. 25/min
+    \item C. 200/min
+    \item D. 100/min
+  \end{sflist}
+\end{flist}
+\trapbox{A. 50/min}
+\hackbox{$n = 16/4 = 4$. Count $= 800/2^4 = 800/16 = 50$.}
+
+\secbox{Question 76}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem The force on a charge moving with velocity v in a magnetic field B is half of the max force when the angle is
+  \begin{sflist}
+    \item A. 0$^{\circ}$
+    \item B. 90$^{\circ}$
+    \item C. 45$^{\circ}$
+    \item D. 30$^{\circ}$
+  \end{sflist}
+\end{flist}
+\trapbox{D. 30$^{\circ}$}
+\hackbox{$F = qvB\sin\theta$. $\sin\theta = 0.5 \implies \theta = 30^{\circ}$.}
+
+\secbox{Question 77}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem The vertical displacement experienced by a vibrating body during wave motion is called
+  \begin{sflist}
+    \item A. period
+    \item B. a cycle
+    \item C. amplitude
+    \item D. displacement
+  \end{sflist}
+\end{flist}
+\trapbox{C. amplitude}
+\hackbox{Defined as maximum displacement from equilibrium.}
+
+\secbox{Question 78}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem Water in an open vessel boils at a lower temperature when heated at the mountain top because
+  \begin{sflist}
+    \item A. pressure is increased
+    \item B. pressure is reduced
+    \item C. the rays of sun assists
+    \item D. the saturated vapour pressure is eliminated
+  \end{sflist}
+\end{flist}
+\trapbox{B. pressure is reduced}
+\hackbox{Boiling point decreases as atmospheric pressure decreases.}
+
+\secbox{Question 79}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem The wavelength of the fundamental note in a closed pipe of length 33cm is
+  \begin{sflist}
+    \item A. 44cm
+    \item B. 132cm
+    \item C. 22cm
+    \item D. 17cm
+  \end{sflist}
+\end{flist}
+\trapbox{B. 132cm}
+\hackbox{$L = \lambda/4 \implies \lambda = 4L = 132$ cm.}
+
+\secbox{Question 80}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem Non-luminous objects can be seen because they
+  \begin{sflist}
+    \item A. are polished
+    \item B. are near
+    \item C. reflect light
+    \item D. emit light
+  \end{sflist}
+\end{flist}
+\trapbox{C. reflect light}
+\hackbox{We see them by reflected light from luminous sources.}
+
+\secbox{Question 81}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem The correct unit of energy density is
+  \begin{sflist}
+    \item A. kg m$^{-3}$ s$^{-2}$
+    \item B. kg m$^{-1}$ s$^{-2}$
+    \item C. kg m$^3$ s$^{-2}$
+    \item D. kg m$^2$ s$^{-2}$
+  \end{sflist}
+\end{flist}
+\trapbox{B. kg m$^{-1}$ s$^{-2}$}
+\hackbox{Energy/Volume $= (kg \cdot m^2/s^2) / m^3 = kg \cdot m^{-1} \cdot s^{-2}$.}
+
+\secbox{Question 82}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem The motion of smoke particles from a chimney is typical of
+  \begin{sflist}
+    \item A. oscillatory motion
+    \item B. rotational motion
+    \item C. circular motion
+    \item D. random motion
+  \end{sflist}
+\end{flist}
+\trapbox{D. random motion}
+\hackbox{Brownian motion of particles.}
+
+\secbox{Question 83}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem One of the properties of gamma rays is that they are
+  \begin{sflist}
+    \item A. negatively charged
+    \item B. massive
+    \item C. neutral
+    \item D. positively charged
+  \end{sflist}
+\end{flist}
+\trapbox{C. neutral}
+\hackbox{Photons have no charge or mass.}
+
+\secbox{Question 84}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem The process whereby the molecules of different substances move randomly is called
+  \begin{sflist}
+    \item A. surface tension
+    \item B. diffusion
+    \item C. capillarity
+    \item D. osmosis
+  \end{sflist}
+\end{flist}
+\trapbox{B. diffusion}
+\hackbox{Spreading of particles from high to low concentration.}
+
+\secbox{Question 85}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem The process whereby a liquid turns spontaneously into vapour is called
+  \begin{sflist}
+    \item A. evaporation
+    \item B. relegation
+    \item C. boiling
+    \item D. sublimation
+  \end{sflist}
+\end{flist}
+\trapbox{A. evaporation}
+\hackbox{Surface phenomenon occurring below boiling point.}
+
+\secbox{Question 86}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem The velocity of sound in air will be doubled if its absolute temperature is
+  \begin{sflist}
+    \item A. doubled
+    \item B. halved
+    \item C. constant
+    \item D. quadrupled
+  \end{sflist}
+\end{flist}
+\trapbox{D. quadrupled}
+\hackbox{$v \propto \sqrt{T} \implies v$ doubles when $T$ quadruples.}
+
+\secbox{Question 87}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem A thin converging lens has a power of 4.0diopters. determine its focal length
+  \begin{sflist}
+    \item A. 0.25m
+    \item B. 0.03m
+    \item C. 5.00m
+    \item D. 2.50m
+  \end{sflist}
+\end{flist}
+\trapbox{A. 0.25m}
+\hackbox{$f = 1/P = 1/4 = 0.25$ m.}
+
+\secbox{Question 88}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem Satellite communication network makes use of
+  \begin{sflist}
+    \item A. infrared rays
+    \item B. sound wave
+    \item C. visible light
+    \item D. radio wave
+  \end{sflist}
+\end{flist}
+\trapbox{D. radio wave}
+\hackbox{Specifically microwaves (part of radio spectrum).}
+
+\secbox{Question 89}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem If two inductors of inductance 3H and 6H are arranged in series, the total inductance is
+  \begin{sflist}
+    \item A. 18.0H
+    \item B. 9.0H
+    \item C. 2.0H
+    \item D. 0.5H
+  \end{sflist}
+\end{flist}
+\trapbox{B. 9.0H}
+\hackbox{$L_T = 3 + 6 = 9$ H.}
+
+\secbox{Question 90}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem The current in a reverse biased junction is due to
+  \begin{sflist}
+    \item A. electrons
+    \item B. majority carriers
+    \item C. holes
+    \item D. minority carriers
+  \end{sflist}
+\end{flist}
+\trapbox{D. minority carriers}
+\hackbox{Leakage current in reverse bias.}
+
+\secbox{Question 91}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem In an A.C circuit that contains only a capacitor, the voltage lags behind the current by
+  \begin{sflist}
+    \item A. 0$^{\circ}$
+    \item B. 90$^{\circ}$
+    \item C. 180$^{\circ}$
+    \item D. 60$^{\circ}$
+  \end{sflist}
+\end{flist}
+\trapbox{B. 90$^{\circ}$}
+\hackbox{In a pure capacitor, current leads voltage by 90 degrees.}
+
+\secbox{Question 92}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem The ray which causes gas molecules to glow is known as
+  \begin{sflist}
+    \item A. molecular ray
+    \item B. gamma ray
+    \item C. anode ray
+    \item D. cathode ray
+  \end{sflist}
+\end{flist}
+\trapbox{D. cathode ray}
+\hackbox{Electrons exciting gas atoms in discharge tubes.}
+
+\secbox{Question 93}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem The charge carriers in gases are
+  \begin{sflist}
+    \item A. ions only
+    \item B. electrons and holes
+    \item C. electrons only
+    \item D. electrons and ions
+  \end{sflist}
+\end{flist}
+\trapbox{D. electrons and ions}
+\hackbox{Ionization produces both.}
+
+\secbox{Question 94}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem Which of the following materials is a conductor?
+  \begin{sflist}
+    \item A. plastic
+    \item B. sodium
+    \item C. wax
+    \item D. glass
+  \end{sflist}
+\end{flist}
+\trapbox{B. sodium}
+\hackbox{All metals are conductors.}
+
+\secbox{Question 95}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem The instrument used for securing a large number of similar charges by induction is called
+  \begin{sflist}
+    \item A. capacitor
+    \item B. electrophorus
+    \item C. electroscope
+    \item D. proof-plane
+  \end{sflist}
+\end{flist}
+\trapbox{B. electrophorus}
+\hackbox{Specifically designed for induction charging.}
+
+\secbox{Question 96}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem The pitch of a sound note depends on
+  \begin{sflist}
+    \item A. timbre
+    \item B. harmonics
+    \item C. quality
+    \item D. frequency
+  \end{sflist}
+\end{flist}
+\trapbox{D. frequency}
+\hackbox{Pitch is the psychological perception of frequency.}
+
+\secbox{Question 97}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem In which of the following material media would sound travel fastest
+  \begin{sflist}
+    \item A. water
+    \item B. oil
+    \item C. metal
+    \item D. gas
+  \end{sflist}
+\end{flist}
+\trapbox{C. metal}
+\hackbox{Speed of sound is highest in solids.}
+
+\secbox{Question 98}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem A weight of 1000g hangs from a lever 20cm to the right of the fulcrum. At the left is a 500g weight 20cm from the fulcrum, and a 200g weight. What is the distance (x) of the 200g weight?
+  \begin{sflist}
+    \item A. 50cm
+    \item B. 20cm
+    \item C. 10cm
+    \item D. 30cm
+  \end{sflist}
+\end{flist}
+\trapbox{A. 50cm}
+\hackbox{$1000(20) = 500(20) + 200x \implies 20,000 = 10,000 + 200x \implies x = 50$ cm.}
+
+\secbox{Question 99}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem What is the relative permittivity of a capacitor if its capacitance with medium is 16F and with vacuum is 2F?
+  \begin{sflist}
+    \item A. 1/3
+    \item B. 1/2
+    \item C. 8
+    \item D. 32
+  \end{sflist}
+\end{flist}
+\trapbox{C. 8}
+\hackbox{$\epsilon_r = C_m/C_0 = 16/2 = 8$.}
+
+\secbox{Question 100}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem If the magnification of a virtual image formed of an object 10cm from a convex lens is 3, then the focal length is
+  \begin{sflist}
+    \item A. 10cm
+    \item B. 15cm
+    \item C. 16cm
+    \item D. 19cm
+  \end{sflist}
+\end{flist}
+\trapbox{B. 15cm}
+\hackbox{$m = -v/u = 3 \implies v=-30$. $1/f = 1/10 - 1/30 = 2/30 \implies f=15$ cm.}
+
+\secbox{Question 101}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem If a pump lifts 1000kg water through 10m in 10s, the power is ($g=10$m/s$^2$)
+  \begin{sflist}
+    \item A. 1.0kw
+    \item B. 10kw
+    \item C. 12.5kw
+    \item D. 15.0kw
+  \end{sflist}
+\end{flist}
+\trapbox{B. 10kw}
+\hackbox{$P = mgh/t = 1000(10)(10)/10 = 10,000$ W $= 10$ kW.}
+
+\secbox{Question 102}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem A simple pendulum with period 2.0s has its length doubled. Its new period is
+  \begin{sflist}
+    \item A. 1.00s
+    \item B. 1.41s
+    \item C. 0.35s
+    \item D. 2.83s
+  \end{sflist}
+\end{flist}
+\trapbox{D. 2.83s}
+\hackbox{$T \propto \sqrt{L} \implies T' = 2 \sqrt{2} \approx 2.83$ s.}
+
+\secbox{Question 103}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem A ship receives echo after 1s. If sound velocity is 1500m/s, the depth is
+  \begin{sflist}
+    \item A. 0.75km
+    \item B. 1.50km
+    \item C. 2.20km
+    \item D. 3.00km
+  \end{sflist}
+\end{flist}
+\trapbox{A. 0.75km}
+\hackbox{$d = vt/2 = 1500(1)/2 = 750$ m $= 0.75$ km.}
+
+
+\end{multicols}
+
+\vspace{10pt}
+% CLOSING BOX
+\begin{tcolorbox}[enhanced, colback=hackbg, colframe=hackborder,
+  boxrule=1.5pt, arc=6pt, left=14pt, right=14pt, top=10pt, bottom=10pt, breakable]
+{\color{hackborder}\large\bfseries Physics Exam Strategy}
+\vspace{6pt}
+UNIPORT Physics focuses heavily on mechanics, optics, and electricity. Pay close attention to unit conversions (cm to m, g to kg) and ensure you use standard values for $g$ ($10\text{m/s}^2$ unless specified). Correcting typos in past questions is common; always pick the scientifically valid option if a typo is obvious.
+\vspace{4pt}
+\hfill{\normalsize\color{accentgreen}\textbf{Stay sharp and good luck!}}
+\end{tcolorbox}
+
+\end{document}
