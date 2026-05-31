@@ -1,0 +1,814 @@
+Here is a fully predicted, comprehensive 101-question Physics practice test designed specifically for the 2026 Post-UTME Screening Exercise for Science, Medicine, and Engineering candidates. It is modeled closely on recurring themes, difficulty levels, and syllabus focal points from past UNIPORT and general Nigerian Post-UTME exams.
+
+---
+
+### **PREDICTED 2026 POST-UTME PHYSICS PAPER**
+
+**1. Which of the following physical quantities is a scalar?**
+A. Electric field intensity
+B. Magnetic flux density
+C. Electric potential
+D. Weight
+**Answer: C. Electric potential**
+**Explanation:** Electric potential is a scalar quantity because it only has magnitude and no direction. Electric field intensity, magnetic flux density, and weight are all vectors.
+
+**2. The dimension of power is:**
+A. $ML^2T^{-2}$
+B. $ML^2T^{-3}$
+C. $MLT^{-2}$
+D. $ML^2T^{-1}$
+**Answer: B. $ML^2T^{-3}$**
+**Explanation:** Power = Work / Time = $(Force \times Distance) / Time$. Dimensions = $(MLT^{-2} \times L) / T = ML^2T^{-3}$.
+
+**3. A car traveling at 20 m/s applies its brakes and comes to rest in 4 seconds. What is the deceleration of the car?**
+A. $5 \text{ m/s}^2$
+B. $4 \text{ m/s}^2$
+C. $10 \text{ m/s}^2$
+D. $80 \text{ m/s}^2$
+**Answer: A. $5 \text{ m/s}^2$**
+**Explanation:** Using $v = u + at$; $0 = 20 + a(4)$. $4a = -20 \implies a = -5 \text{ m/s}^2$. The deceleration is $5 \text{ m/s}^2$.
+
+**4. A stone is dropped from a cliff 80m high. How long does it take to hit the ground? (Take $g = 10 \text{ m/s}^2$)**
+A. 2 s
+B. 4 s
+C. 8 s
+D. 16 s
+**Answer: B. 4 s**
+**Explanation:** Using $s = ut + \frac{1}{2}gt^2$; $80 = 0 + \frac{1}{2}(10)t^2 \implies 80 = 5t^2 \implies t^2 = 16 \implies t = 4 \text{ s}$.
+
+**5. A body of mass 5 kg is moving with a velocity of 10 m/s. Calculate its kinetic energy.**
+A. 50 J
+B. 100 J
+C. 250 J
+D. 500 J
+**Answer: C. 250 J**
+**Explanation:** $K.E = \frac{1}{2}mv^2 = \frac{1}{2} \times 5 \times 10^2 = \frac{1}{2} \times 500 = 250 \text{ J}$.
+
+**6. If the efficiency of a machine is 80% and its velocity ratio is 5, what is its mechanical advantage?**
+A. 4
+B. 5
+C. 6.25
+D. 40
+**Answer: A. 4**
+**Explanation:** Efficiency = $(M.A. / V.R.) \times 100\%$. $80 = (M.A. / 5) \times 100 \implies 0.8 = M.A. / 5 \implies M.A. = 4$.
+
+**7. A block of wood of mass 2 kg is pulled across a rough horizontal floor by a horizontal force of 10 N. If the block moves with constant velocity, what is the coefficient of kinetic friction? ($g = 10 \text{ m/s}^2$)**
+A. 0.2
+B. 0.5
+C. 2.0
+D. 5.0
+**Answer: B. 0.5**
+**Explanation:** Constant velocity means net force is zero; applied force equals frictional force. $F = \mu R \implies 10 = \mu(mg) = \mu(2 \times 10) \implies 10 = 20\mu \implies \mu = 0.5$.
+
+**8. A projectile is fired at an angle of 30° to the horizontal with a velocity of 40 m/s. Calculate the time of flight. ($g = 10 \text{ m/s}^2$)**
+A. 2 s
+B. 4 s
+C. 6 s
+D. 8 s
+**Answer: B. 4 s**
+**Explanation:** Time of flight $T = 2u \sin\theta / g = 2(40)\sin(30^\circ) / 10 = 80(0.5) / 10 = 40 / 10 = 4 \text{ s}$.
+
+**9. The unit of thermal conductivity is:**
+A. $J \text{ m}^{-1} \text{ K}^{-1}$
+B. $W \text{ m}^{-1} \text{ K}^{-1}$
+C. $W \text{ m}^{-2} \text{ K}^{-1}$
+D. $J \text{ s}^{-1} \text{ m}^{-2}$
+**Answer: B. $W \text{ m}^{-1} \text{ K}^{-1}$**
+**Explanation:** From $Q/t = kA\Delta T/L$, making $k$ the subject gives $k = (Q/t) \times L / (A \Delta T)$. The units are Watts $\times$ meters / (meters$^2 \times$ Kelvin) = $W \text{ m}^{-1} \text{ K}^{-1}$.
+
+**10. Calculate the work done in lifting a 20 kg mass through a vertical height of 5 m. ($g = 10 \text{ m/s}^2$)**
+A. 100 J
+B. 500 J
+C. 1000 J
+D. 2000 J
+**Answer: C. 1000 J**
+**Explanation:** Work done = Potential Energy gained = $mgh = 20 \times 10 \times 5 = 1000 \text{ J}$.
+
+**11. A boy looks into a mirror and sees his face magnified and upright. The mirror is most likely:**
+A. A plane mirror
+B. A convex mirror
+C. A concave mirror
+D. A cylindrical mirror
+**Answer: C. A concave mirror**
+**Explanation:** A concave mirror produces a magnified, upright (and virtual) image when the object is placed between the pole and the principal focus.
+
+**12. The apparent depth of a pool of water is 3 m. If the refractive index of water is 4/3, what is the real depth?**
+A. 2.25 m
+B. 3.00 m
+C. 4.00 m
+D. 5.33 m
+**Answer: C. 4.00 m**
+**Explanation:** Refractive Index = Real Depth / Apparent Depth. $4/3 = \text{Real Depth} / 3 \implies \text{Real Depth} = (4/3) \times 3 = 4 \text{ m}$.
+
+**13. A gas occupies 500 cm³ at 27°C. What volume will it occupy at 87°C if the pressure is kept constant?**
+A. 400 cm³
+B. 600 cm³
+C. 1611 cm³
+D. 155 cm³
+**Answer: B. 600 cm³**
+**Explanation:** Using Charles's Law: $V_1/T_1 = V_2/T_2$. Temperatures must be in Kelvin. $T_1 = 27 + 273 = 300 \text{ K}$; $T_2 = 87 + 273 = 360 \text{ K}$. $500/300 = V_2/360 \implies V_2 = (500 \times 360) / 300 = 600 \text{ cm}^3$.
+
+**14. A pinhole camera produces an image 5 cm high for an object 15 cm high. If the object is 30 cm away from the pinhole, what is the image distance?**
+A. 10 cm
+B. 15 cm
+C. 30 cm
+D. 90 cm
+**Answer: A. 10 cm**
+**Explanation:** Magnification $m = v/u = h_i/h_o \implies v/30 = 5/15 \implies v = 30 \times (1/3) = 10 \text{ cm}$.
+
+**15. If the critical angle of a medium is 30°, its refractive index is:**
+A. 1.5
+B. 2.0
+C. 1.33
+D. 0.5
+**Answer: B. 2.0**
+**Explanation:** $n = 1/\sin(c) = 1/\sin(30^\circ) = 1/0.5 = 2.0$.
+
+**16. Which of the following electromagnetic waves has the shortest wavelength?**
+A. Radio waves
+B. X-rays
+C. Gamma rays
+D. Ultraviolet rays
+**Answer: C. Gamma rays**
+**Explanation:** In the electromagnetic spectrum, gamma rays have the highest frequency and the shortest wavelength.
+
+**17. Two capacitors of 4 µF and 6 µF are connected in series. Their equivalent capacitance is:**
+A. 10.0 µF
+B. 2.4 µF
+C. 24.0 µF
+D. 1.2 µF
+**Answer: B. 2.4 µF**
+**Explanation:** For capacitors in series: $1/C_T = 1/C_1 + 1/C_2 = 1/4 + 1/6 = 3/12 + 2/12 = 5/12$. $C_T = 12/5 = 2.4 \text{ µF}$.
+
+**18. A wire of resistance 10 Ω is stretched to twice its original length. Assuming its volume remains constant, its new resistance is:**
+A. 5 Ω
+B. 10 Ω
+C. 20 Ω
+D. 40 Ω
+**Answer: D. 40 Ω**
+**Explanation:** When stretched to double length ($L' = 2L$), the area halves ($A' = A/2$) to keep volume constant. $R' = \rho(2L)/(A/2) = 4(\rho L/A) = 4R = 4 \times 10 = 40 \text{ \Omega}$.
+
+**19. An electric heater is rated 2000 W, 250 V. The current drawn by the heater is:**
+A. 4 A
+B. 8 A
+C. 10 A
+D. 12.5 A
+**Answer: B. 8 A**
+**Explanation:** Power $P = IV \implies I = P/V = 2000 / 250 = 8 \text{ A}$.
+
+**20. The process by which electrons are emitted from the surface of a hot metal is called:**
+A. Photoelectric emission
+B. Thermionic emission
+C. Secondary emission
+D. Field emission
+**Answer: B. Thermionic emission**
+**Explanation:** Thermionic emission is the release of electrons from a heated filament or metal surface.
+
+**21. A body of mass 60g appears to have a mass of 40g when completely immersed in water. What is its relative density?**
+A. 1.5
+B. 2.0
+C. 3.0
+D. 0.67
+**Answer: C. 3.0**
+**Explanation:** Relative Density = Weight in air / Apparent loss of weight in water = $60 / (60 - 40) = 60 / 20 = 3.0$.
+
+**22. An AC circuit has a peak voltage of 141.4 V. What is the root mean square (r.m.s) voltage?**
+A. 100 V
+B. 200 V
+C. 141.4 V
+D. 70.7 V
+**Answer: A. 100 V**
+**Explanation:** $V_{rms} = V_{peak} / \sqrt{2} = 141.4 / 1.414 = 100 \text{ V}$.
+
+**23. The half-life of a radioactive element is 5 days. What fraction of the original sample will remain after 20 days?**
+A. 1/4
+B. 1/8
+C. 1/16
+D. 1/32
+**Answer: C. 1/16**
+**Explanation:** Number of half-lives $n = 20 / 5 = 4$. Fraction remaining = $(1/2)^n = (1/2)^4 = 1/16$.
+
+**24. The energy of a photon of light of frequency $5 \times 10^{14}$ Hz is: (Planck's constant $h = 6.6 \times 10^{-34}$ Js)**
+A. $3.3 \times 10^{-19}$ J
+B. $1.3 \times 10^{-19}$ J
+C. $3.3 \times 10^{19}$ J
+D. $1.3 \times 10^{-48}$ J
+**Answer: A. $3.3 \times 10^{-19}$ J**
+**Explanation:** $E = hf = 6.6 \times 10^{-34} \times 5 \times 10^{14} = 33 \times 10^{-20} = 3.3 \times 10^{-19} \text{ J}$.
+
+**25. A tuning fork of frequency 340 Hz vibrates above a closed pipe. If the speed of sound in air is 340 m/s, what is the length of the pipe at the first resonance?**
+A. 0.25 m
+B. 0.50 m
+C. 0.75 m
+D. 1.00 m
+**Answer: A. 0.25 m**
+**Explanation:** For a closed pipe, fundamental frequency $f = v / 4L \implies L = v / 4f = 340 / (4 \times 340) = 1/4 = 0.25 \text{ m}$.
+
+**26. The working principle of a transformer is based on:**
+A. Self-induction
+B. Mutual induction
+C. Electromagnetic shielding
+D. Thermionic emission
+**Answer: B. Mutual induction**
+**Explanation:** A transformer operates on Faraday's law of mutual electromagnetic induction between the primary and secondary coils.
+
+**27. If the refractive index of glass is 1.5, what is the speed of light in glass? ($c = 3 \times 10^8 \text{ m/s}$)**
+A. $2 \times 10^8 \text{ m/s}$
+B. $4.5 \times 10^8 \text{ m/s}$
+C. $1.5 \times 10^8 \text{ m/s}$
+D. $3 \times 10^8 \text{ m/s}$
+**Answer: A. $2 \times 10^8 \text{ m/s}$**
+**Explanation:** Refractive index $n = c / v \implies v = c / n = 3 \times 10^8 / 1.5 = 2 \times 10^8 \text{ m/s}$.
+
+**28. An object 2 cm tall is placed 10 cm in front of a convex lens of focal length 15 cm. What is the image distance?**
+A. +30 cm
+B. -30 cm
+C. +6 cm
+D. -6 cm
+**Answer: B. -30 cm**
+**Explanation:** $1/f = 1/u + 1/v \implies 1/15 = 1/10 + 1/v \implies 1/v = 1/15 - 1/10 = 2/30 - 3/30 = -1/30$. $v = -30 \text{ cm}$ (virtual image).
+
+**29. The core of a transformer is laminated to reduce:**
+A. Magnetic flux leakage
+B. Copper losses
+C. Eddy current losses
+D. Hysteresis losses
+**Answer: C. Eddy current losses**
+**Explanation:** Lamination increases the resistance of the core to induced circulating currents (eddy currents), thus minimizing heat loss.
+
+**30. What is the fundamental frequency of a string 0.5 m long if the wave speed on the string is 200 m/s?**
+A. 100 Hz
+B. 200 Hz
+C. 400 Hz
+D. 50 Hz
+**Answer: B. 200 Hz**
+**Explanation:** Fundamental frequency for a string $f_0 = v / 2L = 200 / (2 \times 0.5) = 200 / 1 = 200 \text{ Hz}$.
+
+**31. Which of the following is NOT a vector quantity?**
+A. Momentum
+B. Velocity
+C. Density
+D. Displacement
+**Answer: C. Density**
+**Explanation:** Density is mass/volume, both of which are scalar quantities. Hence, density is a scalar.
+
+**32. A body is dropped from rest. What distance does it cover in the 3rd second of its fall? ($g = 10 \text{ m/s}^2$)**
+A. 15 m
+B. 25 m
+C. 35 m
+D. 45 m
+**Answer: B. 25 m**
+**Explanation:** Distance in $n$th second = $u + \frac{1}{2}g(2n-1) = 0 + 5(2(3)-1) = 5(5) = 25 \text{ m}$.
+
+**33. What is the equivalent resistance of three 6 Ω resistors connected in parallel?**
+A. 2 Ω
+B. 3 Ω
+C. 18 Ω
+D. 0.5 Ω
+**Answer: A. 2 Ω**
+**Explanation:** For identical resistors in parallel, $R_{eq} = R/n = 6/3 = 2 \text{ \Omega}$.
+
+**34. The specific heat capacity of a substance is 400 J/kg°C. How much heat is required to raise the temperature of 2 kg of the substance by 50°C?**
+A. 20,000 J
+B. 40,000 J
+C. 80,000 J
+D. 100,000 J
+**Answer: B. 40,000 J**
+**Explanation:** $Q = mc\Delta\theta = 2 \times 400 \times 50 = 40,000 \text{ J}$.
+
+**35. A hydraulic press has a narrow cylinder of area 10 cm² and a wide cylinder of area 50 cm². If a force of 20 N is applied to the narrow cylinder, the force exerted on the wide cylinder is:**
+A. 4 N
+B. 100 N
+C. 200 N
+D. 1000 N
+**Answer: B. 100 N**
+**Explanation:** Pressure is transmitted equally (Pascal's Principle). $F_1/A_1 = F_2/A_2 \implies 20/10 = F_2/50 \implies 2 = F_2/50 \implies F_2 = 100 \text{ N}$.
+
+**36. A gas has a volume of 120 cm³ at a pressure of 2 atm. What will be its volume if the pressure is increased to 6 atm at constant temperature?**
+A. 40 cm³
+B. 60 cm³
+C. 360 cm³
+D. 720 cm³
+**Answer: A. 40 cm³**
+**Explanation:** Using Boyle's Law: $P_1V_1 = P_2V_2 \implies 2 \times 120 = 6 \times V_2 \implies 240 = 6V_2 \implies V_2 = 40 \text{ cm}^3$.
+
+**37. The phenomenon whereby a liquid spontaneously turns into a gas below its boiling point is called:**
+A. Evaporation
+B. Condensation
+C. Sublimation
+D. Boiling
+**Answer: A. Evaporation**
+**Explanation:** Evaporation is a surface phenomenon that occurs at any temperature below the boiling point.
+
+**38. At what temperature are the readings on the Celsius and Fahrenheit scales equal?**
+A. 40°
+B. -40°
+C. 0°
+D. 100°
+**Answer: B. -40°**
+**Explanation:** $F = \frac{9}{5}C + 32$. Setting $F = C = x$: $x = 1.8x + 32 \implies -0.8x = 32 \implies x = -40^\circ$.
+
+**39. A ship sends a sonar pulse to the ocean floor and receives an echo after 4 seconds. If the speed of sound in water is 1500 m/s, what is the depth of the ocean?**
+A. 1500 m
+B. 3000 m
+C. 6000 m
+D. 750 m
+**Answer: B. 3000 m**
+**Explanation:** Depth $d = vt / 2 = (1500 \times 4) / 2 = 6000 / 2 = 3000 \text{ m}$.
+
+**40. A lens which is thicker at the middle than at the edges is a:**
+A. Diverging lens
+B. Concave lens
+C. Converging lens
+D. Cylindrical lens
+**Answer: C. Converging lens**
+**Explanation:** Converging (convex) lenses bulge outwards and are thicker at the center.
+
+**41. The function of the grid in a cathode ray oscilloscope (CRO) is to:**
+A. Focus the electron beam
+B. Accelerate the electrons
+C. Deflect the electrons vertically
+D. Control the brightness of the spot
+**Answer: D. Control the brightness of the spot**
+**Explanation:** The control grid regulates the number of electrons reaching the screen, which dictates the brightness of the trace.
+
+**42. Which of the following determines the pitch of a sound?**
+A. Amplitude
+B. Frequency
+C. Waveform
+D. Intensity
+**Answer: B. Frequency**
+**Explanation:** Pitch is the auditory sensation determined primarily by the frequency of the sound wave.
+
+**43. A boy drops a stone into a well and hears the splash 3 seconds later. Neglecting the time taken for sound to travel up, find the depth of the well. ($g = 10 \text{ m/s}^2$)**
+A. 15 m
+B. 30 m
+C. 45 m
+D. 90 m
+**Answer: C. 45 m**
+**Explanation:** $s = \frac{1}{2}gt^2 = 0.5 \times 10 \times 3^2 = 5 \times 9 = 45 \text{ m}$.
+
+**44. According to Newton's law of universal gravitation, the force between two masses is inversely proportional to:**
+A. The product of their masses
+B. The square of the distance between them
+C. The distance between them
+D. The sum of their masses
+**Answer: B. The square of the distance between them**
+**Explanation:** $F = G m_1 m_2 / r^2$. Thus, $F \propto 1/r^2$.
+
+**45. If the momentum of a body is doubled, its kinetic energy will increase by a factor of:**
+A. 2
+B. 4
+C. 8
+D. 1/2
+**Answer: B. 4**
+**Explanation:** Kinetic energy $K = p^2 / 2m$. If $p$ is doubled, $K' = (2p)^2 / 2m = 4 (p^2 / 2m) = 4K$.
+
+**46. A transformer steps down 240 V to 12 V. If the primary coil has 400 turns, how many turns are on the secondary coil?**
+A. 10
+B. 20
+C. 8000
+D. 40
+**Answer: B. 20**
+**Explanation:** $V_p/V_s = N_p/N_s \implies 240/12 = 400/N_s \implies 20 = 400/N_s \implies N_s = 400/20 = 20$.
+
+**47. A spring of force constant 200 N/m is compressed by 0.1 m. The energy stored in the spring is:**
+A. 1 J
+B. 2 J
+C. 10 J
+D. 20 J
+**Answer: A. 1 J**
+**Explanation:** Elastic Potential Energy $E = \frac{1}{2}ke^2 = \frac{1}{2}(200)(0.1)^2 = 100 \times 0.01 = 1 \text{ J}$.
+
+**48. In an AC circuit containing only a capacitor, the current:**
+A. Leads the voltage by 90°
+B. Lags the voltage by 90°
+C. Is in phase with the voltage
+D. Leads the voltage by 180°
+**Answer: A. Leads the voltage by 90°**
+**Explanation:** In a purely capacitive AC circuit, current leads voltage by $\pi/2$ radians (90°). Remember CIVIL: in a **C**apacitor, **I** leads **V**.
+
+**49. An element has a half-life of 2 hours. What percentage of the element remains after 6 hours?**
+A. 50%
+B. 25%
+C. 12.5%
+D. 6.25%
+**Answer: C. 12.5%**
+**Explanation:** $n = 6/2 = 3$ half-lives. Fraction remaining = $(1/2)^3 = 1/8$. Percentage = $(1/8) \times 100\% = 12.5\%$.
+
+**50. An alpha particle is identical to:**
+A. An electron
+B. A proton
+C. A hydrogen nucleus
+D. A helium nucleus
+**Answer: D. A helium nucleus**
+**Explanation:** An alpha particle consists of 2 protons and 2 neutrons, which is precisely the nucleus of a helium-4 atom.
+
+**51. When a solid turns directly into a gas without passing through the liquid phase, it is called:**
+A. Evaporation
+B. Vaporization
+C. Sublimation
+D. Condensation
+**Answer: C. Sublimation**
+**Explanation:** Sublimation is the direct transition from solid to gas (e.g., dry ice, camphor).
+
+**52. Calculate the fundamental frequency of an open pipe 50 cm long. (Speed of sound = 340 m/s)**
+A. 170 Hz
+B. 340 Hz
+C. 680 Hz
+D. 85 Hz
+**Answer: B. 340 Hz**
+**Explanation:** For an open pipe, $f = v / 2L = 340 / (2 \times 0.5) = 340 / 1 = 340 \text{ Hz}$.
+
+**53. The force required to keep a 2 kg body moving in a circle of radius 4 m with a speed of 4 m/s is:**
+A. 2 N
+B. 4 N
+C. 8 N
+D. 16 N
+**Answer: C. 8 N**
+**Explanation:** Centripetal force $F = mv^2 / r = 2 \times (4)^2 / 4 = 2 \times 4 = 8 \text{ N}$.
+
+**54. Which of the following particles is negatively charged?**
+A. Alpha particle
+B. Beta particle
+C. Gamma ray
+D. Neutron
+**Answer: B. Beta particle**
+**Explanation:** A beta particle is a high-energy, high-speed electron, and thus carries a negative charge.
+
+**55. A cell of e.m.f 1.5 V and internal resistance 0.5 Ω is connected to a 2.5 Ω resistor. The current in the circuit is:**
+A. 0.5 A
+B. 0.6 A
+C. 1.0 A
+D. 3.0 A
+**Answer: A. 0.5 A**
+**Explanation:** $I = E / (R + r) = 1.5 / (2.5 + 0.5) = 1.5 / 3.0 = 0.5 \text{ A}$.
+
+**56. A machine lifts a load of 500 N through a height of 2 m when an effort of 100 N moves a distance of 12 m. Calculate its efficiency.**
+A. 83.3%
+B. 60.0%
+C. 40.0%
+D. 20.0%
+**Answer: A. 83.3%**
+**Explanation:** Work Output = $500 \times 2 = 1000 \text{ J}$. Work Input = $100 \times 12 = 1200 \text{ J}$. Efficiency = $(1000/1200) \times 100\% = 83.3\%$.
+
+**57. If the distance between two charges is doubled, the electrostatic force between them is:**
+A. Doubled
+B. Halved
+C. Quartered
+D. Quadrupled
+**Answer: C. Quartered**
+**Explanation:** Coulomb's Law: $F \propto 1/r^2$. If $r$ becomes $2r$, the force becomes $F / (2^2) = F/4$.
+
+**58. A metal ball of heat capacity 50 J/K is heated from 20°C to 70°C. The heat absorbed is:**
+A. 1000 J
+B. 2500 J
+C. 3500 J
+D. 4500 J
+**Answer: B. 2500 J**
+**Explanation:** Heat $Q = C \Delta\theta = 50 \times (70 - 20) = 50 \times 50 = 2500 \text{ J}$.
+
+**59. A string vibrates in 3 loops when the frequency is 120 Hz. The fundamental frequency is:**
+A. 360 Hz
+B. 240 Hz
+C. 60 Hz
+D. 40 Hz
+**Answer: D. 40 Hz**
+**Explanation:** Frequency of $n$th harmonic for a string tied at both ends is $n \times f_0$. 3 loops = 3rd harmonic. $3 f_0 = 120 \implies f_0 = 40 \text{ Hz}$.
+
+**60. The principle of operation of a pinhole camera relies on:**
+A. Refraction of light
+B. Rectilinear propagation of light
+C. Diffraction of light
+D. Interference of light
+**Answer: B. Rectilinear propagation of light**
+**Explanation:** A pinhole camera forms an inverted image because light travels in straight lines.
+
+**61. A 60 W bulb is used for 5 hours daily. What is the energy consumed in 30 days?**
+A. 9 kWh
+B. 18 kWh
+C. 90 kWh
+D. 180 kWh
+**Answer: A. 9 kWh**
+**Explanation:** Power in kW = 60/1000 = 0.06 kW. Time = $5 \times 30 = 150 \text{ hours}$. Energy = $P \times t = 0.06 \times 150 = 9 \text{ kWh}$.
+
+**62. An atom with mass number 14 and atomic number 6 contains:**
+A. 6 protons and 14 neutrons
+B. 6 protons and 8 neutrons
+C. 8 protons and 6 neutrons
+D. 14 protons and 6 neutrons
+**Answer: B. 6 protons and 8 neutrons**
+**Explanation:** Atomic number (Z) = protons = 6. Neutrons = Mass number (A) - Z = $14 - 6 = 8$.
+
+**63. Which of the following controls the amount of light entering the human eye?**
+A. Retina
+B. Cornea
+C. Iris
+D. Optic nerve
+**Answer: C. Iris**
+**Explanation:** The iris controls the size of the pupil, thus regulating the amount of light that enters the eye.
+
+**64. The escape velocity from the Earth is approximately:**
+A. 11.2 km/s
+B. 3.0 \times 10^8 m/s
+C. 9.8 m/s
+D. 330 m/s
+**Answer: A. 11.2 km/s**
+**Explanation:** Escape velocity $v_e = \sqrt{2gR} \approx 11.2 \text{ km/s}$ for Earth.
+
+**65. Determine the total resistance of two 4 Ω resistors and an 8 Ω resistor connected in parallel.**
+A. 16 Ω
+B. 8 Ω
+C. 1.6 Ω
+D. 4 Ω
+**Answer: C. 1.6 Ω**
+**Explanation:** $1/R_t = 1/4 + 1/4 + 1/8 = 2/8 + 2/8 + 1/8 = 5/8$. $R_t = 8/5 = 1.6 \text{ \Omega}$.
+
+**66. What is the energy stored in a 10 µF capacitor charged to 20 V?**
+A. $2 \times 10^{-4} \text{ J}$
+B. $4 \times 10^{-4} \text{ J}$
+C. $2 \times 10^{-3} \text{ J}$
+D. $4 \times 10^{-3} \text{ J}$
+**Answer: C. $2 \times 10^{-3} \text{ J}$**
+**Explanation:** $E = \frac{1}{2}CV^2 = \frac{1}{2} \times 10 \times 10^{-6} \times (20)^2 = 5 \times 10^{-6} \times 400 = 2000 \times 10^{-6} = 2 \times 10^{-3} \text{ J}$.
+
+**67. A body is thrown vertically upwards with a velocity of 30 m/s. Calculate its maximum height. ($g = 10 \text{ m/s}^2$)**
+A. 15 m
+B. 30 m
+C. 45 m
+D. 90 m
+**Answer: C. 45 m**
+**Explanation:** At maximum height, $v = 0$. $v^2 = u^2 - 2gh \implies 0 = 30^2 - 2(10)h \implies 900 = 20h \implies h = 45 \text{ m}$.
+
+**68. The linear expansivity of a metal is $2 \times 10^{-5} \text{ K}^{-1}$. What is its area expansivity?**
+A. $1 \times 10^{-5} \text{ K}^{-1}$
+B. $2 \times 10^{-5} \text{ K}^{-1}$
+C. $4 \times 10^{-5} \text{ K}^{-1}$
+D. $6 \times 10^{-5} \text{ K}^{-1}$
+**Answer: C. $4 \times 10^{-5} \text{ K}^{-1}$**
+**Explanation:** Area expansivity ($\beta$) is twice the linear expansivity ($\alpha$). $\beta = 2\alpha = 2 \times (2 \times 10^{-5}) = 4 \times 10^{-5} \text{ K}^{-1}$.
+
+**69. The property of a fluid that opposes relative motion between its layers is called:**
+A. Surface tension
+B. Friction
+C. Viscosity
+D. Capillarity
+**Answer: C. Viscosity**
+**Explanation:** Viscosity is the internal friction of a fluid.
+
+**70. The instrument used to measure relative humidity is the:**
+A. Hydrometer
+B. Barometer
+C. Hygrometer
+D. Thermometer
+**Answer: C. Hygrometer**
+**Explanation:** A hygrometer measures humidity in the air. A hydrometer measures the relative density of liquids.
+
+**71. Total internal reflection occurs when:**
+A. Light travels from a less dense to a more dense medium
+B. The angle of incidence is less than the critical angle
+C. Light travels from a more dense to a less dense medium and the angle of incidence exceeds the critical angle
+D. Light is incident normally on a boundary
+**Answer: C. Light travels from a more dense to a less dense medium and the angle of incidence exceeds the critical angle**
+**Explanation:** This is the definition and necessary condition for total internal reflection.
+
+**72. Calculate the work done in bringing a charge of $2 \times 10^{-6}$ C across a potential difference of 12 V.**
+A. $2.4 \times 10^{-5} \text{ J}$
+B. $6.0 \times 10^6 \text{ J}$
+C. $1.7 \times 10^{-7} \text{ J}$
+D. $2.4 \times 10^5 \text{ J}$
+**Answer: A. $2.4 \times 10^{-5} \text{ J}$**
+**Explanation:** Work $W = qV = 2 \times 10^{-6} \times 12 = 24 \times 10^{-6} = 2.4 \times 10^{-5} \text{ J}$.
+
+**73. In an ideal gas, the average kinetic energy of the molecules is directly proportional to its:**
+A. Pressure
+B. Volume
+C. Absolute temperature
+D. Density
+**Answer: C. Absolute temperature**
+**Explanation:** Kinetic theory of gases states that $K.E. \propto T$ (Kelvin temperature).
+
+**74. The distance between two consecutive nodes in a stationary wave is:**
+A. $\lambda / 4$
+B. $\lambda / 2$
+C. $\lambda$
+D. $2\lambda$
+**Answer: B. $\lambda / 2$**
+**Explanation:** A full wavelength contains three nodes (two antinodes). The distance between any two adjacent nodes is half a wavelength ($\lambda/2$).
+
+**75. A ray of light is deviated through 40° by a plane mirror. What was the angle of incidence?**
+A. 20°
+B. 40°
+C. 50°
+D. 70°
+**Answer: D. 70°**
+**Explanation:** Deviation $d = 180^\circ - 2i$. $40^\circ = 180^\circ - 2i \implies 2i = 140^\circ \implies i = 70^\circ$.
+
+**76. Which of the following uses a convex mirror?**
+A. Searchlight reflector
+B. Car headlight
+C. Shaving mirror
+D. Car driving mirror (rearview)
+**Answer: D. Car driving mirror (rearview)**
+**Explanation:** Convex mirrors provide a wider field of view and always form an upright, diminished image, which is ideal for a rearview mirror.
+
+**77. The process of adding impurities to a pure semiconductor to improve its conductivity is called:**
+A. Rectification
+B. Amplification
+C. Doping
+D. Biasing
+**Answer: C. Doping**
+**Explanation:** Doping introduces charge carriers (electrons or holes) into an intrinsic semiconductor, making it extrinsic (P-type or N-type).
+
+**78. An electron enters a magnetic field perpendicularly. Its path will be:**
+A. Straight line
+B. Parabolic
+C. Circular
+D. Helical
+**Answer: C. Circular**
+**Explanation:** When a charged particle moves perpendicularly to a uniform magnetic field, the magnetic force provides the centripetal force, causing it to move in a circle.
+
+**79. A force of 200 N stretches a wire of length 2 m and cross-sectional area $1 \times 10^{-6} \text{ m}^2$ by 2 mm. Calculate Young's modulus of the wire.**
+A. $1.0 \times 10^{11} \text{ N/m}^2$
+B. $2.0 \times 10^{11} \text{ N/m}^2$
+C. $1.0 \times 10^{10} \text{ N/m}^2$
+D. $2.0 \times 10^{10} \text{ N/m}^2$
+**Answer: A. $1.0 \times 10^{11} \text{ N/m}^2$**
+**Explanation:** $Y = \text{Stress} / \text{Strain} = (F/A) / (e/L) = (FL) / (Ae) = (200 \times 2) / (1 \times 10^{-6} \times 2 \times 10^{-3}) = 400 / (2 \times 10^{-9}) = 200 \times 10^9 = 2.0 \times 10^{11} \text{ N/m}^2$. *(Correction: $400 / 2 \times 10^{-9} = 2 \times 10^{11}$, wait. Option B is correct for $2 \times 10^{11}$. Let me re-calculate: $F=200$, $L=2$, $A=10^{-6}$, $e=0.002$. $Y = (200 \times 2)/(10^{-6} \times 0.002) = 400 / (2 \times 10^{-9}) = 2 \times 10^{11}$. Correct Answer is B).*
+**Corrected Answer: B. $2.0 \times 10^{11} \text{ N/m}^2$**
+
+**80. In a nuclear fusion reaction:**
+A. A heavy nucleus splits into lighter ones
+B. Two light nuclei combine to form a heavier one
+C. An electron is captured by the nucleus
+D. Gamma rays are exclusively emitted
+**Answer: B. Two light nuclei combine to form a heavier one**
+**Explanation:** Fusion is the joining together of lighter nuclei (like Hydrogen) to form a heavier nucleus (like Helium), releasing vast energy.
+
+**81. The refractive index of a prism is $\sqrt{2}$ and its refracting angle is 60°. What is the angle of minimum deviation?**
+A. 30°
+B. 45°
+C. 60°
+D. 90°
+**Answer: A. 30°**
+**Explanation:** $n = \sin((A+D_m)/2) / \sin(A/2)$. $\sqrt{2} = \sin((60+D_m)/2) / \sin(30^\circ)$. $\sqrt{2} \times 0.5 = \sin((60+D_m)/2) \implies \sin((60+D_m)/2) = \sqrt{2}/2$. The angle whose sine is $\sqrt{2}/2$ is 45°. So, $(60+D_m)/2 = 45 \implies 60+D_m = 90 \implies D_m = 30^\circ$.
+
+**82. A moving coil galvanometer can be converted into a voltmeter by connecting a:**
+A. Low resistance in parallel
+B. High resistance in parallel
+C. Low resistance in series
+D. High resistance in series
+**Answer: D. High resistance in series**
+**Explanation:** A voltmeter needs high resistance to prevent it from drawing too much current from the circuit it is measuring. This is achieved by adding a high resistor (multiplier) in series.
+
+**83. The unit of Inductance is:**
+A. Farad
+B. Ohm
+C. Henry
+D. Tesla
+**Answer: C. Henry**
+**Explanation:** Inductance is measured in Henry (H). Farad is for capacitance, Ohm for resistance, and Tesla for magnetic flux density.
+
+**84. A block of mass 10 kg rests on an inclined plane making an angle of 30° with the horizontal. What is the component of its weight parallel to the plane? ($g = 10 \text{ m/s}^2$)**
+A. 50 N
+B. 86.6 N
+C. 100 N
+D. 200 N
+**Answer: A. 50 N**
+**Explanation:** Component of weight parallel to the plane = $mg \sin\theta = 10 \times 10 \times \sin(30^\circ) = 100 \times 0.5 = 50 \text{ N}$.
+
+**85. According to Lenz's Law, the direction of an induced current is such that it:**
+A. Aids the change producing it
+B. Opposes the change producing it
+C. Increases the magnetic flux
+D. Neutralizes the magnetic field
+**Answer: B. Opposes the change producing it**
+**Explanation:** Lenz's law states that an induced EMF will generate a current whose magnetic field opposes the original change in flux that caused it.
+
+**86. A pendulum bob has a mass of 0.2 kg. If it swings to a maximum height of 0.1 m above its lowest point, what is its maximum kinetic energy? ($g = 10 \text{ m/s}^2$)**
+A. 0.02 J
+B. 0.2 J
+C. 2.0 J
+D. 20 J
+**Answer: B. 0.2 J**
+**Explanation:** By conservation of energy, Max K.E. (at bottom) = Max P.E. (at highest point) = $mgh = 0.2 \times 10 \times 0.1 = 0.2 \text{ J}$.
+
+**87. Which of the following is responsible for the spherical shape of a dew drop?**
+A. Viscosity
+B. Capillarity
+C. Surface tension
+D. Buoyancy
+**Answer: C. Surface tension**
+**Explanation:** Surface tension pulls the liquid surface into the shape with the smallest possible surface area, which is a sphere.
+
+**88. An object placed 15 cm from a diverging lens forms an image 5 cm from the lens. What is the focal length of the lens?**
+A. -3.75 cm
+B. -7.5 cm
+C. +7.5 cm
+D. +3.75 cm
+**Answer: B. -7.5 cm**
+**Explanation:** Diverging lens always forms virtual images, so $v = -5 \text{ cm}$. $1/f = 1/u + 1/v = 1/15 - 1/5 = 1/15 - 3/15 = -2/15$. $f = -15/2 = -7.5 \text{ cm}$.
+
+**89. The energy required to separate the nucleons in a nucleus completely is called:**
+A. Ionization energy
+B. Work function
+C. Binding energy
+D. Kinetic energy
+**Answer: C. Binding energy**
+**Explanation:** Binding energy is the energy holding the nucleus together, equivalent to the mass defect.
+
+**90. A radio transmitter operates at a frequency of 100 MHz. Calculate the wavelength of its signal. ($c = 3 \times 10^8 \text{ m/s}$)**
+A. 0.3 m
+B. 3.0 m
+C. 30 m
+D. 300 m
+**Answer: B. 3.0 m**
+**Explanation:** $v = f\lambda \implies \lambda = c/f = (3 \times 10^8) / (100 \times 10^6) = 300 / 100 = 3 \text{ m}$.
+
+**91. At the principal focus of a converging lens, the image of a real object is formed at:**
+A. The optical center
+B. Infinity
+C. $2F$
+D. The focal point itself
+**Answer: B. Infinity**
+**Explanation:** When an object is placed at the focal point ($F$) of a converging lens, the refracted rays are parallel and the image is formed at infinity.
+
+**92. If the momentum of a photon is $2.2 \times 10^{-27} \text{ kg m/s}$, what is its wavelength? ($h = 6.6 \times 10^{-34} \text{ Js}$)**
+A. $3 \times 10^{-7} \text{ m}$
+B. $3 \times 10^7 \text{ m}$
+C. $1.45 \times 10^{-61} \text{ m}$
+D. $3.3 \times 10^{-7} \text{ m}$
+**Answer: A. $3 \times 10^{-7} \text{ m}$**
+**Explanation:** De Broglie wavelength $\lambda = h/p = (6.6 \times 10^{-34}) / (2.2 \times 10^{-27}) = 3 \times 10^{-7} \text{ m}$.
+
+**93. Two equal charges of magnitude $1 \text{ \mu C}$ are separated by 30 cm. Find the force between them. ($k = 9 \times 10^9 \text{ Nm}^2/\text{C}^2$)**
+A. 0.1 N
+B. 0.01 N
+C. 0.9 N
+D. 9.0 N
+**Answer: A. 0.1 N**
+**Explanation:** $F = k q_1 q_2 / r^2 = (9 \times 10^9 \times 10^{-6} \times 10^{-6}) / (0.3)^2 = (9 \times 10^{-3}) / 0.09 = 0.1 \text{ N}$.
+
+**94. The internal resistance of a cell is determined by:**
+A. The type of electrolyte and size of electrodes
+B. The external resistance connected to it
+C. The ammeter reading
+D. The time the circuit is closed
+**Answer: A. The type of electrolyte and size of electrodes**
+**Explanation:** The internal resistance stems from the materials inside the cell—the nature and concentration of the electrolyte and the surface area of the electrodes.
+
+**95. The velocity of sound in air increases with:**
+A. An increase in pressure
+B. An increase in temperature
+C. A decrease in humidity
+D. A decrease in temperature
+**Answer: B. An increase in temperature**
+**Explanation:** Velocity of sound is directly proportional to the square root of the absolute temperature ($v \propto \sqrt{T}$). It is independent of pressure changes.
+
+**96. Isotope of an element have the same number of:**
+A. Neutrons but different protons
+B. Protons but different neutrons
+C. Electrons and neutrons
+D. Nucleons
+**Answer: B. Protons but different neutrons**
+**Explanation:** Isotopes are atoms of the same element (same atomic number/protons) but with different mass numbers (different number of neutrons).
+
+**97. Which of the following statements about X-rays is FALSE?**
+A. They are deflected by magnetic fields
+B. They travel at the speed of light
+C. They can penetrate matter
+D. They cause fluorescence
+**Answer: A. They are deflected by magnetic fields**
+**Explanation:** X-rays are electromagnetic waves, not charged particles, so they are NOT deflected by electric or magnetic fields.
+
+**98. The rate of heat transfer by conduction is inversely proportional to:**
+A. The temperature gradient
+B. The cross-sectional area
+C. The thermal conductivity of the material
+D. The length or thickness of the material
+**Answer: D. The length or thickness of the material**
+**Explanation:** From Fourier's law $Q/t = kA(T_1 - T_2) / L$, the rate of heat flow is inversely proportional to length/thickness ($L$).
+
+**99. A step-up transformer increases:**
+A. Power
+B. Current
+C. Voltage
+D. Frequency
+**Answer: C. Voltage**
+**Explanation:** A step-up transformer increases alternating voltage (while simultaneously decreasing the alternating current). It does not change power or frequency.
+
+**100. Calculate the capacitance of a parallel plate capacitor if the area of each plate is $2 \text{ m}^2$, distance between them is 0.01 m, and permittivity of free space $\epsilon_0 = 8.85 \times 10^{-12} \text{ F/m}$.**
+A. $1.77 \times 10^{-9} \text{ F}$
+B. $1.77 \times 10^{-10} \text{ F}$
+C. $8.85 \times 10^{-10} \text{ F}$
+D. $4.42 \times 10^{-12} \text{ F}$
+**Answer: A. $1.77 \times 10^{-9} \text{ F}$**
+**Explanation:** $C = \epsilon_0 A / d = (8.85 \times 10^{-12} \times 2) / 0.01 = 17.7 \times 10^{-12} / 10^{-2} = 17.7 \times 10^{-10} = 1.77 \times 10^{-9} \text{ F}$.
+
+**101. Which of the following explains why a clear night is colder than a cloudy night?**
+A. Clouds reflect heat from the sun during the day
+B. The earth radiates heat more freely to space on a clear night
+C. Water vapor in clouds absorbs the cold from the atmosphere
+D. Convection currents are stronger on a clear night
+**Answer: B. The earth radiates heat more freely to space on a clear night**
+**Explanation:** Clouds act like a thermal blanket, trapping and reflecting back the infrared radiation (heat) emitted by the Earth. Without clouds, this heat escapes into space, making clear nights noticeably colder.
