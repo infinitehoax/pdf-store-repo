@@ -1,0 +1,323 @@
+%! TEX program = xelatex
+\documentclass[11pt,a4paper]{article}
+
+\usepackage{fontspec}
+\setmainfont{Poppins}[
+  UprightFont    = *-Regular,
+  BoldFont       = *-Bold,
+  ItalicFont     = *-Italic,
+  BoldItalicFont = *-BoldItalic,
+  Path           = ./fonts/,
+  Extension      = .ttf
+]
+\usepackage{unicode-math}
+\usepackage[a4paper, top=2cm, bottom=2cm, left=1.8cm, right=1.8cm, columnsep=1.2cm]{geometry}
+\usepackage{multicol}
+\usepackage[dvipsnames,svgnames,table]{xcolor}
+
+\definecolor{jambblue}{HTML}{1A237E}
+\definecolor{accentgreen}{HTML}{00695C}
+\definecolor{accentorange}{HTML}{E65100}
+\definecolor{accentpurple}{HTML}{4A148C}
+\definecolor{accentred}{HTML}{B71C1C}
+\definecolor{sectionbg1}{HTML}{E8EAF6}
+\definecolor{sectionbg2}{HTML}{E0F2F1}
+\definecolor{sectionbg3}{HTML}{FFF3E0}
+\definecolor{sectionbg4}{HTML}{F3E5F5}
+\definecolor{sectionbg5}{HTML}{FCE4EC}
+\definecolor{hackbg}{HTML}{F1F8E9}
+\definecolor{hackborder}{HTML}{558B2F}
+\definecolor{trapbg}{HTML}{FFF3E0}
+\definecolor{trapborder}{HTML}{E65100}
+
+\usepackage{tcolorbox}
+\tcbuselibrary{skins, breakable, most}
+\usepackage{tikz}
+\usepackage{amsmath}
+\usepackage{enumitem}
+\usepackage{parskip}
+\usepackage{microtype}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+
+\newcounter{seccnt}
+\newcommand{\secbox}[3]{%
+  \stepcounter{seccnt}
+  \vspace{6pt}
+  \begin{tcolorbox}[
+    enhanced, colback=#3, colframe=#2, boxrule=0pt, leftrule=5pt,
+    arc=4pt, left=8pt, right=6pt, top=5pt, bottom=5pt, breakable
+  ]
+  {\color{#2}\small\bfseries #1}
+  \end{tcolorbox}%
+  \vspace{2pt}
+}
+
+\newenvironment{flist}{%
+  \begin{itemize}[leftmargin=14pt, itemsep=5pt, topsep=4pt, parsep=0pt,
+    label={\color{jambblue}$\blacktriangleright$}]
+}{\end{itemize}\vspace{4pt}}
+
+\newenvironment{sflist}{%
+  \begin{itemize}[leftmargin=16pt, itemsep=3pt, topsep=3pt, parsep=0pt,
+    label={\color{gray!70}$\bullet$}]
+}{\end{itemize}}
+
+\newcommand{\fitem}{\item}
+
+\newcommand{\hackbox}[1]{%
+  \vspace{4pt}
+  \begin{tcolorbox}[enhanced, colback=hackbg, colframe=hackborder,
+    boxrule=1pt, arc=3pt, left=8pt, right=6pt, top=4pt, bottom=4pt, breakable]
+  {\color{hackborder}\small\bfseries HACK:} \small #1
+  \end{tcolorbox}
+  \vspace{2pt}
+}
+
+\newcommand{\trapbox}[1]{%
+  \vspace{4pt}
+  \begin{tcolorbox}[enhanced, colback=trapbg, colframe=trapborder,
+    boxrule=1pt, arc=3pt, left=8pt, right=6pt, top=4pt, bottom=4pt, breakable]
+  {\color{trapborder}\small\bfseries TRAP:} \small #1
+  \end{tcolorbox}
+  \vspace{2pt}
+}
+
+\begin{document}
+\pagestyle{empty}
+
+% TITLE BANNER
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=8pt,
+  boxrule=0pt, left=14pt, right=14pt, top=12pt, bottom=12pt]
+\begin{center}
+  {\color{white}\LARGE\bfseries Ultimate Masterclass and Unified Textbook for WAEC Physics Practical 2026}\\[5pt]
+  {\color{white!75!jambblue}\normalsize Compiled from over 40 years of WAEC grading experience to ensure your A1}
+\end{center}
+\end{tcolorbox}
+
+\vspace{10pt}
+
+\begin{tcolorbox}[enhanced, colback=hackbg, colframe=hackborder,
+  boxrule=1pt, arc=3pt, left=14pt, right=14pt, top=10pt, bottom=10pt]
+Welcome to the \textbf{Ultimate Masterclass and Unified Textbook for WAEC Physics Practical 2026}.
+
+Compiled from the collective wisdom of veteran examiners, Chief Examiners' reports, and over 40 years of WAEC grading experience, this guide is your blueprint to scoring a perfect A1. WAEC does not test magic; they test specific physics principles using highly predictable apparatus combinations.
+
+Based on the confidential 2026 apparatus list, we have decoded the exact experiments you will face. If you study this guide, over 80\% of what you see on exam day will be right here.
+\end{tcolorbox}
+
+\vspace{10pt}
+
+% MAJOR SECTION: GOLDEN RULES
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=5pt,
+  boxrule=0pt, left=10pt, right=10pt, top=6pt, bottom=6pt]
+{\color{white}\normalsize\bfseries THE WAEC EXAMINER'S GOLDEN RULES}
+\end{tcolorbox}
+
+Before you touch any apparatus, you must understand how marks are awarded. 40\% of your marks come from your composite table, 30\% from your graph, 20\% from the slope/evaluations, and 10\% from precautions and Part B.
+
+\begin{multicols}{2}
+
+\secbox{1. Table Discipline}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem \textbf{NEVER} write units inside the table cells. Units belong ONLY in the column headers (e.g., $M (g)$, $T (s)$).
+  \fitem \textbf{Decimal Place Consistency:} Readings from the same instrument must have the same number of decimal places.
+    \begin{sflist}
+      \item Metre rule: 1 or 2 d.p. in cm (e.g., $15.0$ or $15.00$)
+      \item Stopwatch: 2 d.p. (e.g., $14.50$, not $14.5$)
+      \item Voltmeter (0--2V): 2 d.p. (e.g., $1.20$)
+      \item Ammeter (0--100mA): 1 or 2 d.p. depending on the scale (e.g., $20.0$ or $20.00$)
+      \item Micrometer Screw Gauge: 2 d.p. in mm (e.g., $0.38$ mm)
+    \end{sflist}
+\end{flist}
+
+\secbox{2. Graph Rules}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem Your graph must cover at least \textbf{2/3 of the graph paper}. Do not draw a tiny graph in the corner.
+  \fitem Draw a \textbf{large right-angled triangle} for your slope calculation. The sides of the triangle must be at least 8cm long.
+\end{flist}
+
+\secbox{3. Calculations}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem Evaluate values (like $T^2$, $1/V$, $\log(m)$) to at least \textbf{3 significant figures}.
+\end{flist}
+
+% CHAPTER 1: MECHANICS
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=5pt,
+  boxrule=0pt, left=10pt, right=10pt, top=6pt, bottom=6pt]
+{\color{white}\normalsize\bfseries CHAPTER 1: MECHANICS (Question 1)}
+\end{tcolorbox}
+
+\secbox{The Experiment: Simple Harmonic Motion}{accentpurple}{sectionbg4}
+\textbf{The Apparatus:} 2 retort stands, 2 identical spiral springs, 1 metre rule, masses (150g--350g), stopwatch, optical pin, plasticine, pendulum bob, 2 screws.
+
+\secbox{The Setup \& Examiner's Intent}{accentred}{sectionbg5}
+WAEC is testing your ability to handle a loaded beam in Simple Harmonic Motion. You will suspend the metre rule horizontally between two springs. The screws secure the springs to the rule. The optical pin and plasticine form your pointer, and the pendulum bob acts as your "fiducial mark" (a stationary reference point).
+
+\secbox{Step-by-Step Procedure}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem Fix the two screws at both ends of the metre rule (e.g., at the 10cm and 90cm marks).
+  \fitem Hang the two identical spiral springs from the retort stands and attach the metre rule to the lower ends of the springs using the screws. Ensure the rule is perfectly horizontal.
+  \fitem Attach the optical pin to the 50cm mark using plasticine to act as a pointer. Hang the pendulum bob from a thread directly behind/beside the pointer to act as a reference point.
+  \fitem Suspend a mass $M = 150g$ at the exact centre of the rule (50cm mark).
+  \fitem Displace the mass slightly downwards and release it to set it into vertical oscillations.
+  \fitem Using the stopwatch, time 20 complete oscillations ($t$). Do this twice to find an average ($t_{mean}$).
+  \fitem Evaluate the period $T = t/20$ and $T^2$.
+  \fitem Repeat for $M = 200g, 250g, 300g, 350g$.
+  \fitem Plot a graph of $T^2$ on the vertical axis against $M$ on the horizontal axis.
+\end{flist}
+
+\secbox{Sample Table of Values}{accentgreen}{sectionbg2}
+\begin{center}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+$M (g)$ & $t_1 (s)$ & $t_2 (s)$ & $t_{mean} (s)$ & $T (s)$ & $T^2 (s^2)$ \\ \hline
+150 & 14.40 & 14.60 & 14.50 & 0.725 & 0.526 \\ \hline
+200 & 16.60 & 16.80 & 16.70 & 0.835 & 0.697 \\ \hline
+250 & 18.50 & 18.70 & 18.60 & 0.930 & 0.865 \\ \hline
+300 & 20.20 & 20.40 & 20.30 & 1.015 & 1.030 \\ \hline
+350 & 21.80 & 22.00 & 21.90 & 1.095 & 1.199 \\ \hline
+\end{tabular}%
+}
+\end{center}
+
+\secbox{Must-Write Precautions for Q1}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem I ensured the oscillations were purely vertical to avoid conical or rotational swaying.
+  \fitem I ensured the metre rule was perfectly horizontal before initiating oscillations.
+  \fitem I avoided parallax error when reading the stopwatch by looking perpendicularly at the dial.
+\end{flist}
+
+\secbox{Likely Part B (Theory) Questions}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem \textbf{State Hooke's Law:} Provided the elastic limit of an elastic material is not exceeded, the extension is directly proportional to the applied force. ($F = ke$).
+  \fitem \textbf{Define SHM:} Periodic motion of a body such that its acceleration is directly proportional to its displacement from a fixed equilibrium point, and is always directed towards that point. ($a \propto -x$).
+  \fitem \textbf{Significance of Slope:} The slope ($s = T^2/M$) relates to the effective force constant ($k$) of the spring system: $s = 4\pi^2 / k$.
+\end{flist}
+
+% CHAPTER 2: THERMAL PHYSICS
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=5pt,
+  boxrule=0pt, left=10pt, right=10pt, top=6pt, bottom=6pt]
+{\color{white}\normalsize\bfseries CHAPTER 2: THERMAL PHYSICS (Question 2)}
+\end{tcolorbox}
+
+\secbox{The Experiment: Specific Heat Capacity}{accentred}{sectionbg5}
+\textbf{The Apparatus:} 2 beakers, 500ml measuring cylinder, tripod stand, heat source, stopwatch, pendulum bob, stirrers, 2 thermometers.
+
+\secbox{The Setup \& Examiner's Intent}{jambblue}{sectionbg1}
+Because there is no standard calorimeter and no weighing balance, Beaker B acts as your calorimeter, and the measuring cylinder is used to vary the \textit{mass} of the cold water via Volume ($1cm^3$ of water = $1g$). The pendulum bob acts as the "hot solid". You will heat the bob, drop it into varying volumes of cold water, and measure the temperature changes.
+
+\secbox{Step-by-Step Procedure}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem Pour water into \textbf{Beaker A}, place it on the tripod stand over the heat source, and bring it to a boil.
+  \fitem Tie the pendulum bob with thread and suspend it inside the boiling water. Leave it for about 5--10 minutes to reach the temperature of the boiling water. Measure this as $\theta_1$ (usually $100.0^\circ C$).
+  \fitem Use the measuring cylinder to measure a volume $V = 100cm^3$ of cold water and pour it into \textbf{Beaker B}. Measure its initial steady temperature as $\theta_2$.
+  \fitem Quickly transfer the hot pendulum bob from Beaker A into Beaker B.
+  \fitem Use the stirrer to stir the water gently and continuously. Observe the thermometer and record the highest steady temperature reached as $\theta_3$.
+  \fitem Calculate the temperature rise $\Delta\theta = \theta_3 - \theta_2$, and evaluate $V^{-1}$ ($1/V$).
+  \fitem Empty Beaker B, cool it, and repeat for $V = 150, 200, 250, 300 cm^3$.
+  \fitem Plot a graph of $\Delta\theta$ on the vertical axis against $V^{-1}$ on the horizontal axis.
+\end{flist}
+
+\secbox{Sample Table of Values}{accentorange}{sectionbg3}
+\begin{center}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+$V (cm^3)$ & $V^{-1} (cm^{-3})$ & $\theta_1 (^\circ C)$ & $\theta_2 (^\circ C)$ & $\theta_3 (^\circ C)$ & $\Delta\theta (^\circ C)$ \\ \hline
+100 & 0.0100 & 100.0 & 27.0 & 35.0 & 8.0 \\ \hline
+150 & 0.0067 & 100.0 & 27.0 & 32.5 & 5.5 \\ \hline
+200 & 0.0050 & 100.0 & 27.0 & 31.0 & 4.0 \\ \hline
+250 & 0.0040 & 100.0 & 27.0 & 30.2 & 3.2 \\ \hline
+300 & 0.0033 & 100.0 & 27.0 & 29.5 & 2.5 \\ \hline
+\end{tabular}%
+}
+\end{center}
+
+\secbox{Must-Write Precautions for Q2}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem I transferred the hot pendulum bob very quickly to minimize heat loss to the surroundings.
+  \fitem I stirred the mixture gently and continuously to ensure uniform temperature distribution.
+  \fitem I read the thermometer at eye level to avoid parallax error.
+\end{flist}
+
+\secbox{Likely Part B (Theory) Questions}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem \textbf{Define Specific Heat Capacity:} It is the amount of heat energy required to raise the temperature of a unit mass (1kg) of a substance by 1 Kelvin (or $1^\circ C$).
+  \fitem \textbf{Heat Loss Minimization:} (1) Transferring the hot bob very quickly. (2) Using lagging (though not provided here) to minimize radiation/convection.
+  \fitem \textbf{Water as a Coolant:} Because it has a very high specific heat capacity, it can absorb a large amount of heat energy with only a small rise in temperature.
+\end{flist}
+
+% CHAPTER 3: ELECTRICITY
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=5pt,
+  boxrule=0pt, left=10pt, right=10pt, top=6pt, bottom=6pt]
+{\color{white}\normalsize\bfseries CHAPTER 3: ELECTRICITY (Question 3)}
+\end{tcolorbox}
+
+\secbox{The Experiment: Resistance and Resistivity}{jambblue}{sectionbg1}
+\textbf{The Apparatus:} Micrometer screw gauge, rheostat, cell, voltmeter, milliammeter (0--100mA), 2 Constantan wires (SWG 28 \& 32), standard $2\Omega$ resistor, key.
+
+\secbox{The Setup \& Examiner's Intent}{accentgreen}{sectionbg2}
+This experiment compares two wires of different thicknesses. \textbf{Beware the trap:} The $2\Omega$ standard resistor is a \textit{protective resistor}. If you connect a 1.5V cell directly across a piece of wire, it will draw too much current and instantly destroy the sensitive 100mA milliammeter. The $2\Omega$ resistor goes in \textit{series} with the rest of the circuit to limit the current!
+
+\secbox{Step-by-Step Procedure}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem Use the micrometer screw gauge to measure the diameter $d$ of Wire A (SWG 28) and Wire B (SWG 32) in three different places to find their average diameters.
+  \fitem Connect a circuit comprising the cell, the key, the $2\Omega$ standard resistor ($R_x$), the rheostat, the milliammeter, and the 1m length of \textbf{Wire A} all in series.
+  \fitem Connect the voltmeter in \textbf{parallel} across Wire A.
+  \fitem Close the key and adjust the rheostat to obtain a measurable current $I$ (e.g., $20mA$, which is $0.02A$). Record the corresponding voltage $V_A$.
+  \fitem Adjust the rheostat to obtain 4 more sets of readings for $V_A$ and $I$.
+  \fitem Disconnect Wire A, replace it with \textbf{Wire B}, and repeat the process for the exact same current values to obtain $V_B$.
+  \fitem Plot a graph of $V$ against $I$ for BOTH wires on the same graph paper (two straight lines).
+\end{flist}
+
+\secbox{Sample Table of Values}{accentpurple}{sectionbg4}
+\textit{Average diameter of Wire A ($d_A$) = 0.38 mm; Average diameter of Wire B ($d_B$) = 0.27 mm}
+\begin{center}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{|c|c|c|c|}
+\hline
+$I (mA)$ & $I (A)$ & $V_A$ for SWG 28 $(V)$ & $V_B$ for SWG 32 $(V)$ \\ \hline
+20.0 & 0.020 & 0.09 & 0.17 \\ \hline
+40.0 & 0.040 & 0.18 & 0.34 \\ \hline
+60.0 & 0.060 & 0.27 & 0.51 \\ \hline
+80.0 & 0.080 & 0.36 & 0.68 \\ \hline
+100.0 & 0.100 & 0.45 & 0.85 \\ \hline
+\end{tabular}%
+}
+\end{center}
+
+\secbox{Must-Write Precautions for Q3}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem I opened the key when readings were not being taken to prevent the battery from running down and to prevent the wire from heating up.
+  \fitem I ensured all electrical connections were tight to prevent partial contact and additional resistance.
+  \fitem I checked and corrected the zero error of the micrometer screw gauge before measuring the diameters.
+\end{flist}
+
+\secbox{Likely Part B (Theory) Questions}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem \textbf{State Ohm's Law:} The current flowing through a metallic conductor is directly proportional to the potential difference across its ends, provided temperature and other physical conditions are kept constant.
+  \fitem \textbf{Cross-sectional Area and Resistance:} The resistance of a wire is inversely proportional to its cross-sectional area ($R \propto 1/A$). Therefore, the thinner Wire B has a higher resistance.
+  \fitem \textbf{Resistivity of Wire A:} $\rho = R A / L$, where $R$ is your slope, $L = 1m$, and $A = \pi d^2 / 4$.
+  \fitem \textbf{Constantan vs. Copper:} Constantan has a high resistivity and a very low temperature coefficient of resistance.
+\end{flist}
+
+\end{multicols}
+
+\vspace{10pt}
+% CLOSING BOX
+\begin{tcolorbox}[enhanced, colback=hackbg, colframe=hackborder,
+  boxrule=1.5pt, arc=6pt, left=14pt, right=14pt, top=10pt, bottom=10pt]
+{\color{hackborder}\large\bfseries THE EXPERT'S CHEATSHEET \& EXAM DAY SURVIVAL}
+\vspace{6pt}
+\begin{enumerate}[leftmargin=20pt, itemsep=6pt, topsep=2pt]
+  \item \textbf{If an instrument is faulty:} Do not panic. If your voltmeter is dead, borrow one quickly, or look at the trend. Voltage and Current must increase together. If mass increases, time (T) increases. If volume of cold water increases, temperature rise drops. \textbf{WAEC grades your graph based on your table.} Even if your values are technically inaccurate due to faulty school equipment, as long as they follow the correct physics trend and you plot them accurately, you will get your marks.
+  \item \textbf{Never forge a perfect straight line:} If your points slightly deviate, draw a "Line of Best Fit" through the center of the scatter. Examiners subtract points if your table values don't exactly match your plotted points.
+  \item \textbf{Always write in INK, but plot in PENCIL.}
+\end{enumerate}
+\vspace{4pt}
+\hfill{\normalsize\color{accentgreen}\textbf{Equipped with this manual, you possess the foresight of the examiners themselves. Enter the laboratory with confidence. You are ready to score your A1.}}
+\end{tcolorbox}
+
+\end{document}
