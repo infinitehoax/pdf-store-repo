@@ -1,0 +1,298 @@
+%! TEX program = xelatex
+\documentclass[11pt,a4paper]{article}
+
+\usepackage{fontspec}
+\setmainfont{Poppins}[
+  UprightFont    = *-Regular,
+  BoldFont       = *-Bold,
+  ItalicFont     = *-Italic,
+  BoldItalicFont = *-BoldItalic,
+  Path           = ./fonts/,
+  Extension      = .ttf
+]
+\usepackage{unicode-math}
+\usepackage[a4paper, top=2cm, bottom=2cm, left=1.8cm, right=1.8cm, columnsep=1.2cm]{geometry}
+\usepackage{multicol}
+\usepackage[dvipsnames,svgnames,table]{xcolor}
+\usepackage[version=4]{mhchem}
+
+\definecolor{jambblue}{HTML}{1A237E}
+\definecolor{accentgreen}{HTML}{00695C}
+\definecolor{accentorange}{HTML}{E65100}
+\definecolor{accentpurple}{HTML}{4A148C}
+\definecolor{accentred}{HTML}{B71C1C}
+\definecolor{sectionbg1}{HTML}{E8EAF6}
+\definecolor{sectionbg2}{HTML}{E0F2F1}
+\definecolor{sectionbg3}{HTML}{FFF3E0}
+\definecolor{sectionbg4}{HTML}{F3E5F5}
+\definecolor{sectionbg5}{HTML}{FCE4EC}
+\definecolor{hackbg}{HTML}{F1F8E9}
+\definecolor{hackborder}{HTML}{558B2F}
+\definecolor{trapbg}{HTML}{FFF3E0}
+\definecolor{trapborder}{HTML}{E65100}
+
+\usepackage{tcolorbox}
+\tcbuselibrary{skins, breakable, most}
+\usepackage{tikz}
+\usepackage{amsmath}
+\usepackage{enumitem}
+\usepackage{parskip}
+\usepackage{microtype}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+
+% Section header box
+\newcounter{seccnt}
+\newcommand{\secbox}[3]{%
+  \stepcounter{seccnt}
+  \vspace{6pt}
+  \begin{tcolorbox}[
+    enhanced, colback=#3, colframe=#2, boxrule=0pt, leftrule=5pt,
+    arc=4pt, left=8pt, right=6pt, top=5pt, bottom=5pt,
+  ]
+  {\color{#2}\small\bfseries #1}
+  \end{tcolorbox}%
+  \vspace{2pt}
+}
+
+% Formula list
+\newenvironment{flist}{%
+  \begin{itemize}[leftmargin=14pt, itemsep=5pt, topsep=4pt, parsep=0pt,
+    label={\color{jambblue}$\blacktriangleright$}]
+}{\end{itemize}\vspace{4pt}}
+
+% Sub-item list
+\newenvironment{sflist}{%
+  \begin{itemize}[leftmargin=16pt, itemsep=3pt, topsep=3pt, parsep=0pt,
+    label={\color{gray!70}$\bullet$}]
+}{\end{itemize}}
+
+\newcommand{\fitem}{\item}
+
+% Hack box — green, place AFTER the flist it relates to
+\newcommand{\hackbox}[1]{%
+  \vspace{4pt}
+  \begin{tcolorbox}[enhanced, colback=hackbg, colframe=hackborder,
+    boxrule=1pt, arc=3pt, left=8pt, right=6pt, top=4pt, bottom=4pt]
+  {\color{hackborder}\small\bfseries HACK:} \small #1
+  \end{tcolorbox}
+  \vspace{2pt}
+}
+
+% Trap box — orange, place AFTER the flist it relates to
+\newcommand{\trapbox}[1]{%
+  \vspace{4pt}
+  \begin{tcolorbox}[enhanced, colback=trapbg, colframe=trapborder,
+    boxrule=1pt, arc=3pt, left=8pt, right=6pt, top=4pt, bottom=4pt]
+  {\color{trapborder}\small\bfseries TRAP:} \small #1
+  \end{tcolorbox}
+  \vspace{2pt}
+}
+
+\begin{document}
+\pagestyle{empty}
+
+% TITLE BANNER
+\begin{tcolorbox}[enhanced, colback=jambblue, colframe=jambblue, arc=8pt,
+  boxrule=0pt, left=14pt, right=14pt, top=12pt, bottom=12pt]
+\begin{center}
+  {\color{white}\LARGE\bfseries THE UNIPORT POST-UTME CHEMISTRY FORMULA BIBLE}\\[5pt]
+  {\color{white!75!jambblue}\normalsize All-Encompassing Chemistry Calculation Master Sheet}
+\end{center}
+\end{tcolorbox}
+
+\vspace{10pt}
+
+\begin{tcolorbox}[enhanced, colback=sectionbg1, colframe=jambblue,
+  boxrule=1pt, arc=6pt, left=14pt, right=14pt, top=10pt, bottom=10pt]
+{\color{jambblue}\large\bfseries Welcome back to the dojo, future UNIPORT Scholar! $\blacktriangleright$}
+\vspace{6pt}
+
+As your mentor, I can tell you a secret: \textbf{Chemistry calculations in UNIPORT Post-UTME are not about complex math; they are about knowing the exact formula to use, recognizing unit traps, and doing mental math quickly.}
+
+Print this, write it out, paste it on your wall, and meditate on it day and night. If a calculation question appears in your UNIPORT Post-UTME, \textbf{the formula to solve it is on this list.}
+\end{tcolorbox}
+
+\vspace{10pt}
+\begin{multicols}{2}
+
+\secbox{MENTOR'S GOLDEN RULES OF UNITS}{accentred}{sectionbg5}
+\textit{Read before calculating! Before you touch any formula, check your units. UNIPORT will intentionally give you the wrong units to trap you.}
+
+\begin{flist}
+  \fitem \textbf{Temperature:} ALWAYS convert to Kelvin ($K$).
+    \[ K = ^\circ C + 273 \]
+  \fitem \textbf{Time:} ALWAYS convert to Seconds ($s$).
+    \begin{sflist}
+      \item $1 \text{ min} = 60s$
+      \item $1 \text{ hr} = 3600s$
+    \end{sflist}
+  \fitem \textbf{Volume:} Know how to move between $cm^3$ and $dm^3$ (Liters).
+    \begin{sflist}
+      \item $1000 cm^3 = 1 dm^3$
+      \item To convert $cm^3$ to $dm^3$, divide by 1000.
+    \end{sflist}
+  \fitem \textbf{STP Values:}
+    \begin{sflist}
+      \item Standard Temperature = $273 K$ ($0^\circ C$).
+      \item Standard Pressure = $760 mmHg$ = $1 atm$ = $101325 Pa$.
+      \item Molar Volume of gas at STP = $22.4 dm^3$.
+    \end{sflist}
+\end{flist}
+
+
+\secbox{1. THE MOLE CONCEPT \& STOICHIOMETRY}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem \textbf{Finding Number of Moles ($n$):}
+    \begin{sflist}
+      \item From Mass: \[ n = \frac{\text{Mass (g)}}{\text{Molar Mass (g/mol)}} \]
+      \item From Volume (Gases at STP): \[ n = \frac{\text{Volume given}}{22.4 \, dm^3} \]
+      \item From Particles: \[ n = \frac{\text{Number of atoms/molecules}}{6.02 \times 10^{23}} \]
+      \item From Solution: \[ n = Molarity (M) \times Volume (dm^3) \]
+    \end{sflist}
+  \fitem \textbf{Percentage Composition by Mass:}
+    \[ \% \text{ Elem} = \frac{\text{Mass of Elem in Cmpd}}{\text{Molar Mass of Cmpd}} \times 100 \]
+  \fitem \textbf{Empirical to Molecular Formula:}
+    \[ (\text{Emp. Form. Mass}) \times n = \text{Mol. Mass} \]
+    \textit{Multiply the subscripts in the empirical formula by '$n$' to get the molecular formula.}
+  \fitem \textbf{Percentage Yield:}
+    \[ \% \text{ Yield} = \left( \frac{\text{Actual Yield}}{\text{Theoretical Yield}} \right) \times 100 \]
+\end{flist}
+
+\secbox{2. GAS LAWS}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem \textbf{Boyle’s Law (Constant Temperature):}
+    \[ P_1V_1 = P_2V_2 \]
+  \fitem \textbf{Charles’s Law (Constant Pressure):}
+    \[ \frac{V_1}{T_1} = \frac{V_2}{T_2} \]
+  \fitem \textbf{General Gas Equation:}
+    \[ \frac{P_1V_1}{T_1} = \frac{P_2V_2}{T_2} \]
+  \fitem \textbf{Ideal Gas Equation:}
+    \[ PV = nRT \]
+    \begin{sflist}
+      \item $R = 0.0821 \, \text{atm.dm}^3\text{K}^{-1}\text{mol}^{-1}$ {\scriptsize (P:atm, V:$dm^3$)}
+      \item $R = 8.314 \, \text{J.K}^{-1}\text{mol}^{-1}$ {\scriptsize (P:$N/m^2$, V:$m^3$)}
+    \end{sflist}
+  \fitem \textbf{Graham’s Law of Diffusion:}
+    \[ \frac{R_1}{R_2} = \sqrt{\frac{M_2}{M_1}} = \sqrt{\frac{D_2}{D_1}} = \frac{t_2}{t_1} \]
+  \fitem \textbf{Dalton’s Law of Partial Pressures:}
+    \[ P_{total} = P_A + P_B + P_C \dots \]
+    \[ P_A = \text{Mole Fraction of A} \times P_{total} \]
+    \[ \text{Mole fraction of A} = \frac{\text{Moles of A}}{\text{Total Moles}} \]
+\end{flist}
+\hackbox{Notice that Time ($t$) is INVERSE to Rate. A heavier gas diffuses slower, so it takes MORE time!}
+
+\secbox{3. VOLUMETRIC ANALYSIS \& SOLUTIONS}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem \textbf{Molar Concentration (Molarity, $C$):}
+    \[ C = \frac{n}{V(dm^3)} \quad [mol/dm^3 \text{ or } M] \]
+  \fitem \textbf{Mass Concentration ($\rho$):}
+    \[ \rho = Molarity \times Molar Mass \quad [g/dm^3] \]
+  \fitem \textbf{Percentage Purity/Specific Gravity Formula:}
+    \[ Molarity = \frac{\% \text{ purity} \times 10 \times \text{Density}}{\text{Molar Mass}} \]
+  \fitem \textbf{Volumetric Titration (Neutralization):}
+    \[ \frac{C_A V_A}{C_B V_B} = \frac{n_A}{n_B} \]
+  \fitem \textbf{Dilution Formula:}
+    \[ C_1 V_1 = C_2 V_2 \]
+\end{flist}
+\hackbox{Volume of water added to dilute = $V_2 - V_1$}
+
+\secbox{4. ELECTROCHEMISTRY}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem \textbf{Quantity of Charge ($Q$):}
+    \[ Q = I \times t \]
+    \textit{($t$ must be in SECONDS!)}
+  \fitem \textbf{Faraday’s First Law:}
+    \[ m = \frac{I \times t \times M}{n \times F} \]
+    \begin{sflist}
+      \item $n$ = charge (e.g., \ce{Ag+} = 1, \ce{Cu^{2+}} = 2, \ce{Al^{3+}} = 3)
+      \item $F = 96,500 C$
+    \end{sflist}
+  \fitem \textbf{Faraday’s Second Law:}
+    \[ \frac{m_1}{E_1} = \frac{m_2}{E_2} \quad \text{where } E = \frac{\text{Molar Mass}}{n} \]
+  \fitem \textbf{Standard Cell Potential (EMF):}
+    \[ E^\circ_{cell} = E^\circ_{cathode} - E^\circ_{anode} \]
+\end{flist}
+
+\secbox{5. THERMODYNAMICS \& THERMOCHEMISTRY}{accentred}{sectionbg5}
+\begin{flist}
+  \fitem \textbf{Heat Energy ($Q$):}
+    \[ Q = mc\Delta T \]
+    \textit{If given Heat Capacity ($C$): $Q = C\Delta T$}
+  \fitem \textbf{Enthalpy Change ($\Delta H$):}
+    \[ \Delta H_{reaction} = \sum \Delta H_{products} - \sum \Delta H_{reactants} \]
+    \textit{Note: $\Delta H_f^\circ$ for elements in free state ($O_2, H_2, Na$) is ZERO.}
+  \fitem \textbf{Gibbs Free Energy ($\Delta G$):}
+    \[ \Delta G = \Delta H - T\Delta S \]
+    \begin{sflist}
+      \item $\Delta G < 0$: Spontaneous
+      \item $\Delta G = 0$: Equilibrium
+      \item $\Delta G > 0$: Non-spontaneous
+    \end{sflist}
+\end{flist}
+
+\secbox{6. CHEMICAL EQUILIBRIUM \& SOLUBILITY}{jambblue}{sectionbg1}
+\begin{flist}
+  \fitem \textbf{Equilibrium Constant ($K_c$):}
+    For $aA + bB \rightleftharpoons cC + dD$:
+    \[ K_c = \frac{[C]^c [D]^d}{[A]^a [B]^b} \]
+  \fitem \textbf{Solubility ($S$):}
+    \[ S (mol/dm^3) = \frac{\text{Mass} / \text{Molar Mass}}{\text{Volume of solvent ($dm^3$)}} \]
+  \fitem \textbf{Solubility Product ($K_{sp}$) Shortcuts:}
+    \begin{sflist}
+      \item 1:1 salt (e.g., \ce{AgCl}): $K_{sp} = S^2$
+      \item 1:2 salt (e.g., \ce{CaF2}): $K_{sp} = 4S^3$
+      \item 1:3 salt (e.g., \ce{AlCl3}): $K_{sp} = 27S^4$
+    \end{sflist}
+\end{flist}
+\trapbox{NEVER include pure solids or pure liquids in the $K_c$ equation. Their concentration is 1.}
+
+\secbox{7. ACIDS, BASES \& pH}{accentgreen}{sectionbg2}
+\begin{flist}
+  \fitem \textbf{pH and pOH:}
+    \[ pH = -\log_{10}[H^+] \quad pOH = -\log_{10}[OH^-] \]
+    \[ pH + pOH = 14 \]
+  \fitem \textbf{Ion Concentration:}
+    \[ [H^+] = 10^{-pH} \]
+    \[ [H^+][OH^-] = 1.0 \times 10^{-14} \]
+\end{flist}
+\hackbox{If $[H^+] = 1 \times 10^{-3}$, then $pH = 3$. If $[H^+] = 1 \times 10^{-5}$, $pH = 5$. Just look at the positive value of the exponent!}
+
+\secbox{8. NUCLEAR CHEMISTRY}{accentorange}{sectionbg3}
+\begin{flist}
+  \fitem \textbf{Half-Life (Fraction Remaining):}
+    \[ \text{Fraction Remaining} = \left(\frac{1}{2}\right)^n \]
+    \[ n = \frac{\text{Total Time Elapsed}}{\text{Half-life time}} \]
+  \fitem \textbf{Mass remaining:}
+    \[ M_t = M_0 \times \left(\frac{1}{2}\right)^n \]
+\end{flist}
+
+\secbox{9. ISOTOPY}{accentpurple}{sectionbg4}
+\begin{flist}
+  \fitem \textbf{Relative Atomic Mass (RAM):}
+    \[ RAM = \frac{(\%A \times \text{Mass } A) + (\%B \times \text{Mass } B)}{100} \]
+\end{flist}
+\trapbox{Algebra Trap: If given RAM and asked for \% of Isotope A, let percentage of A be $x$, and B be $(100 - x)$.}
+
+\end{multicols}
+
+\vspace{10pt}
+% CLOSING BOX
+\begin{tcolorbox}[enhanced, colback=hackbg, colframe=hackborder,
+  boxrule=1.5pt, arc=6pt, left=14pt, right=14pt, top=10pt, bottom=10pt]
+{\color{hackborder}\large\bfseries  FINAL WORDS FROM YOUR MENTOR:}
+\vspace{6pt}
+When you encounter a calculation question in the CBT hall:
+\begin{enumerate}[leftmargin=20pt, itemsep=6pt, topsep=2pt]
+  \item \textbf{Breathe.}
+  \item \textbf{Identify the Given Values} (Write them on your rough sheet: e.g., $P_1 = 2$, $V_1 = 5$).
+  \item \textbf{Identify what is Asked} (e.g., $V_2 = ?$).
+  \item \textbf{Select the Formula from this sheet} that connects them.
+  \item \textbf{Harmonize Units} (Kelvin? $dm^3$? Seconds?).
+  \item \textbf{Solve Mentally/Quickly} by canceling out zeros and rounding complex numbers to nearest whole numbers to find the closest option.
+\end{enumerate}
+\vspace{4pt}
+\hfill{\normalsize\color{accentgreen}\textbf{You have the ultimate weapon now. Go and conquer! }}
+\end{tcolorbox}
+
+\end{document}
